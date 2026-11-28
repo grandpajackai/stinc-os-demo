@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-11-28T09:00:07-05:00",
+  "generated_at": "2026-11-28T14:00:07-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -220,7 +220,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,016 views · 25d old · 150m VOD"
+        "traction_label": "3,016 views · 26d old · 150m VOD"
       },
       "thumb": "assets/clip-thumbs/yt-3z6nfKs4-Tw_C4.jpg"
     },
@@ -275,7 +275,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,016 views · 25d old · 150m VOD"
+        "traction_label": "3,016 views · 26d old · 150m VOD"
       }
     },
     {
@@ -295,29 +295,9 @@
         "audio": 7.3,
         "chat_hype": 9.4,
         "traction": null,
-        "traction_label": "2,619 views · 22d old · 160m VOD"
+        "traction_label": "2,619 views · 23d old · 160m VOD"
       },
       "thumb": "assets/clip-thumbs/yt-BDP2C6ihc00_C3.jpg"
-    },
-    {
-      "id": "yt-BDP2C6ihc00_C1",
-      "title": "Backed off the Mildew. / Like I've been saying.",
-      "hook": "Backed off the Mildew. / Like I've been saying.",
-      "viral": 8.3,
-      "score": 9.0,
-      "duration_s": 17.6,
-      "kind": "stream",
-      "status": "Rendered",
-      "watch_url": "https://www.youtube.com/watch?v=BDP2C6ihc00",
-      "source_label": "YouTube · public VOD",
-      "breakdown": {
-        "story": 9.0,
-        "hook": 7.9,
-        "audio": 10.0,
-        "chat_hype": 5.4,
-        "traction": null,
-        "traction_label": "2,619 views · 22d old · 160m VOD"
-      }
     },
     {
       "id": "yt-0hvehnsQp_U_C5",
@@ -356,7 +336,27 @@
         "audio": 10.0,
         "chat_hype": 7.6,
         "traction": null,
-        "traction_label": "3,016 views · 25d old · 150m VOD"
+        "traction_label": "3,016 views · 26d old · 150m VOD"
+      }
+    },
+    {
+      "id": "yt-BDP2C6ihc00_C1",
+      "title": "Backed off the Mildew. / Like I've been saying.",
+      "hook": "Backed off the Mildew. / Like I've been saying.",
+      "viral": 8.2,
+      "score": 9.0,
+      "duration_s": 17.6,
+      "kind": "stream",
+      "status": "Rendered",
+      "watch_url": "https://www.youtube.com/watch?v=BDP2C6ihc00",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 9.0,
+        "hook": 7.9,
+        "audio": 10.0,
+        "chat_hype": 5.4,
+        "traction": null,
+        "traction_label": "2,619 views · 23d old · 160m VOD"
       }
     },
     {
@@ -436,7 +436,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "457 views · 19d old · 4m VOD"
+        "traction_label": "457 views · 20d old · 4m VOD"
       }
     },
     {
@@ -460,26 +460,6 @@
       }
     },
     {
-      "id": "yt-BDP2C6ihc00_C2",
-      "title": "You sell it then, nigga / White with the black",
-      "hook": "You sell it then, nigga / White with the black",
-      "viral": 8.0,
-      "score": 6.0,
-      "duration_s": 38.6,
-      "kind": "stream",
-      "status": "Needs review",
-      "watch_url": "https://www.youtube.com/watch?v=BDP2C6ihc00",
-      "source_label": "YouTube · public VOD",
-      "breakdown": {
-        "story": 6.0,
-        "hook": 9.8,
-        "audio": 10.0,
-        "chat_hype": 8.8,
-        "traction": null,
-        "traction_label": "2,619 views · 22d old · 160m VOD"
-      }
-    },
-    {
       "id": "yt-OOUfkTwGgEw_C2",
       "title": "Why won't it rotate? / Wipe this off",
       "hook": "Why won't it rotate? / Wipe this off",
@@ -496,7 +476,7 @@
         "audio": 10.0,
         "chat_hype": 9.9,
         "traction": null,
-        "traction_label": "457 views · 19d old · 4m VOD"
+        "traction_label": "457 views · 20d old · 4m VOD"
       }
     },
     {
@@ -516,7 +496,7 @@
         "audio": null,
         "chat_hype": null,
         "traction": 7.7,
-        "traction_label": "113,879 views · 278d old · 2m VOD"
+        "traction_label": "113,879 views · 279d old · 2m VOD"
       }
     },
     {
@@ -540,6 +520,26 @@
       }
     },
     {
+      "id": "yt-BDP2C6ihc00_C2",
+      "title": "You sell it then, nigga / White with the black",
+      "hook": "You sell it then, nigga / White with the black",
+      "viral": 7.9,
+      "score": 6.0,
+      "duration_s": 38.6,
+      "kind": "stream",
+      "status": "Needs review",
+      "watch_url": "https://www.youtube.com/watch?v=BDP2C6ihc00",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 6.0,
+        "hook": 9.8,
+        "audio": 10.0,
+        "chat_hype": 8.8,
+        "traction": null,
+        "traction_label": "2,619 views · 23d old · 160m VOD"
+      }
+    },
+    {
       "id": "yt-BDP2C6ihc00_C5",
       "title": "I backed off the Mildew / He's 8'2 and 485 pounds",
       "hook": "I backed off the Mildew / He's 8'2 and 485 pounds",
@@ -556,7 +556,7 @@
         "audio": 10.0,
         "chat_hype": 8.8,
         "traction": null,
-        "traction_label": "2,619 views · 22d old · 160m VOD"
+        "traction_label": "2,619 views · 23d old · 160m VOD"
       }
     },
     {
@@ -576,14 +576,14 @@
         "audio": 10.0,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "457 views · 19d old · 4m VOD"
+        "traction_label": "457 views · 20d old · 4m VOD"
       }
     },
     {
       "id": "yt-0hvehnsQp_U_C2",
       "title": "No, you wouldn't, bro / He was having it",
       "hook": "No, you wouldn't, bro / He was having it",
-      "viral": 7.8,
+      "viral": 7.7,
       "score": 8.0,
       "duration_s": 46.8,
       "kind": "stream",
@@ -616,7 +616,7 @@
         "audio": 10.0,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "3,016 views · 25d old · 150m VOD"
+        "traction_label": "3,016 views · 26d old · 150m VOD"
       }
     },
     {
@@ -643,7 +643,7 @@
       "id": "yt-gEQumoX0cZ8_C1",
       "title": "Bro you're not wearing gloves / Chat",
       "hook": "Bro you're not wearing gloves / Chat",
-      "viral": 7.6,
+      "viral": 7.5,
       "score": 8.0,
       "duration_s": 48.1,
       "kind": "stream",
@@ -676,7 +676,7 @@
         "audio": null,
         "chat_hype": null,
         "traction": 10.0,
-        "traction_label": "113,879 views · 278d old · 2m VOD"
+        "traction_label": "113,879 views · 279d old · 2m VOD"
       }
     },
     {
@@ -696,7 +696,7 @@
         "audio": 10.0,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "3,016 views · 25d old · 150m VOD"
+        "traction_label": "3,016 views · 26d old · 150m VOD"
       }
     },
     {
@@ -716,7 +716,7 @@
         "audio": null,
         "chat_hype": null,
         "traction": 5.0,
-        "traction_label": "113,879 views · 278d old · 2m VOD"
+        "traction_label": "113,879 views · 279d old · 2m VOD"
       }
     },
     {
@@ -736,7 +736,7 @@
         "audio": 6.1,
         "chat_hype": 6.6,
         "traction": null,
-        "traction_label": "2,619 views · 22d old · 160m VOD"
+        "traction_label": "2,619 views · 23d old · 160m VOD"
       }
     },
     {
@@ -756,7 +756,7 @@
         "audio": 0.2,
         "chat_hype": 6.0,
         "traction": null,
-        "traction_label": "2,797 views · 64d old · 110m VOD"
+        "traction_label": "2,797 views · 65d old · 110m VOD"
       }
     },
     {
@@ -776,7 +776,7 @@
         "audio": 2.3,
         "chat_hype": 6.0,
         "traction": null,
-        "traction_label": "2,797 views · 64d old · 110m VOD"
+        "traction_label": "2,797 views · 65d old · 110m VOD"
       }
     },
     {
@@ -796,7 +796,7 @@
         "audio": 0.0,
         "chat_hype": null,
         "traction": null,
-        "traction_label": "2,797 views · 64d old · 110m VOD"
+        "traction_label": "2,797 views · 65d old · 110m VOD"
       }
     }
   ],
@@ -964,8 +964,8 @@
   ],
   "activity": [
     {
-      "at": "2026-11-28T09:00:06-05:00",
-      "at_label": "Sat 9:00 AM ET",
+      "at": "2026-11-28T14:00:06-05:00",
+      "at_label": "Sat 2:00 PM ET",
       "label": "Clips scheduled",
       "detail": "20 fan-page posts queued ahead",
       "count": 20
@@ -1261,9 +1261,9 @@
         "what": "Hands finished clips to the scheduler for Instagram and TikTok at the warm-up pace (2 a day per channel) and records each post’s live link.",
         "cadence": "Every 30 minutes",
         "health": "Healthy",
-        "note": "Scheduled posts publish on time. Live-link check resumes Sat Nov 28, 9:22 AM ET.",
-        "last_run": "Sat Nov 28, 8:52 AM ET",
-        "next_run": "Sat Nov 28, 9:22 AM ET"
+        "note": "Scheduled posts publish on time. Live-link check resumes Sat Nov 28, 2:22 PM ET.",
+        "last_run": "Sat Nov 28, 1:52 PM ET",
+        "next_run": "Sat Nov 28, 2:22 PM ET"
       },
       {
         "name": "Posting watchdog",
@@ -1271,8 +1271,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sat Nov 28, 8:21 AM ET",
-        "next_run": "Sat Nov 28, 9:21 AM ET"
+        "last_run": "Sat Nov 28, 1:21 PM ET",
+        "next_run": "Sat Nov 28, 2:21 PM ET"
       },
       {
         "name": "Content engine",
@@ -1280,8 +1280,8 @@
         "cadence": "Daily 11:00 AM, 6:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Fri Nov 27, 6:00 PM ET",
-        "next_run": "Sat Nov 28, 11:00 AM ET"
+        "last_run": "Sat Nov 28, 11:00 AM ET",
+        "next_run": "Sat Nov 28, 6:00 PM ET"
       },
       {
         "name": "Brand email sender",
@@ -1298,8 +1298,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Fri Nov 27, 9:00 PM ET",
-        "next_run": "Sat Nov 28, 2:00 PM ET"
+        "last_run": "Sat Nov 28, 9:00 AM ET",
+        "next_run": "Sat Nov 28, 9:00 PM ET"
       },
       {
         "name": "Partner-form routine",
