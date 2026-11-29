@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-11-28T21:00:07-05:00",
+  "generated_at": "2026-11-29T09:00:06-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -964,8 +964,8 @@
   ],
   "activity": [
     {
-      "at": "2026-11-28T21:00:06-05:00",
-      "at_label": "Sat 9:00 PM ET",
+      "at": "2026-11-29T09:00:06-05:00",
+      "at_label": "Sun 9:00 AM ET",
       "label": "Clips scheduled",
       "detail": "20 fan-page posts queued ahead",
       "count": 20
@@ -1181,7 +1181,7 @@
   },
   "ops": {
     "today": {
-      "date": "Sat Nov 28",
+      "date": "Sun Nov 29",
       "channels": [
         {
           "channel": "Instagram",
@@ -1261,9 +1261,9 @@
         "what": "Hands finished clips to the scheduler for Instagram and TikTok at the warm-up pace (2 a day per channel) and records each post’s live link.",
         "cadence": "Every 30 minutes",
         "health": "Healthy",
-        "note": "Scheduled posts publish on time. Live-link check resumes Sat Nov 28, 9:22 PM ET.",
-        "last_run": "Sat Nov 28, 8:52 PM ET",
-        "next_run": "Sat Nov 28, 9:22 PM ET"
+        "note": "Scheduled posts publish on time. Live-link check resumes Sun Nov 29, 9:22 AM ET.",
+        "last_run": "Sun Nov 29, 8:52 AM ET",
+        "next_run": "Sun Nov 29, 9:22 AM ET"
       },
       {
         "name": "Posting watchdog",
@@ -1271,8 +1271,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sat Nov 28, 8:21 PM ET",
-        "next_run": "Sat Nov 28, 9:21 PM ET"
+        "last_run": "Sun Nov 29, 8:21 AM ET",
+        "next_run": "Sun Nov 29, 9:21 AM ET"
       },
       {
         "name": "Content engine",
@@ -1298,8 +1298,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sat Nov 28, 2:00 PM ET",
-        "next_run": "Sun Nov 29, 9:00 AM ET"
+        "last_run": "Sat Nov 28, 9:00 PM ET",
+        "next_run": "Sun Nov 29, 2:00 PM ET"
       },
       {
         "name": "Partner-form routine",
