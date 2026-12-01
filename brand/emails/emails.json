@@ -1,0 +1,164 @@
+[
+ {
+  "id": "01-welcome-join",
+  "series": "Welcome",
+  "segment": "New subscribers, day 0",
+  "subject": "You’re on the list",
+  "preheader": "Drops, restocks and what’s actually on the rack. One email when something moves.",
+  "sms": null,
+  "group": "lifecycle"
+ },
+ {
+  "id": "02-welcome-how-we-drop",
+  "series": "Welcome",
+  "segment": "New subscribers, day 2 to 3",
+  "subject": "How a Stinc drop works",
+  "preheader": "VIP first, then this list, then a real last call when sizes are gone.",
+  "sms": null,
+  "group": "lifecycle"
+ },
+ {
+  "id": "03-welcome-favorites",
+  "series": "Welcome",
+  "segment": "New subscribers, day 5 to 7, buyers suppressed",
+  "subject": "What’s actually on the rack",
+  "preheader": "The Halloween pieces and the everyday tees, with real sizes.",
+  "sms": null,
+  "group": "lifecycle"
+ },
+ {
+  "id": "04-drop-vip",
+  "series": "Drop",
+  "segment": "VIP: past buyers and text subscribers",
+  "subject": "VIP early access is open",
+  "preheader": "24 hours before the public list. The rack is yours first.",
+  "sms": null,
+  "group": "lifecycle"
+ },
+ {
+  "id": "05-drop-live",
+  "series": "Drop",
+  "segment": "All engaged email, VIP buyers suppressed",
+  "subject": "The drop is live",
+  "preheader": "Halloween pieces and the skate decks, on the rack now.",
+  "sms": null,
+  "group": "lifecycle"
+ },
+ {
+  "id": "06-drop-last-call",
+  "series": "Drop",
+  "segment": "Clicked or browsed the drop, no purchase",
+  "subject": "Sizes are actually running out",
+  "preheader": "This only goes out when it’s true. Here’s what’s left.",
+  "sms": null,
+  "group": "lifecycle"
+ },
+ {
+  "id": "07-drop-restock",
+  "series": "Drop",
+  "segment": "Back-in-stock requests, past buyers, VIP",
+  "subject": "They’re back",
+  "preheader": "You asked to hear when these came back. They did.",
+  "sms": null,
+  "group": "lifecycle"
+ },
+ {
+  "id": "08-seasonal-black-friday",
+  "series": "Seasonal",
+  "segment": "Engaged email, past buyers, VIP",
+  "subject": "The rack is open for Black Friday",
+  "preheader": "Same rack, shipped the way the store ships everything.",
+  "sms": null,
+  "group": "lifecycle"
+ },
+ {
+  "id": "09-seasonal-holiday-cutoff",
+  "series": "Seasonal",
+  "segment": "All engaged email, Dec 1 to 2",
+  "subject": "Dec 2 is the last day we recommend for Christmas",
+  "preheader": "Tracking can take 7 to 14 days to issue. Later than Dec 2 may miss the 25th.",
+  "sms": null,
+  "group": "lifecycle"
+ },
+ {
+  "id": "10-seasonal-new-year",
+  "series": "Seasonal",
+  "segment": "Full engaged list, Jan 5",
+  "subject": "2027: restocks, new drops, same rack",
+  "preheader": "The list hears it first, again.",
+  "sms": null,
+  "group": "lifecycle"
+ },
+ {
+  "id": "11-community-stream-schedule",
+  "series": "Community",
+  "segment": "Stream viewers and engaged list",
+  "subject": "When Ralfy is live this week",
+  "preheader": "Times only go in when they are confirmed.",
+  "sms": null,
+  "group": "lifecycle"
+ },
+ {
+  "id": "12-community-packing",
+  "series": "Community",
+  "segment": "Stream viewers and past buyers",
+  "subject": "Packing the orders, for real",
+  "preheader": "He packs merch on stream. Tracking still takes 7 to 14 days.",
+  "sms": null,
+  "group": "lifecycle"
+ },
+ {
+  "id": "13-community-clip-of-the-week",
+  "series": "Community",
+  "segment": "Stream viewers, music fans, engaged list",
+  "subject": "This week’s clip",
+  "preheader": "From the Ralfy Clips fan page. Official credit sits with the clip.",
+  "sms": null,
+  "group": "lifecycle"
+ },
+ {
+  "id": "14-community-pack-giveaway",
+  "series": "Community",
+  "segment": "Collectibles fans and stream viewers only",
+  "subject": "Pack-opening giveaway, no purchase needed",
+  "preheader": "Free entry by stream or email. Draft rules inside.",
+  "sms": null,
+  "group": "lifecycle"
+ },
+ {
+  "id": "d1-dragon-teaser",
+  "series": "Drop sequence: Last Dragon Hoodie",
+  "segment": "Full list, plus SMS opt-ins",
+  "subject": "Something’s getting tagged",
+  "preheader": "The next drop is a hoodie. The list hears the date first.",
+  "sms": "Stinc Team: something’s getting tagged. The date hits this number first. Reply STOP to opt out.",
+  "group": "drop"
+ },
+ {
+  "id": "d2-dragon-launch",
+  "series": "Drop sequence: Last Dragon Hoodie",
+  "segment": "Full list, VIP buyers suppressed after 24h",
+  "subject": "Last Dragon Hoodie is live",
+  "preheader": "On the rack now at stincteamtgf.com.",
+  "sms": "Last Dragon Hoodie is live: stincteamtgf.com/products/last-dragon-hoodie Reply STOP to opt out.",
+  "group": "drop"
+ },
+ {
+  "id": "d3-dragon-last-call",
+  "series": "Drop sequence: Last Dragon Hoodie",
+  "segment": "Viewed or carted the hoodie, no purchase",
+  "subject": "One size left",
+  "preheader": "When it’s gone, it’s gone until a restock.",
+  "sms": "Last Dragon Hoodie: down to size S. stincteamtgf.com/products/last-dragon-hoodie Reply STOP to opt out.",
+  "group": "drop"
+ },
+ {
+  "id": "d4-dragon-restock",
+  "series": "Drop sequence: Last Dragon Hoodie",
+  "segment": "Text and restock requests, then VIP, then full list",
+  "subject": "Last Dragon is back",
+  "preheader": "You asked. It’s back on the rack.",
+  "sms": "Last Dragon Hoodie is back. Back on the rack: stincteamtgf.com/products/last-dragon-hoodie Reply STOP to opt out.",
+  "group": "drop"
+ }
+]

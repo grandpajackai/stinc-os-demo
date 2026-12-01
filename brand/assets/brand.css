@@ -1,0 +1,45 @@
+@import url("fonts/fonts.css");
+:root{
+  --after-hours:#160F1C; --dusk:#2A1C36; --dusk-2:#35243f; --purple:#A774D6; --sodium:#F2A33A;
+  --tag:#EFE8DC; --chrome:#C9C1D3; --ink:#1B1422; --line:rgba(239,232,220,.16); --line-2:rgba(239,232,220,.3);
+  --display:"Anybody",ui-sans-serif,system-ui,sans-serif; --text:"Hanken Grotesk",ui-sans-serif,system-ui,sans-serif;
+  /* fluid scale, 360 to 1440 */
+  --s-1:clamp(.875rem,.85rem + .1vw,.95rem); --s0:clamp(1.0625rem,1.02rem + .2vw,1.1875rem);
+  --s1:clamp(1.3rem,1.2rem + .45vw,1.6rem); --s2:clamp(1.6rem,1.4rem + .9vw,2.2rem);
+  --s3:clamp(2rem,1.6rem + 1.8vw,3.4rem); --s4:clamp(2.6rem,1.8rem + 3.6vw,5.6rem); --s5:clamp(3.2rem,1.6rem + 7.4vw,9.5rem);
+  --gutter:clamp(18px,3.4vw,48px); --max:1360px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--after-hours);color:var(--tag);font:400 var(--s0)/1.6 var(--text);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img,video,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4{margin:0;font-family:var(--display);font-weight:800;line-height:.95;letter-spacing:-.01em}
+p{margin:0}
+:focus-visible{outline:3px solid var(--sodium);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:var(--sodium);color:var(--ink);padding:10px 16px;font-weight:700;text-decoration:none}
+.skip:focus{top:12px}
+
+/* THE TAG: the one signature shape. Eyelet on top, two clipped shoulders. */
+.tag{--cut:28px;position:relative;background:var(--tag);color:var(--ink);
+  clip-path:polygon(var(--cut) 0,calc(100% - var(--cut)) 0,100% var(--cut),100% 100%,0 100%,0 var(--cut));
+  -webkit-mask:radial-gradient(circle at 50% calc(var(--cut) * .78),transparent 9px,#000 10px);
+          mask:radial-gradient(circle at 50% calc(var(--cut) * .78),transparent 9px,#000 10px)}
+.tag-side{--cut:24px;
+  clip-path:polygon(var(--cut) 0,100% 0,100% 100%,var(--cut) 100%,0 calc(100% - var(--cut)),0 var(--cut));
+  -webkit-mask:radial-gradient(circle at calc(var(--cut) * .8) 50%,transparent 7px,#000 8px);
+          mask:radial-gradient(circle at calc(var(--cut) * .8) 50%,transparent 7px,#000 8px)}
+
+/* wordmark: narrow name over a wide stamp line */
+.wm{display:inline-flex;flex-direction:column;text-decoration:none;color:var(--tag);line-height:.8}
+.wm b{font:900 28px/0.8 var(--display);font-stretch:62%;letter-spacing:.01em;text-transform:uppercase}
+.wm span{font:700 9.5px/1 var(--display);font-stretch:150%;letter-spacing:.32em;text-transform:uppercase;color:var(--sodium);margin-top:5px}
+
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border:2px solid var(--tag);color:var(--tag);background:transparent;font:700 15px/1 var(--text);text-decoration:none;cursor:pointer;transition:background .15s,color .15s}
+.btn:hover{background:var(--tag);color:var(--ink)}
+.btn.hot{background:var(--sodium);border-color:var(--sodium);color:var(--ink)}
+.btn.hot:hover{background:var(--tag);border-color:var(--tag)}
+.btn svg{width:16px;height:16px}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

@@ -1,0 +1,182 @@
+[
+ {
+  "handle": "bald-head-jason-t-shirt",
+  "title": "Bald Head Jason T-Shirt",
+  "category": "T-Shirt",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "image": "bald-head-jason-t-shirt.jpg",
+  "store_url": "https://stincteamtgf.com/products/bald-head-jason-t-shirt",
+  "price": 60,
+  "sold_out": false,
+  "colours": []
+ },
+ {
+  "handle": "plug-walk-t-shirt",
+  "title": "Plug Walk T-Shirt",
+  "category": "T-Shirt",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "image": "plug-walk-t-shirt.jpg",
+  "store_url": "https://stincteamtgf.com/products/plug-walk-t-shirt",
+  "price": 50,
+  "sold_out": false,
+  "colours": []
+ },
+ {
+  "handle": "electric-stinc-t-shirt",
+  "title": "Electric Stinc T-Shirt",
+  "category": "T-Shirt",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "image": "electric-stinc-t-shirt.jpg",
+  "store_url": "https://stincteamtgf.com/products/electric-stinc-t-shirt",
+  "price": 100,
+  "sold_out": false,
+  "colours": [
+   "Grey",
+   "Green"
+  ]
+ },
+ {
+  "handle": "freddy-vs-jason-t-shirt",
+  "title": "Freddy vs Jason T-Shirt",
+  "category": "T-Shirt",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "image": "freddy-vs-jason-t-shirt.jpg",
+  "store_url": "https://stincteamtgf.com/products/freddy-vs-jason-t-shirt",
+  "price": 80,
+  "sold_out": false,
+  "colours": []
+ },
+ {
+  "handle": "chunky-monkey-skateboard",
+  "title": "Chunky Monkey Skateboard",
+  "category": "Skateboard",
+  "sizes": [
+   "One size"
+  ],
+  "image": "chunky-monkey-skateboard.jpg",
+  "store_url": "https://stincteamtgf.com/products/chunky-monkey-skateboard",
+  "price": 100,
+  "sold_out": false,
+  "colours": []
+ },
+ {
+  "handle": "buddha-chain-skateboard",
+  "title": "Buddha Chain Skateboard",
+  "category": "Skateboard",
+  "sizes": [],
+  "image": "buddha-chain-skateboard.jpg",
+  "store_url": "https://stincteamtgf.com/products/buddha-chain-skateboard",
+  "price": 80,
+  "sold_out": true,
+  "colours": []
+ },
+ {
+  "handle": "stinc-team-vintage-graphic-tee",
+  "title": "Stinc Team Vintage Graphic Tee",
+  "category": "T-Shirt",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "2XL",
+   "3XL"
+  ],
+  "image": "stinc-team-vintage-graphic-tee.jpg",
+  "store_url": "https://stincteamtgf.com/products/stinc-team-vintage-graphic-tee",
+  "price": 60,
+  "sold_out": false,
+  "colours": []
+ },
+ {
+  "handle": "last-dragon-hoodie",
+  "title": "Last Dragon Hoodie",
+  "category": "Hoodie",
+  "sizes": [
+   "S"
+  ],
+  "image": "last-dragon-hoodie.jpg",
+  "store_url": "https://stincteamtgf.com/products/last-dragon-hoodie",
+  "price": 100,
+  "sold_out": false,
+  "colours": []
+ },
+ {
+  "handle": "electric-shorts",
+  "title": "Electric Shorts",
+  "category": "Shorts",
+  "sizes": [
+   "S",
+   "XL"
+  ],
+  "image": "electric-shorts.jpg",
+  "store_url": "https://stincteamtgf.com/products/electric-shorts",
+  "price": 80,
+  "sold_out": false,
+  "colours": []
+ },
+ {
+  "handle": "take-over-tee",
+  "title": "Take Over Tee",
+  "category": "T-Shirt",
+  "sizes": [
+   "S",
+   "2XL",
+   "3XL"
+  ],
+  "image": "take-over-tee.jpg",
+  "store_url": "https://stincteamtgf.com/products/take-over-tee",
+  "price": 60,
+  "sold_out": false,
+  "colours": []
+ },
+ {
+  "handle": "locals-only-t-shirt",
+  "title": "Locals Only T-Shirt",
+  "category": "T-Shirt",
+  "sizes": [
+   "2XL",
+   "3XL"
+  ],
+  "image": "locals-only-t-shirt.jpg",
+  "store_url": "https://stincteamtgf.com/products/locals-only-t-shirt",
+  "price": 75,
+  "sold_out": false,
+  "colours": []
+ },
+ {
+  "handle": "stinc-myers-t-shirt",
+  "title": "Stinc Myers T-Shirt",
+  "category": "T-Shirt",
+  "sizes": [
+   "S",
+   "XL"
+  ],
+  "image": "stinc-myers-t-shirt.jpg",
+  "store_url": "https://stincteamtgf.com/products/stinc-myers-t-shirt",
+  "price": 80,
+  "sold_out": false,
+  "colours": []
+ }
+]

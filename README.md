@@ -14,6 +14,10 @@ python3 ~/Projects/stinc-os-demo/tools/export_live_data.py --platform ~/Projects
 
 The plan, the privacy rules, and the connector states are in `docs/plans/STINC_OS_PRODUCT.md`.
 
+## Ralfy brand system preview
+
+The purple Tag brand package is published at [brand/](brand/index.html) (site, brand guide, email drafts, vision deck, walkthrough, and dashboard). Emails there are previews only and are not sent.
+
 ## Included
 
 - Public snapshot on Overview, Content studio, Campaigns, Opportunities, Commerce, and Fans, including the fan-page network, upcoming queue, content pipeline, score breakdown, activity feed, and sponsor/form counts
