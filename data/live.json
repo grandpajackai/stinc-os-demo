@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-12-02T14:00:08-05:00",
+  "generated_at": "2026-12-02T21:00:07-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -54,7 +54,7 @@
     {
       "label": "Sponsors sent",
       "value": "3",
-      "as_of": "Queued 0 · email cap 3/day",
+      "as_of": "Queued 5 · email cap 5/day",
       "icon": "target",
       "sample": false
     },
@@ -241,7 +241,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 74d old · 122m VOD"
+        "traction_label": "3,540 views · 75d old · 122m VOD"
       },
       "thumb": "assets/clip-thumbs/yt-0hvehnsQp_U_C3.jpg"
     },
@@ -316,7 +316,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 74d old · 122m VOD"
+        "traction_label": "3,540 views · 75d old · 122m VOD"
       }
     },
     {
@@ -376,7 +376,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "2,500 views · 30d old · 137m VOD"
+        "traction_label": "2,500 views · 31d old · 137m VOD"
       }
     },
     {
@@ -396,7 +396,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 74d old · 122m VOD"
+        "traction_label": "3,540 views · 75d old · 122m VOD"
       }
     },
     {
@@ -416,7 +416,7 @@
         "audio": 10.0,
         "chat_hype": 7.6,
         "traction": null,
-        "traction_label": "2,500 views · 30d old · 137m VOD"
+        "traction_label": "2,500 views · 31d old · 137m VOD"
       }
     },
     {
@@ -436,7 +436,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "2,500 views · 30d old · 137m VOD"
+        "traction_label": "2,500 views · 31d old · 137m VOD"
       }
     },
     {
@@ -516,7 +516,7 @@
         "audio": 10.0,
         "chat_hype": 5.2,
         "traction": null,
-        "traction_label": "2,500 views · 30d old · 137m VOD"
+        "traction_label": "2,500 views · 31d old · 137m VOD"
       }
     },
     {
@@ -596,7 +596,7 @@
         "audio": 7.6,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "3,540 views · 74d old · 122m VOD"
+        "traction_label": "3,540 views · 75d old · 122m VOD"
       }
     },
     {
@@ -636,7 +636,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 74d old · 122m VOD"
+        "traction_label": "3,540 views · 75d old · 122m VOD"
       }
     },
     {
@@ -656,7 +656,7 @@
         "audio": 10.0,
         "chat_hype": null,
         "traction": null,
-        "traction_label": "2,500 views · 30d old · 137m VOD"
+        "traction_label": "2,500 views · 31d old · 137m VOD"
       }
     },
     {
@@ -964,8 +964,8 @@
   ],
   "activity": [
     {
-      "at": "2026-12-02T14:00:07-05:00",
-      "at_label": "Wed 2:00 PM ET",
+      "at": "2026-12-02T21:00:07-05:00",
+      "at_label": "Wed 9:00 PM ET",
       "label": "Clips scheduled",
       "detail": "20 fan-page posts queued ahead",
       "count": 20
@@ -1025,31 +1025,31 @@
   ],
   "sponsors": {
     "sent": 3,
-    "queued": 0,
+    "queued": 5,
     "pending_approval": 0,
     "replies": 0,
-    "deals": 5,
-    "needs_manual_form": 6,
+    "deals": 0,
+    "needs_manual_form": 19,
     "watchlist": 4,
     "skipped": 2,
     "bounced": 0,
     "other": 0,
-    "tracked": 20,
-    "daily_cap": 3,
+    "tracked": 33,
+    "daily_cap": 5,
     "forms_queued": 0,
     "forms_submitted": 0,
     "forms_submitted_today": 0,
     "forms_daily_cap": 10,
     "forms_min_spacing_min": 30,
-    "email_daily_cap": 3,
+    "email_daily_cap": 5,
     "by_channel": [
       {
         "channel": "email",
         "sent": 3,
-        "queued": 0,
+        "queued": 5,
         "replies": 0,
         "tracked": 8,
-        "daily_cap": 3
+        "daily_cap": 5
       },
       {
         "channel": "form",
@@ -1058,7 +1058,7 @@
         "submitted_today": 0,
         "daily_cap": 10,
         "min_spacing_min": 30,
-        "needs_manual_form": 6
+        "needs_manual_form": 19
       }
     ]
   },
@@ -1256,7 +1256,7 @@
       "emails_due_today": 2,
       "emails_sent_today": 2,
       "emails_sent_total": 8,
-      "email_daily_cap": 3,
+      "email_daily_cap": 5,
       "forms_submitted_today": 0,
       "forms_submitted": 0,
       "forms_queued": 0,
@@ -1268,9 +1268,9 @@
         "what": "Hands finished clips to the scheduler for Instagram and TikTok at the warm-up pace (2 a day per channel) and records each post’s live link.",
         "cadence": "Every 30 minutes",
         "health": "Healthy",
-        "note": "Scheduled posts publish on time. Live-link check resumes Wed Dec 2, 2:23 PM ET.",
-        "last_run": "Wed Dec 2, 1:53 PM ET",
-        "next_run": "Wed Dec 2, 2:23 PM ET"
+        "note": "Scheduled posts publish on time. Live-link check resumes Wed Dec 2, 9:23 PM ET.",
+        "last_run": "Wed Dec 2, 8:53 PM ET",
+        "next_run": "Wed Dec 2, 9:23 PM ET"
       },
       {
         "name": "Posting watchdog",
@@ -1278,8 +1278,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Wed Dec 2, 1:22 PM ET",
-        "next_run": "Wed Dec 2, 2:22 PM ET"
+        "last_run": "Wed Dec 2, 8:22 PM ET",
+        "next_run": "Wed Dec 2, 9:22 PM ET"
       },
       {
         "name": "Content engine",
@@ -1287,17 +1287,17 @@
         "cadence": "Daily 11:00 AM, 6:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Wed Dec 2, 11:00 AM ET",
-        "next_run": "Wed Dec 2, 6:00 PM ET"
+        "last_run": "Wed Dec 2, 6:00 PM ET",
+        "next_run": "Thu Dec 3, 11:00 AM ET"
       },
       {
         "name": "Brand email sender",
         "what": "Sends partner emails on weekdays, 3 a day at most, with one follow-up after 7 days.",
-        "cadence": "Weekdays 10:30 AM, 12:45 PM, 3:00 PM ET",
-        "health": "Attention",
-        "note": "Last run reported a problem",
-        "last_run": "Wed Dec 2, 12:54 PM ET",
-        "next_run": "Wed Dec 2, 3:00 PM ET"
+        "cadence": "Weekdays 10:30 AM, 11:45 AM, 12:45 PM, 2:00 PM, 3:00 PM ET",
+        "health": "Healthy",
+        "note": "",
+        "last_run": "Wed Dec 2, 3:13 PM ET",
+        "next_run": "Thu Dec 3, 10:30 AM ET"
       },
       {
         "name": "Public snapshot refresh",
@@ -1305,8 +1305,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Wed Dec 2, 9:00 AM ET",
-        "next_run": "Wed Dec 2, 9:00 PM ET"
+        "last_run": "Wed Dec 2, 2:00 PM ET",
+        "next_run": "Thu Dec 3, 9:00 AM ET"
       },
       {
         "name": "Partner-form routine",
@@ -1315,7 +1315,7 @@
         "health": "Scheduled",
         "note": "",
         "last_run": "",
-        "next_run": "Wed Dec 2, 2:15 PM ET"
+        "next_run": "Thu Dec 3, 10:15 AM ET"
       },
       {
         "name": "Outreach check-in",
@@ -1324,7 +1324,7 @@
         "health": "Scheduled",
         "note": "",
         "last_run": "",
-        "next_run": "Wed Dec 2, 3:30 PM ET"
+        "next_run": "Thu Dec 3, 3:30 PM ET"
       },
       {
         "name": "Warm-up ramp review",
