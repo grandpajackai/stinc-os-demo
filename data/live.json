@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-12-03T09:00:07-05:00",
+  "generated_at": "2026-12-03T14:00:06-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -53,8 +53,8 @@
     },
     {
       "label": "Sponsors sent",
-      "value": "3",
-      "as_of": "Queued 5 · email cap 5/day",
+      "value": "6",
+      "as_of": "Queued 2 · email cap 5/day",
       "icon": "target",
       "sample": false
     },
@@ -220,7 +220,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,016 views · 30d old · 150m VOD"
+        "traction_label": "3,016 views · 31d old · 150m VOD"
       },
       "thumb": "assets/clip-thumbs/yt-3z6nfKs4-Tw_C4.jpg"
     },
@@ -259,26 +259,6 @@
       "thumb": "assets/clip-thumbs/yt-aINQ_DN8GJU_C3.jpg"
     },
     {
-      "id": "yt-3z6nfKs4-Tw_C5",
-      "title": "Ralfy the Plug The Best of the Best",
-      "hook": "Ralfy the Plug The Best of the Best",
-      "viral": 8.4,
-      "score": 7.0,
-      "duration_s": 87.4,
-      "kind": "stream",
-      "status": "Needs review",
-      "watch_url": "https://www.youtube.com/watch?v=3z6nfKs4-Tw",
-      "source_label": "YouTube · public VOD",
-      "breakdown": {
-        "story": 7.0,
-        "hook": 10.0,
-        "audio": 10.0,
-        "chat_hype": 10.0,
-        "traction": null,
-        "traction_label": "3,016 views · 30d old · 150m VOD"
-      }
-    },
-    {
       "id": "yt-BDP2C6ihc00_C3",
       "title": "Chat, I got to go fuck with my brothers!",
       "hook": "Chat, I got to go fuck with my brothers!",
@@ -295,9 +275,29 @@
         "audio": 7.3,
         "chat_hype": 9.4,
         "traction": null,
-        "traction_label": "2,619 views · 27d old · 160m VOD"
+        "traction_label": "2,619 views · 28d old · 160m VOD"
       },
       "thumb": "assets/clip-thumbs/yt-BDP2C6ihc00_C3.jpg"
+    },
+    {
+      "id": "yt-3z6nfKs4-Tw_C5",
+      "title": "Ralfy the Plug The Best of the Best",
+      "hook": "Ralfy the Plug The Best of the Best",
+      "viral": 8.3,
+      "score": 7.0,
+      "duration_s": 87.4,
+      "kind": "stream",
+      "status": "Needs review",
+      "watch_url": "https://www.youtube.com/watch?v=3z6nfKs4-Tw",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 7.0,
+        "hook": 10.0,
+        "audio": 10.0,
+        "chat_hype": 10.0,
+        "traction": null,
+        "traction_label": "3,016 views · 31d old · 150m VOD"
+      }
     },
     {
       "id": "yt-0hvehnsQp_U_C5",
@@ -336,7 +336,7 @@
         "audio": 10.0,
         "chat_hype": 7.6,
         "traction": null,
-        "traction_label": "3,016 views · 30d old · 150m VOD"
+        "traction_label": "3,016 views · 31d old · 150m VOD"
       }
     },
     {
@@ -356,7 +356,7 @@
         "audio": 10.0,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "2,619 views · 27d old · 160m VOD"
+        "traction_label": "2,619 views · 28d old · 160m VOD"
       }
     },
     {
@@ -456,7 +456,7 @@
         "audio": 10.0,
         "chat_hype": 9.9,
         "traction": null,
-        "traction_label": "457 views · 24d old · 4m VOD"
+        "traction_label": "457 views · 25d old · 4m VOD"
       }
     },
     {
@@ -476,7 +476,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "457 views · 24d old · 4m VOD"
+        "traction_label": "457 views · 25d old · 4m VOD"
       }
     },
     {
@@ -496,7 +496,7 @@
         "audio": null,
         "chat_hype": null,
         "traction": 7.7,
-        "traction_label": "113,879 views · 283d old · 2m VOD"
+        "traction_label": "113,879 views · 284d old · 2m VOD"
       }
     },
     {
@@ -536,7 +536,7 @@
         "audio": 10.0,
         "chat_hype": 8.8,
         "traction": null,
-        "traction_label": "2,619 views · 27d old · 160m VOD"
+        "traction_label": "2,619 views · 28d old · 160m VOD"
       }
     },
     {
@@ -556,7 +556,7 @@
         "audio": 10.0,
         "chat_hype": 8.8,
         "traction": null,
-        "traction_label": "2,619 views · 27d old · 160m VOD"
+        "traction_label": "2,619 views · 28d old · 160m VOD"
       }
     },
     {
@@ -576,7 +576,7 @@
         "audio": 10.0,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "457 views · 24d old · 4m VOD"
+        "traction_label": "457 views · 25d old · 4m VOD"
       }
     },
     {
@@ -616,7 +616,7 @@
         "audio": 10.0,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "3,016 views · 30d old · 150m VOD"
+        "traction_label": "3,016 views · 31d old · 150m VOD"
       }
     },
     {
@@ -676,7 +676,7 @@
         "audio": null,
         "chat_hype": null,
         "traction": 10.0,
-        "traction_label": "113,879 views · 283d old · 2m VOD"
+        "traction_label": "113,879 views · 284d old · 2m VOD"
       }
     },
     {
@@ -696,7 +696,7 @@
         "audio": 10.0,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "3,016 views · 30d old · 150m VOD"
+        "traction_label": "3,016 views · 31d old · 150m VOD"
       }
     },
     {
@@ -716,14 +716,14 @@
         "audio": null,
         "chat_hype": null,
         "traction": 5.0,
-        "traction_label": "113,879 views · 283d old · 2m VOD"
+        "traction_label": "113,879 views · 284d old · 2m VOD"
       }
     },
     {
       "id": "yt-BDP2C6ihc00_C4",
       "title": "Chat, I Found a Lapras That Was One of One!",
       "hook": "Lapras, and it was one of one / He's 8'2 and 485 pounds",
-      "viral": 6.9,
+      "viral": 6.8,
       "score": 9.0,
       "duration_s": 18.1,
       "kind": "stream",
@@ -736,7 +736,7 @@
         "audio": 6.1,
         "chat_hype": 6.6,
         "traction": null,
-        "traction_label": "2,619 views · 27d old · 160m VOD"
+        "traction_label": "2,619 views · 28d old · 160m VOD"
       }
     },
     {
@@ -756,7 +756,7 @@
         "audio": 0.2,
         "chat_hype": 6.0,
         "traction": null,
-        "traction_label": "2,797 views · 69d old · 110m VOD"
+        "traction_label": "2,797 views · 70d old · 110m VOD"
       }
     },
     {
@@ -776,7 +776,7 @@
         "audio": 2.3,
         "chat_hype": 6.0,
         "traction": null,
-        "traction_label": "2,797 views · 69d old · 110m VOD"
+        "traction_label": "2,797 views · 70d old · 110m VOD"
       }
     },
     {
@@ -796,7 +796,7 @@
         "audio": 0.0,
         "chat_hype": null,
         "traction": null,
-        "traction_label": "2,797 views · 69d old · 110m VOD"
+        "traction_label": "2,797 views · 70d old · 110m VOD"
       }
     }
   ],
@@ -964,11 +964,18 @@
   ],
   "activity": [
     {
-      "at": "2026-12-03T09:00:06-05:00",
-      "at_label": "Thu 9:00 AM ET",
+      "at": "2026-12-03T14:00:06-05:00",
+      "at_label": "Thu 2:00 PM ET",
       "label": "Clips scheduled",
       "detail": "20 fan-page posts queued ahead",
       "count": 20
+    },
+    {
+      "at": "2026-12-03T12:00:00-05:00",
+      "at_label": "Thu Dec 3 ET",
+      "label": "Outreach sent",
+      "detail": "3 emails (count only)",
+      "count": 3
     },
     {
       "at": "2026-12-02T12:00:00-05:00",
@@ -1024,8 +1031,8 @@
     }
   ],
   "sponsors": {
-    "sent": 3,
-    "queued": 5,
+    "sent": 6,
+    "queued": 2,
     "pending_approval": 0,
     "replies": 0,
     "deals": 0,
@@ -1045,8 +1052,8 @@
     "by_channel": [
       {
         "channel": "email",
-        "sent": 3,
-        "queued": 5,
+        "sent": 6,
+        "queued": 2,
         "replies": 0,
         "tracked": 8,
         "daily_cap": 5
@@ -1254,8 +1261,8 @@
     },
     "outreach_today": {
       "emails_due_today": 0,
-      "emails_sent_today": 0,
-      "emails_sent_total": 8,
+      "emails_sent_today": 3,
+      "emails_sent_total": 11,
       "email_daily_cap": 5,
       "forms_submitted_today": 0,
       "forms_submitted": 0,
@@ -1268,9 +1275,9 @@
         "what": "Hands finished clips to the scheduler for Instagram and TikTok at the warm-up pace (2 a day per channel) and records each post’s live link.",
         "cadence": "Every 30 minutes",
         "health": "Healthy",
-        "note": "Scheduled posts publish on time. Live-link check resumes Thu Dec 3, 9:23 AM ET.",
-        "last_run": "Thu Dec 3, 8:53 AM ET",
-        "next_run": "Thu Dec 3, 9:23 AM ET"
+        "note": "Scheduled posts publish on time. Live-link check resumes Thu Dec 3, 2:24 PM ET.",
+        "last_run": "Thu Dec 3, 1:54 PM ET",
+        "next_run": "Thu Dec 3, 2:24 PM ET"
       },
       {
         "name": "Posting watchdog",
@@ -1278,8 +1285,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Thu Dec 3, 8:22 AM ET",
-        "next_run": "Thu Dec 3, 9:22 AM ET"
+        "last_run": "Thu Dec 3, 1:22 PM ET",
+        "next_run": "Thu Dec 3, 2:22 PM ET"
       },
       {
         "name": "Content engine",
@@ -1287,8 +1294,8 @@
         "cadence": "Daily 11:00 AM, 6:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Wed Dec 2, 6:00 PM ET",
-        "next_run": "Thu Dec 3, 11:00 AM ET"
+        "last_run": "Thu Dec 3, 11:00 AM ET",
+        "next_run": "Thu Dec 3, 6:00 PM ET"
       },
       {
         "name": "Brand email sender",
@@ -1296,8 +1303,8 @@
         "cadence": "Weekdays 10:30 AM, 11:45 AM, 12:45 PM, 2:00 PM, 3:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Wed Dec 2, 3:13 PM ET",
-        "next_run": "Thu Dec 3, 10:30 AM ET"
+        "last_run": "Thu Dec 3, 2:00 PM ET",
+        "next_run": "Thu Dec 3, 3:00 PM ET"
       },
       {
         "name": "Public snapshot refresh",
@@ -1305,8 +1312,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Wed Dec 2, 9:00 PM ET",
-        "next_run": "Thu Dec 3, 2:00 PM ET"
+        "last_run": "Thu Dec 3, 9:00 AM ET",
+        "next_run": "Thu Dec 3, 9:00 PM ET"
       },
       {
         "name": "Partner-form routine",
@@ -1315,7 +1322,7 @@
         "health": "Scheduled",
         "note": "",
         "last_run": "",
-        "next_run": "Thu Dec 3, 10:15 AM ET"
+        "next_run": "Thu Dec 3, 2:15 PM ET"
       },
       {
         "name": "Outreach check-in",
