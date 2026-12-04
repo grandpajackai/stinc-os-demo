@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-12-03T21:00:04-05:00",
+  "generated_at": "2026-12-04T09:00:07-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -964,8 +964,8 @@
   ],
   "activity": [
     {
-      "at": "2026-12-03T21:00:03-05:00",
-      "at_label": "Thu 9:00 PM ET",
+      "at": "2026-12-04T09:00:06-05:00",
+      "at_label": "Fri 9:00 AM ET",
       "label": "Clips scheduled",
       "detail": "20 fan-page posts queued ahead",
       "count": 20
@@ -1195,7 +1195,7 @@
   },
   "ops": {
     "today": {
-      "date": "Thu Dec 3",
+      "date": "Fri Dec 4",
       "channels": [
         {
           "channel": "Instagram",
@@ -1261,7 +1261,7 @@
     },
     "outreach_today": {
       "emails_due_today": 0,
-      "emails_sent_today": 5,
+      "emails_sent_today": 0,
       "emails_sent_total": 13,
       "email_daily_cap": 5,
       "forms_submitted_today": 0,
@@ -1275,9 +1275,9 @@
         "what": "Hands finished clips to the scheduler for Instagram and TikTok at the warm-up pace (2 a day per channel) and records each post’s live link.",
         "cadence": "Every 30 minutes",
         "health": "Healthy",
-        "note": "Scheduled posts publish on time. Live-link check resumes Thu Dec 3, 9:24 PM ET.",
-        "last_run": "Thu Dec 3, 8:54 PM ET",
-        "next_run": "Thu Dec 3, 9:24 PM ET"
+        "note": "Scheduled posts publish on time. Live-link check resumes Fri Dec 4, 9:24 AM ET.",
+        "last_run": "Fri Dec 4, 8:54 AM ET",
+        "next_run": "Fri Dec 4, 9:24 AM ET"
       },
       {
         "name": "Posting watchdog",
@@ -1285,8 +1285,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Thu Dec 3, 8:22 PM ET",
-        "next_run": "Thu Dec 3, 9:22 PM ET"
+        "last_run": "Fri Dec 4, 8:22 AM ET",
+        "next_run": "Fri Dec 4, 9:22 AM ET"
       },
       {
         "name": "Content engine",
@@ -1312,8 +1312,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Thu Dec 3, 2:00 PM ET",
-        "next_run": "Fri Dec 4, 9:00 AM ET"
+        "last_run": "Thu Dec 3, 9:00 PM ET",
+        "next_run": "Fri Dec 4, 2:00 PM ET"
       },
       {
         "name": "Partner-form routine",
