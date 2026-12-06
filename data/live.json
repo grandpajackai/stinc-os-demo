@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-12-05T14:00:03-05:00",
+  "generated_at": "2026-12-05T21:00:04-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -241,7 +241,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 77d old · 122m VOD"
+        "traction_label": "3,540 views · 78d old · 122m VOD"
       },
       "thumb": "assets/clip-thumbs/yt-0hvehnsQp_U_C3.jpg"
     },
@@ -316,7 +316,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 77d old · 122m VOD"
+        "traction_label": "3,540 views · 78d old · 122m VOD"
       }
     },
     {
@@ -376,7 +376,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 77d old · 122m VOD"
+        "traction_label": "3,540 views · 78d old · 122m VOD"
       }
     },
     {
@@ -396,7 +396,7 @@
         "audio": 10.0,
         "chat_hype": 7.6,
         "traction": null,
-        "traction_label": "2,500 views · 33d old · 137m VOD"
+        "traction_label": "2,500 views · 34d old · 137m VOD"
       }
     },
     {
@@ -416,7 +416,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "2,500 views · 33d old · 137m VOD"
+        "traction_label": "2,500 views · 34d old · 137m VOD"
       }
     },
     {
@@ -436,27 +436,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "2,500 views · 33d old · 137m VOD"
-      }
-    },
-    {
-      "id": "yt-OOUfkTwGgEw_C2",
-      "title": "Why won't it rotate? / Wipe this off",
-      "hook": "Why won't it rotate? / Wipe this off",
-      "viral": 8.0,
-      "score": 9.0,
-      "duration_s": 45.8,
-      "kind": "stream",
-      "status": "Rendered",
-      "watch_url": "https://www.youtube.com/watch?v=OOUfkTwGgEw",
-      "source_label": "YouTube · public VOD",
-      "breakdown": {
-        "story": 9.0,
-        "hook": 6.8,
-        "audio": 10.0,
-        "chat_hype": 9.9,
-        "traction": null,
-        "traction_label": "457 views · 27d old · 4m VOD"
+        "traction_label": "2,500 views · 34d old · 137m VOD"
       }
     },
     {
@@ -516,7 +496,7 @@
         "audio": 10.0,
         "chat_hype": 5.2,
         "traction": null,
-        "traction_label": "2,500 views · 33d old · 137m VOD"
+        "traction_label": "2,500 views · 34d old · 137m VOD"
       }
     },
     {
@@ -580,6 +560,26 @@
       }
     },
     {
+      "id": "yt-OOUfkTwGgEw_C2",
+      "title": "Why won't it rotate? / Wipe this off",
+      "hook": "Why won't it rotate? / Wipe this off",
+      "viral": 7.9,
+      "score": 9.0,
+      "duration_s": 45.8,
+      "kind": "stream",
+      "status": "Rendered",
+      "watch_url": "https://www.youtube.com/watch?v=OOUfkTwGgEw",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 9.0,
+        "hook": 6.8,
+        "audio": 10.0,
+        "chat_hype": 9.9,
+        "traction": null,
+        "traction_label": "457 views · 27d old · 4m VOD"
+      }
+    },
+    {
       "id": "yt-0hvehnsQp_U_C2",
       "title": "No, you wouldn't, bro / He was having it",
       "hook": "No, you wouldn't, bro / He was having it",
@@ -596,7 +596,7 @@
         "audio": 7.6,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "3,540 views · 77d old · 122m VOD"
+        "traction_label": "3,540 views · 78d old · 122m VOD"
       }
     },
     {
@@ -636,7 +636,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 77d old · 122m VOD"
+        "traction_label": "3,540 views · 78d old · 122m VOD"
       }
     },
     {
@@ -656,7 +656,7 @@
         "audio": 10.0,
         "chat_hype": null,
         "traction": null,
-        "traction_label": "2,500 views · 33d old · 137m VOD"
+        "traction_label": "2,500 views · 34d old · 137m VOD"
       }
     },
     {
@@ -964,8 +964,8 @@
   ],
   "activity": [
     {
-      "at": "2026-12-05T14:00:03-05:00",
-      "at_label": "Sat 2:00 PM ET",
+      "at": "2026-12-05T21:00:04-05:00",
+      "at_label": "Sat 9:00 PM ET",
       "label": "Clips scheduled",
       "detail": "20 fan-page posts queued ahead",
       "count": 20
@@ -1275,9 +1275,9 @@
         "what": "Hands finished clips to the scheduler for Instagram and TikTok at the warm-up pace (2 a day per channel) and records each post’s live link.",
         "cadence": "Every 30 minutes",
         "health": "Healthy",
-        "note": "Scheduled posts publish on time. Live-link check resumes Sat Dec 5, 2:11 PM ET.",
-        "last_run": "Sat Dec 5, 1:41 PM ET",
-        "next_run": "Sat Dec 5, 2:11 PM ET"
+        "note": "Scheduled posts publish on time. Live-link check resumes Sat Dec 5, 9:06 PM ET.",
+        "last_run": "Sat Dec 5, 8:36 PM ET",
+        "next_run": "Sat Dec 5, 9:06 PM ET"
       },
       {
         "name": "Posting watchdog",
@@ -1285,8 +1285,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sat Dec 5, 1:41 PM ET",
-        "next_run": "Sat Dec 5, 2:41 PM ET"
+        "last_run": "Sat Dec 5, 8:06 PM ET",
+        "next_run": "Sat Dec 5, 9:06 PM ET"
       },
       {
         "name": "Content engine",
@@ -1294,8 +1294,8 @@
         "cadence": "Daily 11:00 AM, 6:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sat Dec 5, 11:00 AM ET",
-        "next_run": "Sat Dec 5, 6:00 PM ET"
+        "last_run": "Sat Dec 5, 6:00 PM ET",
+        "next_run": "Sun Dec 6, 11:00 AM ET"
       },
       {
         "name": "Public snapshot refresh",
@@ -1303,8 +1303,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sat Dec 5, 9:00 AM ET",
-        "next_run": "Sat Dec 5, 9:00 PM ET"
+        "last_run": "Sat Dec 5, 2:00 PM ET",
+        "next_run": "Sun Dec 6, 9:00 AM ET"
       },
       {
         "name": "Partner-form routine",
