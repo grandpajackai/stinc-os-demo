@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-12-06T09:00:04-05:00",
+  "generated_at": "2026-12-06T14:00:04-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -220,7 +220,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,016 views · 33d old · 150m VOD"
+        "traction_label": "3,016 views · 34d old · 150m VOD"
       },
       "thumb": "assets/clip-thumbs/yt-3z6nfKs4-Tw_C4.jpg"
     },
@@ -275,7 +275,7 @@
         "audio": 7.3,
         "chat_hype": 9.4,
         "traction": null,
-        "traction_label": "2,619 views · 30d old · 160m VOD"
+        "traction_label": "2,619 views · 31d old · 160m VOD"
       },
       "thumb": "assets/clip-thumbs/yt-BDP2C6ihc00_C3.jpg"
     },
@@ -296,7 +296,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,016 views · 33d old · 150m VOD"
+        "traction_label": "3,016 views · 34d old · 150m VOD"
       }
     },
     {
@@ -336,7 +336,7 @@
         "audio": 10.0,
         "chat_hype": 7.6,
         "traction": null,
-        "traction_label": "3,016 views · 33d old · 150m VOD"
+        "traction_label": "3,016 views · 34d old · 150m VOD"
       }
     },
     {
@@ -356,7 +356,7 @@
         "audio": 10.0,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "2,619 views · 30d old · 160m VOD"
+        "traction_label": "2,619 views · 31d old · 160m VOD"
       }
     },
     {
@@ -456,7 +456,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "457 views · 27d old · 4m VOD"
+        "traction_label": "457 views · 28d old · 4m VOD"
       }
     },
     {
@@ -476,7 +476,7 @@
         "audio": null,
         "chat_hype": null,
         "traction": 7.7,
-        "traction_label": "113,879 views · 286d old · 2m VOD"
+        "traction_label": "113,879 views · 287d old · 2m VOD"
       }
     },
     {
@@ -516,27 +516,7 @@
         "audio": 10.0,
         "chat_hype": 8.8,
         "traction": null,
-        "traction_label": "2,619 views · 30d old · 160m VOD"
-      }
-    },
-    {
-      "id": "yt-BDP2C6ihc00_C5",
-      "title": "I backed off the Mildew / He's 8'2 and 485 pounds",
-      "hook": "I backed off the Mildew / He's 8'2 and 485 pounds",
-      "viral": 7.9,
-      "score": 7.0,
-      "duration_s": 62.9,
-      "kind": "stream",
-      "status": "Needs review",
-      "watch_url": "https://www.youtube.com/watch?v=BDP2C6ihc00",
-      "source_label": "YouTube · public VOD",
-      "breakdown": {
-        "story": 7.0,
-        "hook": 7.9,
-        "audio": 10.0,
-        "chat_hype": 8.8,
-        "traction": null,
-        "traction_label": "2,619 views · 30d old · 160m VOD"
+        "traction_label": "2,619 views · 31d old · 160m VOD"
       }
     },
     {
@@ -556,7 +536,7 @@
         "audio": 10.0,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "457 views · 27d old · 4m VOD"
+        "traction_label": "457 views · 28d old · 4m VOD"
       }
     },
     {
@@ -576,7 +556,27 @@
         "audio": 10.0,
         "chat_hype": 9.9,
         "traction": null,
-        "traction_label": "457 views · 27d old · 4m VOD"
+        "traction_label": "457 views · 28d old · 4m VOD"
+      }
+    },
+    {
+      "id": "yt-BDP2C6ihc00_C5",
+      "title": "I backed off the Mildew / He's 8'2 and 485 pounds",
+      "hook": "I backed off the Mildew / He's 8'2 and 485 pounds",
+      "viral": 7.8,
+      "score": 7.0,
+      "duration_s": 62.9,
+      "kind": "stream",
+      "status": "Needs review",
+      "watch_url": "https://www.youtube.com/watch?v=BDP2C6ihc00",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 7.0,
+        "hook": 7.9,
+        "audio": 10.0,
+        "chat_hype": 8.8,
+        "traction": null,
+        "traction_label": "2,619 views · 31d old · 160m VOD"
       }
     },
     {
@@ -616,7 +616,7 @@
         "audio": 10.0,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "3,016 views · 33d old · 150m VOD"
+        "traction_label": "3,016 views · 34d old · 150m VOD"
       }
     },
     {
@@ -676,27 +676,7 @@
         "audio": null,
         "chat_hype": null,
         "traction": 10.0,
-        "traction_label": "113,879 views · 286d old · 2m VOD"
-      }
-    },
-    {
-      "id": "yt-3z6nfKs4-Tw_C3",
-      "title": "Order your own French toast and tenders",
-      "hook": "You better not have touched my stuff / Here's how serious it was",
-      "viral": 7.2,
-      "score": 8.0,
-      "duration_s": 21.1,
-      "kind": "stream",
-      "status": "Needs review",
-      "watch_url": "https://www.youtube.com/watch?v=3z6nfKs4-Tw",
-      "source_label": "YouTube · public VOD",
-      "breakdown": {
-        "story": 8.0,
-        "hook": 6.5,
-        "audio": 10.0,
-        "chat_hype": 5.4,
-        "traction": null,
-        "traction_label": "3,016 views · 33d old · 150m VOD"
+        "traction_label": "113,879 views · 287d old · 2m VOD"
       }
     },
     {
@@ -716,7 +696,27 @@
         "audio": null,
         "chat_hype": null,
         "traction": 5.0,
-        "traction_label": "113,879 views · 286d old · 2m VOD"
+        "traction_label": "113,879 views · 287d old · 2m VOD"
+      }
+    },
+    {
+      "id": "yt-3z6nfKs4-Tw_C3",
+      "title": "Order your own French toast and tenders",
+      "hook": "You better not have touched my stuff / Here's how serious it was",
+      "viral": 7.1,
+      "score": 8.0,
+      "duration_s": 21.1,
+      "kind": "stream",
+      "status": "Needs review",
+      "watch_url": "https://www.youtube.com/watch?v=3z6nfKs4-Tw",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 8.0,
+        "hook": 6.5,
+        "audio": 10.0,
+        "chat_hype": 5.4,
+        "traction": null,
+        "traction_label": "3,016 views · 34d old · 150m VOD"
       }
     },
     {
@@ -736,7 +736,7 @@
         "audio": 6.1,
         "chat_hype": 6.6,
         "traction": null,
-        "traction_label": "2,619 views · 30d old · 160m VOD"
+        "traction_label": "2,619 views · 31d old · 160m VOD"
       }
     },
     {
@@ -756,7 +756,7 @@
         "audio": 0.2,
         "chat_hype": 6.0,
         "traction": null,
-        "traction_label": "2,797 views · 72d old · 110m VOD"
+        "traction_label": "2,797 views · 73d old · 110m VOD"
       }
     },
     {
@@ -776,7 +776,7 @@
         "audio": 2.3,
         "chat_hype": 6.0,
         "traction": null,
-        "traction_label": "2,797 views · 72d old · 110m VOD"
+        "traction_label": "2,797 views · 73d old · 110m VOD"
       }
     },
     {
@@ -796,7 +796,7 @@
         "audio": 0.0,
         "chat_hype": null,
         "traction": null,
-        "traction_label": "2,797 views · 72d old · 110m VOD"
+        "traction_label": "2,797 views · 73d old · 110m VOD"
       }
     }
   ],
@@ -964,8 +964,8 @@
   ],
   "activity": [
     {
-      "at": "2026-12-06T09:00:04-05:00",
-      "at_label": "Sun 9:00 AM ET",
+      "at": "2026-12-06T14:00:04-05:00",
+      "at_label": "Sun 2:00 PM ET",
       "label": "Clips scheduled",
       "detail": "20 fan-page posts queued ahead",
       "count": 20
@@ -1275,9 +1275,9 @@
         "what": "Hands finished clips to the scheduler for Instagram and TikTok at the warm-up pace (2 a day per channel) and records each post’s live link.",
         "cadence": "Every 30 minutes",
         "health": "Healthy",
-        "note": "Scheduled posts publish on time. Live-link check resumes Sun Dec 6, 9:06 AM ET.",
-        "last_run": "Sun Dec 6, 8:36 AM ET",
-        "next_run": "Sun Dec 6, 9:06 AM ET"
+        "note": "Scheduled posts publish on time. Live-link check resumes Sun Dec 6, 2:06 PM ET.",
+        "last_run": "Sun Dec 6, 1:36 PM ET",
+        "next_run": "Sun Dec 6, 2:06 PM ET"
       },
       {
         "name": "Posting watchdog",
@@ -1285,8 +1285,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sun Dec 6, 8:06 AM ET",
-        "next_run": "Sun Dec 6, 9:06 AM ET"
+        "last_run": "Sun Dec 6, 1:06 PM ET",
+        "next_run": "Sun Dec 6, 2:06 PM ET"
       },
       {
         "name": "Content engine",
@@ -1294,8 +1294,8 @@
         "cadence": "Daily 11:00 AM, 6:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sat Dec 5, 6:00 PM ET",
-        "next_run": "Sun Dec 6, 11:00 AM ET"
+        "last_run": "Sun Dec 6, 11:00 AM ET",
+        "next_run": "Sun Dec 6, 6:00 PM ET"
       },
       {
         "name": "Public snapshot refresh",
@@ -1303,8 +1303,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sat Dec 5, 9:00 PM ET",
-        "next_run": "Sun Dec 6, 2:00 PM ET"
+        "last_run": "Sun Dec 6, 9:00 AM ET",
+        "next_run": "Sun Dec 6, 9:00 PM ET"
       },
       {
         "name": "Partner-form routine",
