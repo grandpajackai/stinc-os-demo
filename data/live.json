@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-12-07T21:00:04-05:00",
+  "generated_at": "2026-12-08T09:00:03-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -964,8 +964,8 @@
   ],
   "activity": [
     {
-      "at": "2026-12-07T21:00:04-05:00",
-      "at_label": "Mon 9:00 PM ET",
+      "at": "2026-12-08T09:00:03-05:00",
+      "at_label": "Tue 9:00 AM ET",
       "label": "Clips scheduled",
       "detail": "20 fan-page posts queued ahead",
       "count": 20
@@ -1195,7 +1195,7 @@
   },
   "ops": {
     "today": {
-      "date": "Mon Dec 7",
+      "date": "Tue Dec 8",
       "channels": [
         {
           "channel": "Instagram",
@@ -1275,9 +1275,9 @@
         "what": "Hands finished clips to the scheduler for Instagram and TikTok at the warm-up pace (2 a day per channel) and records each post’s live link.",
         "cadence": "Every 30 minutes",
         "health": "Healthy",
-        "note": "Scheduled posts publish on time. Live-link check resumes Mon Dec 7, 9:08 PM ET.",
-        "last_run": "Mon Dec 7, 8:38 PM ET",
-        "next_run": "Mon Dec 7, 9:08 PM ET"
+        "note": "Scheduled posts publish on time. Live-link check resumes Tue Dec 8, 9:08 AM ET.",
+        "last_run": "Tue Dec 8, 8:38 AM ET",
+        "next_run": "Tue Dec 8, 9:08 AM ET"
       },
       {
         "name": "Posting watchdog",
@@ -1285,8 +1285,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Mon Dec 7, 8:38 PM ET",
-        "next_run": "Mon Dec 7, 9:38 PM ET"
+        "last_run": "Tue Dec 8, 8:38 AM ET",
+        "next_run": "Tue Dec 8, 9:38 AM ET"
       },
       {
         "name": "Content engine",
@@ -1303,8 +1303,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Mon Dec 7, 2:00 PM ET",
-        "next_run": "Tue Dec 8, 9:00 AM ET"
+        "last_run": "Mon Dec 7, 9:00 PM ET",
+        "next_run": "Tue Dec 8, 2:00 PM ET"
       },
       {
         "name": "Partner-form routine",
