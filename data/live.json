@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-12-09T14:00:03-05:00",
+  "generated_at": "2026-12-09T21:00:06-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -241,7 +241,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 81d old · 122m VOD"
+        "traction_label": "3,540 views · 82d old · 122m VOD"
       },
       "thumb": "assets/clip-thumbs/yt-0hvehnsQp_U_C3.jpg"
     },
@@ -316,7 +316,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 81d old · 122m VOD"
+        "traction_label": "3,540 views · 82d old · 122m VOD"
       }
     },
     {
@@ -376,7 +376,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 81d old · 122m VOD"
+        "traction_label": "3,540 views · 82d old · 122m VOD"
       }
     },
     {
@@ -396,7 +396,7 @@
         "audio": 10.0,
         "chat_hype": 7.6,
         "traction": null,
-        "traction_label": "2,500 views · 37d old · 137m VOD"
+        "traction_label": "2,500 views · 38d old · 137m VOD"
       }
     },
     {
@@ -416,7 +416,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "2,500 views · 37d old · 137m VOD"
+        "traction_label": "2,500 views · 38d old · 137m VOD"
       }
     },
     {
@@ -436,7 +436,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "2,500 views · 37d old · 137m VOD"
+        "traction_label": "2,500 views · 38d old · 137m VOD"
       }
     },
     {
@@ -496,7 +496,7 @@
         "audio": 10.0,
         "chat_hype": 5.2,
         "traction": null,
-        "traction_label": "2,500 views · 37d old · 137m VOD"
+        "traction_label": "2,500 views · 38d old · 137m VOD"
       }
     },
     {
@@ -517,26 +517,6 @@
         "chat_hype": 8.8,
         "traction": null,
         "traction_label": "2,619 views · 34d old · 160m VOD"
-      }
-    },
-    {
-      "id": "yt-OOUfkTwGgEw_C1",
-      "title": "Story 1: What You Looking For, Pogging?",
-      "hook": "What you looking for, Pogging?",
-      "viral": 7.9,
-      "score": 9.0,
-      "duration_s": 29.6,
-      "kind": "stream",
-      "status": "Needs review",
-      "watch_url": "https://www.youtube.com/watch?v=OOUfkTwGgEw",
-      "source_label": "YouTube · public VOD",
-      "breakdown": {
-        "story": 9.0,
-        "hook": 8.7,
-        "audio": 10.0,
-        "chat_hype": 5.4,
-        "traction": null,
-        "traction_label": "457 views · 31d old · 4m VOD"
       }
     },
     {
@@ -580,6 +560,26 @@
       }
     },
     {
+      "id": "yt-OOUfkTwGgEw_C1",
+      "title": "Story 1: What You Looking For, Pogging?",
+      "hook": "What you looking for, Pogging?",
+      "viral": 7.8,
+      "score": 9.0,
+      "duration_s": 29.6,
+      "kind": "stream",
+      "status": "Needs review",
+      "watch_url": "https://www.youtube.com/watch?v=OOUfkTwGgEw",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 9.0,
+        "hook": 8.7,
+        "audio": 10.0,
+        "chat_hype": 5.4,
+        "traction": null,
+        "traction_label": "457 views · 31d old · 4m VOD"
+      }
+    },
+    {
       "id": "yt-0hvehnsQp_U_C2",
       "title": "No, you wouldn't, bro / He was having it",
       "hook": "No, you wouldn't, bro / He was having it",
@@ -596,7 +596,7 @@
         "audio": 7.6,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "3,540 views · 81d old · 122m VOD"
+        "traction_label": "3,540 views · 82d old · 122m VOD"
       }
     },
     {
@@ -636,7 +636,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 81d old · 122m VOD"
+        "traction_label": "3,540 views · 82d old · 122m VOD"
       }
     },
     {
@@ -656,7 +656,7 @@
         "audio": 10.0,
         "chat_hype": null,
         "traction": null,
-        "traction_label": "2,500 views · 37d old · 137m VOD"
+        "traction_label": "2,500 views · 38d old · 137m VOD"
       }
     },
     {
@@ -964,8 +964,8 @@
   ],
   "activity": [
     {
-      "at": "2026-12-09T14:00:03-05:00",
-      "at_label": "Wed 2:00 PM ET",
+      "at": "2026-12-09T21:00:06-05:00",
+      "at_label": "Wed 9:00 PM ET",
       "label": "Clips scheduled",
       "detail": "20 fan-page posts queued ahead",
       "count": 20
@@ -1275,9 +1275,9 @@
         "what": "Hands finished clips to the scheduler for Instagram and TikTok at the warm-up pace (2 a day per channel) and records each post’s live link.",
         "cadence": "Every 30 minutes",
         "health": "Healthy",
-        "note": "Scheduled posts publish on time. Live-link check resumes Wed Dec 9, 2:08 PM ET.",
-        "last_run": "Wed Dec 9, 1:38 PM ET",
-        "next_run": "Wed Dec 9, 2:08 PM ET"
+        "note": "Scheduled posts publish on time. Live-link check resumes Wed Dec 9, 9:08 PM ET.",
+        "last_run": "Wed Dec 9, 8:38 PM ET",
+        "next_run": "Wed Dec 9, 9:08 PM ET"
       },
       {
         "name": "Posting watchdog",
@@ -1285,8 +1285,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Wed Dec 9, 1:38 PM ET",
-        "next_run": "Wed Dec 9, 2:38 PM ET"
+        "last_run": "Wed Dec 9, 8:38 PM ET",
+        "next_run": "Wed Dec 9, 9:38 PM ET"
       },
       {
         "name": "Content engine",
@@ -1294,8 +1294,8 @@
         "cadence": "Daily 11:00 AM, 6:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Wed Dec 9, 11:00 AM ET",
-        "next_run": "Wed Dec 9, 6:00 PM ET"
+        "last_run": "Wed Dec 9, 6:00 PM ET",
+        "next_run": "Thu Dec 10, 11:00 AM ET"
       },
       {
         "name": "Public snapshot refresh",
@@ -1303,8 +1303,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Wed Dec 9, 9:00 AM ET",
-        "next_run": "Wed Dec 9, 9:00 PM ET"
+        "last_run": "Wed Dec 9, 2:00 PM ET",
+        "next_run": "Thu Dec 10, 9:00 AM ET"
       },
       {
         "name": "Partner-form routine",
@@ -1313,7 +1313,7 @@
         "health": "Scheduled",
         "note": "",
         "last_run": "",
-        "next_run": "Wed Dec 9, 2:15 PM ET"
+        "next_run": "Thu Dec 10, 10:15 AM ET"
       },
       {
         "name": "Outreach check-in",
@@ -1322,7 +1322,7 @@
         "health": "Scheduled",
         "note": "",
         "last_run": "",
-        "next_run": "Wed Dec 9, 3:30 PM ET"
+        "next_run": "Thu Dec 10, 3:30 PM ET"
       },
       {
         "name": "Warm-up ramp review",
