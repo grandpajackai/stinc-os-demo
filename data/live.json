@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-12-11T14:00:07-05:00",
+  "generated_at": "2026-12-11T21:00:03-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -241,7 +241,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 83d old · 122m VOD"
+        "traction_label": "3,540 views · 84d old · 122m VOD"
       },
       "thumb": "assets/clip-thumbs/yt-0hvehnsQp_U_C3.jpg"
     },
@@ -316,27 +316,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 83d old · 122m VOD"
-      }
-    },
-    {
-      "id": "yt-3z6nfKs4-Tw_C2",
-      "title": "Bro, do you pre-order food? / Here's why",
-      "hook": "Bro, do you pre-order food? / Here's why",
-      "viral": 8.2,
-      "score": 9.0,
-      "duration_s": 49.1,
-      "kind": "stream",
-      "status": "Rendered",
-      "watch_url": "https://www.youtube.com/watch?v=3z6nfKs4-Tw",
-      "source_label": "YouTube · public VOD",
-      "breakdown": {
-        "story": 9.0,
-        "hook": 9.0,
-        "audio": 10.0,
-        "chat_hype": 7.6,
-        "traction": null,
-        "traction_label": "3,016 views · 39d old · 150m VOD"
+        "traction_label": "3,540 views · 84d old · 122m VOD"
       }
     },
     {
@@ -376,7 +356,27 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 83d old · 122m VOD"
+        "traction_label": "3,540 views · 84d old · 122m VOD"
+      }
+    },
+    {
+      "id": "yt-3z6nfKs4-Tw_C2",
+      "title": "Bro, do you pre-order food? / Here's why",
+      "hook": "Bro, do you pre-order food? / Here's why",
+      "viral": 8.1,
+      "score": 9.0,
+      "duration_s": 49.1,
+      "kind": "stream",
+      "status": "Rendered",
+      "watch_url": "https://www.youtube.com/watch?v=3z6nfKs4-Tw",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 9.0,
+        "hook": 9.0,
+        "audio": 10.0,
+        "chat_hype": 7.6,
+        "traction": null,
+        "traction_label": "3,016 views · 39d old · 150m VOD"
       }
     },
     {
@@ -396,7 +396,7 @@
         "audio": 10.0,
         "chat_hype": 7.6,
         "traction": null,
-        "traction_label": "2,500 views · 39d old · 137m VOD"
+        "traction_label": "2,500 views · 40d old · 137m VOD"
       }
     },
     {
@@ -416,7 +416,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "2,500 views · 39d old · 137m VOD"
+        "traction_label": "2,500 views · 40d old · 137m VOD"
       }
     },
     {
@@ -436,7 +436,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "2,500 views · 39d old · 137m VOD"
+        "traction_label": "2,500 views · 40d old · 137m VOD"
       }
     },
     {
@@ -496,7 +496,7 @@
         "audio": 10.0,
         "chat_hype": 5.2,
         "traction": null,
-        "traction_label": "2,500 views · 39d old · 137m VOD"
+        "traction_label": "2,500 views · 40d old · 137m VOD"
       }
     },
     {
@@ -596,7 +596,7 @@
         "audio": 7.6,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "3,540 views · 83d old · 122m VOD"
+        "traction_label": "3,540 views · 84d old · 122m VOD"
       }
     },
     {
@@ -636,7 +636,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 83d old · 122m VOD"
+        "traction_label": "3,540 views · 84d old · 122m VOD"
       }
     },
     {
@@ -656,7 +656,7 @@
         "audio": 10.0,
         "chat_hype": null,
         "traction": null,
-        "traction_label": "2,500 views · 39d old · 137m VOD"
+        "traction_label": "2,500 views · 40d old · 137m VOD"
       }
     },
     {
@@ -964,8 +964,8 @@
   ],
   "activity": [
     {
-      "at": "2026-12-11T14:00:07-05:00",
-      "at_label": "Fri 2:00 PM ET",
+      "at": "2026-12-11T21:00:03-05:00",
+      "at_label": "Fri 9:00 PM ET",
       "label": "Clips scheduled",
       "detail": "20 fan-page posts queued ahead",
       "count": 20
@@ -1275,9 +1275,9 @@
         "what": "Hands finished clips to the scheduler for Instagram and TikTok at the warm-up pace (2 a day per channel) and records each post’s live link.",
         "cadence": "Every 30 minutes",
         "health": "Healthy",
-        "note": "Scheduled posts publish on time. Live-link check resumes Fri Dec 11, 2:09 PM ET.",
-        "last_run": "Fri Dec 11, 1:39 PM ET",
-        "next_run": "Fri Dec 11, 2:09 PM ET"
+        "note": "Scheduled posts publish on time. Live-link check resumes Fri Dec 11, 9:09 PM ET.",
+        "last_run": "Fri Dec 11, 8:39 PM ET",
+        "next_run": "Fri Dec 11, 9:09 PM ET"
       },
       {
         "name": "Posting watchdog",
@@ -1285,8 +1285,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Fri Dec 11, 1:38 PM ET",
-        "next_run": "Fri Dec 11, 2:38 PM ET"
+        "last_run": "Fri Dec 11, 8:39 PM ET",
+        "next_run": "Fri Dec 11, 9:39 PM ET"
       },
       {
         "name": "Content engine",
@@ -1294,8 +1294,8 @@
         "cadence": "Daily 11:00 AM, 6:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Fri Dec 11, 11:00 AM ET",
-        "next_run": "Fri Dec 11, 6:00 PM ET"
+        "last_run": "Fri Dec 11, 6:00 PM ET",
+        "next_run": "Sat Dec 12, 11:00 AM ET"
       },
       {
         "name": "Public snapshot refresh",
@@ -1303,8 +1303,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Fri Dec 11, 9:00 AM ET",
-        "next_run": "Fri Dec 11, 9:00 PM ET"
+        "last_run": "Fri Dec 11, 2:00 PM ET",
+        "next_run": "Sat Dec 12, 9:00 AM ET"
       },
       {
         "name": "Partner-form routine",
@@ -1313,7 +1313,7 @@
         "health": "Scheduled",
         "note": "",
         "last_run": "",
-        "next_run": "Fri Dec 11, 2:15 PM ET"
+        "next_run": "Mon Dec 14, 10:15 AM ET"
       },
       {
         "name": "Outreach check-in",
@@ -1322,7 +1322,7 @@
         "health": "Scheduled",
         "note": "",
         "last_run": "",
-        "next_run": "Fri Dec 11, 3:30 PM ET"
+        "next_run": "Mon Dec 14, 3:30 PM ET"
       },
       {
         "name": "Warm-up ramp review",
