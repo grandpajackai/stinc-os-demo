@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-12-13T14:00:06-05:00",
+  "generated_at": "2026-12-13T21:00:06-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -241,7 +241,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 85d old · 122m VOD"
+        "traction_label": "3,540 views · 86d old · 122m VOD"
       },
       "thumb": "assets/clip-thumbs/yt-0hvehnsQp_U_C3.jpg"
     },
@@ -316,7 +316,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 85d old · 122m VOD"
+        "traction_label": "3,540 views · 86d old · 122m VOD"
       }
     },
     {
@@ -356,7 +356,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 85d old · 122m VOD"
+        "traction_label": "3,540 views · 86d old · 122m VOD"
       }
     },
     {
@@ -396,27 +396,7 @@
         "audio": 10.0,
         "chat_hype": 7.6,
         "traction": null,
-        "traction_label": "2,500 views · 41d old · 137m VOD"
-      }
-    },
-    {
-      "id": "yt-gEQumoX0cZ8_C3",
-      "title": "Dude that was fucking insane / Here's why",
-      "hook": "Dude that was fucking insane / Here's why",
-      "viral": 8.1,
-      "score": 9.0,
-      "duration_s": 24.9,
-      "kind": "stream",
-      "status": "Rendered",
-      "watch_url": "https://www.youtube.com/watch?v=gEQumoX0cZ8",
-      "source_label": "YouTube · public VOD",
-      "breakdown": {
-        "story": 9.0,
-        "hook": 7.0,
-        "audio": 10.0,
-        "chat_hype": 10.0,
-        "traction": null,
-        "traction_label": "2,500 views · 41d old · 137m VOD"
+        "traction_label": "2,500 views · 42d old · 137m VOD"
       }
     },
     {
@@ -436,7 +416,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "2,500 views · 41d old · 137m VOD"
+        "traction_label": "2,500 views · 42d old · 137m VOD"
       }
     },
     {
@@ -480,6 +460,26 @@
       }
     },
     {
+      "id": "yt-gEQumoX0cZ8_C3",
+      "title": "Dude that was fucking insane / Here's why",
+      "hook": "Dude that was fucking insane / Here's why",
+      "viral": 8.0,
+      "score": 9.0,
+      "duration_s": 24.9,
+      "kind": "stream",
+      "status": "Rendered",
+      "watch_url": "https://www.youtube.com/watch?v=gEQumoX0cZ8",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 9.0,
+        "hook": 7.0,
+        "audio": 10.0,
+        "chat_hype": 10.0,
+        "traction": null,
+        "traction_label": "2,500 views · 42d old · 137m VOD"
+      }
+    },
+    {
       "id": "yt-gEQumoX0cZ8_C4",
       "title": "Wait, what the fuck?  Watch this",
       "hook": "Wait, what the fuck?  Watch this",
@@ -496,7 +496,7 @@
         "audio": 10.0,
         "chat_hype": 5.2,
         "traction": null,
-        "traction_label": "2,500 views · 41d old · 137m VOD"
+        "traction_label": "2,500 views · 42d old · 137m VOD"
       }
     },
     {
@@ -596,7 +596,7 @@
         "audio": 7.6,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "3,540 views · 85d old · 122m VOD"
+        "traction_label": "3,540 views · 86d old · 122m VOD"
       }
     },
     {
@@ -636,7 +636,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 85d old · 122m VOD"
+        "traction_label": "3,540 views · 86d old · 122m VOD"
       }
     },
     {
@@ -656,7 +656,7 @@
         "audio": 10.0,
         "chat_hype": null,
         "traction": null,
-        "traction_label": "2,500 views · 41d old · 137m VOD"
+        "traction_label": "2,500 views · 42d old · 137m VOD"
       }
     },
     {
@@ -964,8 +964,8 @@
   ],
   "activity": [
     {
-      "at": "2026-12-13T14:00:06-05:00",
-      "at_label": "Sun 2:00 PM ET",
+      "at": "2026-12-13T21:00:06-05:00",
+      "at_label": "Sun 9:00 PM ET",
       "label": "Clips scheduled",
       "detail": "20 fan-page posts queued ahead",
       "count": 20
@@ -1275,9 +1275,9 @@
         "what": "Hands finished clips to the scheduler for Instagram and TikTok at the warm-up pace (2 a day per channel) and records each post’s live link.",
         "cadence": "Every 30 minutes",
         "health": "Healthy",
-        "note": "Scheduled posts publish on time. Live-link check resumes Sun Dec 13, 2:10 PM ET.",
-        "last_run": "Sun Dec 13, 1:40 PM ET",
-        "next_run": "Sun Dec 13, 2:10 PM ET"
+        "note": "Scheduled posts publish on time. Live-link check resumes Sun Dec 13, 9:10 PM ET.",
+        "last_run": "Sun Dec 13, 8:40 PM ET",
+        "next_run": "Sun Dec 13, 9:10 PM ET"
       },
       {
         "name": "Posting watchdog",
@@ -1285,8 +1285,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sun Dec 13, 1:40 PM ET",
-        "next_run": "Sun Dec 13, 2:40 PM ET"
+        "last_run": "Sun Dec 13, 8:40 PM ET",
+        "next_run": "Sun Dec 13, 9:40 PM ET"
       },
       {
         "name": "Content engine",
@@ -1294,8 +1294,8 @@
         "cadence": "Daily 11:00 AM, 6:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sun Dec 13, 11:00 AM ET",
-        "next_run": "Sun Dec 13, 6:00 PM ET"
+        "last_run": "Sun Dec 13, 6:02 PM ET",
+        "next_run": "Mon Dec 14, 11:00 AM ET"
       },
       {
         "name": "Public snapshot refresh",
@@ -1303,8 +1303,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sun Dec 13, 9:00 AM ET",
-        "next_run": "Sun Dec 13, 9:00 PM ET"
+        "last_run": "Sun Dec 13, 2:00 PM ET",
+        "next_run": "Mon Dec 14, 9:00 AM ET"
       },
       {
         "name": "Partner-form routine",
