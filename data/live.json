@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-12-16T09:00:06-05:00",
+  "generated_at": "2026-12-16T14:00:06-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -220,7 +220,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,016 views · 43d old · 150m VOD"
+        "traction_label": "3,016 views · 44d old · 150m VOD"
       },
       "thumb": "assets/clip-thumbs/yt-3z6nfKs4-Tw_C4.jpg"
     },
@@ -228,7 +228,7 @@
       "id": "yt-0hvehnsQp_U_C3",
       "title": "Stop pretending you're equal / It turned into some shit",
       "hook": "Stop pretending you're equal / It turned into some shit",
-      "viral": 8.9,
+      "viral": 8.8,
       "score": 9.0,
       "duration_s": 41.6,
       "kind": "stream",
@@ -275,7 +275,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,016 views · 43d old · 150m VOD"
+        "traction_label": "3,016 views · 44d old · 150m VOD"
       }
     },
     {
@@ -295,7 +295,7 @@
         "audio": 7.3,
         "chat_hype": 9.4,
         "traction": null,
-        "traction_label": "2,619 views · 40d old · 160m VOD"
+        "traction_label": "2,619 views · 41d old · 160m VOD"
       },
       "thumb": "assets/clip-thumbs/yt-BDP2C6ihc00_C3.jpg"
     },
@@ -336,7 +336,7 @@
         "audio": 10.0,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "2,619 views · 40d old · 160m VOD"
+        "traction_label": "2,619 views · 41d old · 160m VOD"
       }
     },
     {
@@ -376,7 +376,7 @@
         "audio": 10.0,
         "chat_hype": 7.6,
         "traction": null,
-        "traction_label": "3,016 views · 43d old · 150m VOD"
+        "traction_label": "3,016 views · 44d old · 150m VOD"
       }
     },
     {
@@ -436,7 +436,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "457 views · 37d old · 4m VOD"
+        "traction_label": "457 views · 38d old · 4m VOD"
       }
     },
     {
@@ -456,7 +456,7 @@
         "audio": null,
         "chat_hype": null,
         "traction": 7.7,
-        "traction_label": "113,879 views · 296d old · 2m VOD"
+        "traction_label": "113,879 views · 297d old · 2m VOD"
       }
     },
     {
@@ -516,7 +516,7 @@
         "audio": 10.0,
         "chat_hype": 8.8,
         "traction": null,
-        "traction_label": "2,619 views · 40d old · 160m VOD"
+        "traction_label": "2,619 views · 41d old · 160m VOD"
       }
     },
     {
@@ -536,7 +536,7 @@
         "audio": 10.0,
         "chat_hype": 9.9,
         "traction": null,
-        "traction_label": "457 views · 37d old · 4m VOD"
+        "traction_label": "457 views · 38d old · 4m VOD"
       }
     },
     {
@@ -556,7 +556,7 @@
         "audio": 10.0,
         "chat_hype": 8.8,
         "traction": null,
-        "traction_label": "2,619 views · 40d old · 160m VOD"
+        "traction_label": "2,619 views · 41d old · 160m VOD"
       }
     },
     {
@@ -576,7 +576,7 @@
         "audio": 10.0,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "457 views · 37d old · 4m VOD"
+        "traction_label": "457 views · 38d old · 4m VOD"
       }
     },
     {
@@ -600,26 +600,6 @@
       }
     },
     {
-      "id": "yt-3z6nfKs4-Tw_C1",
-      "title": "I can't say what I want to say",
-      "hook": "Where's my serve, dude?",
-      "viral": 7.7,
-      "score": 8.0,
-      "duration_s": 30.0,
-      "kind": "stream",
-      "status": "Needs review",
-      "watch_url": "https://www.youtube.com/watch?v=3z6nfKs4-Tw",
-      "source_label": "YouTube · public VOD",
-      "breakdown": {
-        "story": 8.0,
-        "hook": 9.5,
-        "audio": 10.0,
-        "chat_hype": 5.4,
-        "traction": null,
-        "traction_label": "3,016 views · 43d old · 150m VOD"
-      }
-    },
-    {
       "id": "yt-0hvehnsQp_U_C4",
       "title": "Bluetooth steals your ideas / Here's why",
       "hook": "Bluetooth steals your ideas / Here's why",
@@ -637,6 +617,26 @@
         "chat_hype": 10.0,
         "traction": null,
         "traction_label": "3,540 views · 88d old · 122m VOD"
+      }
+    },
+    {
+      "id": "yt-3z6nfKs4-Tw_C1",
+      "title": "I can't say what I want to say",
+      "hook": "Where's my serve, dude?",
+      "viral": 7.6,
+      "score": 8.0,
+      "duration_s": 30.0,
+      "kind": "stream",
+      "status": "Needs review",
+      "watch_url": "https://www.youtube.com/watch?v=3z6nfKs4-Tw",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 8.0,
+        "hook": 9.5,
+        "audio": 10.0,
+        "chat_hype": 5.4,
+        "traction": null,
+        "traction_label": "3,016 views · 44d old · 150m VOD"
       }
     },
     {
@@ -676,7 +676,7 @@
         "audio": null,
         "chat_hype": null,
         "traction": 10.0,
-        "traction_label": "113,879 views · 296d old · 2m VOD"
+        "traction_label": "113,879 views · 297d old · 2m VOD"
       }
     },
     {
@@ -696,7 +696,7 @@
         "audio": null,
         "chat_hype": null,
         "traction": 5.0,
-        "traction_label": "113,879 views · 296d old · 2m VOD"
+        "traction_label": "113,879 views · 297d old · 2m VOD"
       }
     },
     {
@@ -716,7 +716,7 @@
         "audio": 10.0,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "3,016 views · 43d old · 150m VOD"
+        "traction_label": "3,016 views · 44d old · 150m VOD"
       }
     },
     {
@@ -736,7 +736,7 @@
         "audio": 6.1,
         "chat_hype": 6.6,
         "traction": null,
-        "traction_label": "2,619 views · 40d old · 160m VOD"
+        "traction_label": "2,619 views · 41d old · 160m VOD"
       }
     },
     {
@@ -756,7 +756,7 @@
         "audio": 0.2,
         "chat_hype": 6.0,
         "traction": null,
-        "traction_label": "2,797 views · 82d old · 110m VOD"
+        "traction_label": "2,797 views · 83d old · 110m VOD"
       }
     },
     {
@@ -776,7 +776,7 @@
         "audio": 2.3,
         "chat_hype": 6.0,
         "traction": null,
-        "traction_label": "2,797 views · 82d old · 110m VOD"
+        "traction_label": "2,797 views · 83d old · 110m VOD"
       }
     },
     {
@@ -796,7 +796,7 @@
         "audio": 0.0,
         "chat_hype": null,
         "traction": null,
-        "traction_label": "2,797 views · 82d old · 110m VOD"
+        "traction_label": "2,797 views · 83d old · 110m VOD"
       }
     }
   ],
@@ -964,8 +964,8 @@
   ],
   "activity": [
     {
-      "at": "2026-12-16T09:00:06-05:00",
-      "at_label": "Wed 9:00 AM ET",
+      "at": "2026-12-16T14:00:06-05:00",
+      "at_label": "Wed 2:00 PM ET",
       "label": "Clips scheduled",
       "detail": "20 fan-page posts queued ahead",
       "count": 20
@@ -1275,9 +1275,9 @@
         "what": "Hands finished clips to the scheduler for Instagram and TikTok at the warm-up pace (2 a day per channel) and records each post’s live link.",
         "cadence": "Every 30 minutes",
         "health": "Healthy",
-        "note": "Scheduled posts publish on time. Live-link check resumes Wed Dec 16, 9:11 AM ET.",
-        "last_run": "Wed Dec 16, 8:41 AM ET",
-        "next_run": "Wed Dec 16, 9:11 AM ET"
+        "note": "Scheduled posts publish on time. Live-link check resumes Wed Dec 16, 2:11 PM ET.",
+        "last_run": "Wed Dec 16, 1:41 PM ET",
+        "next_run": "Wed Dec 16, 2:11 PM ET"
       },
       {
         "name": "Posting watchdog",
@@ -1285,8 +1285,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Wed Dec 16, 8:41 AM ET",
-        "next_run": "Wed Dec 16, 9:41 AM ET"
+        "last_run": "Wed Dec 16, 1:41 PM ET",
+        "next_run": "Wed Dec 16, 2:41 PM ET"
       },
       {
         "name": "Content engine",
@@ -1294,8 +1294,8 @@
         "cadence": "Daily 11:00 AM, 6:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Tue Dec 15, 6:00 PM ET",
-        "next_run": "Wed Dec 16, 11:00 AM ET"
+        "last_run": "Wed Dec 16, 11:00 AM ET",
+        "next_run": "Wed Dec 16, 6:00 PM ET"
       },
       {
         "name": "Public snapshot refresh",
@@ -1303,8 +1303,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Tue Dec 15, 9:00 PM ET",
-        "next_run": "Wed Dec 16, 2:00 PM ET"
+        "last_run": "Wed Dec 16, 9:00 AM ET",
+        "next_run": "Wed Dec 16, 9:00 PM ET"
       },
       {
         "name": "Partner-form routine",
@@ -1313,7 +1313,7 @@
         "health": "Scheduled",
         "note": "",
         "last_run": "",
-        "next_run": "Wed Dec 16, 10:15 AM ET"
+        "next_run": "Wed Dec 16, 2:15 PM ET"
       },
       {
         "name": "Outreach check-in",
