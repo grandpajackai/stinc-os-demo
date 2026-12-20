@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-12-19T14:00:07-05:00",
+  "generated_at": "2026-12-19T21:00:31-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -241,7 +241,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 91d old · 122m VOD"
+        "traction_label": "3,540 views · 92d old · 122m VOD"
       },
       "thumb": "assets/clip-thumbs/yt-0hvehnsQp_U_C3.jpg"
     },
@@ -316,7 +316,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 91d old · 122m VOD"
+        "traction_label": "3,540 views · 92d old · 122m VOD"
       }
     },
     {
@@ -336,7 +336,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 91d old · 122m VOD"
+        "traction_label": "3,540 views · 92d old · 122m VOD"
       }
     },
     {
@@ -396,7 +396,7 @@
         "audio": 10.0,
         "chat_hype": 7.6,
         "traction": null,
-        "traction_label": "2,500 views · 47d old · 137m VOD"
+        "traction_label": "2,500 views · 48d old · 137m VOD"
       }
     },
     {
@@ -416,7 +416,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "2,500 views · 47d old · 137m VOD"
+        "traction_label": "2,500 views · 48d old · 137m VOD"
       }
     },
     {
@@ -476,7 +476,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "2,500 views · 47d old · 137m VOD"
+        "traction_label": "2,500 views · 48d old · 137m VOD"
       }
     },
     {
@@ -516,7 +516,7 @@
         "audio": 10.0,
         "chat_hype": 5.2,
         "traction": null,
-        "traction_label": "2,500 views · 47d old · 137m VOD"
+        "traction_label": "2,500 views · 48d old · 137m VOD"
       }
     },
     {
@@ -596,7 +596,7 @@
         "audio": 7.6,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "3,540 views · 91d old · 122m VOD"
+        "traction_label": "3,540 views · 92d old · 122m VOD"
       }
     },
     {
@@ -616,7 +616,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 91d old · 122m VOD"
+        "traction_label": "3,540 views · 92d old · 122m VOD"
       }
     },
     {
@@ -676,7 +676,7 @@
         "audio": 10.0,
         "chat_hype": null,
         "traction": null,
-        "traction_label": "2,500 views · 47d old · 137m VOD"
+        "traction_label": "2,500 views · 48d old · 137m VOD"
       }
     },
     {
@@ -964,8 +964,8 @@
   ],
   "activity": [
     {
-      "at": "2026-12-19T14:00:06-05:00",
-      "at_label": "Sat 2:00 PM ET",
+      "at": "2026-12-19T21:00:13-05:00",
+      "at_label": "Sat 9:00 PM ET",
       "label": "Clips scheduled",
       "detail": "20 fan-page posts queued ahead",
       "count": 20
@@ -1275,9 +1275,9 @@
         "what": "Hands finished clips to the scheduler for Instagram and TikTok at the warm-up pace (2 a day per channel) and records each post’s live link.",
         "cadence": "Every 30 minutes",
         "health": "Healthy",
-        "note": "Scheduled posts publish on time. Live-link check resumes Sat Dec 19, 2:12 PM ET.",
-        "last_run": "Sat Dec 19, 1:42 PM ET",
-        "next_run": "Sat Dec 19, 2:12 PM ET"
+        "note": "Scheduled posts publish on time. Live-link check resumes Sat Dec 19, 9:13 PM ET.",
+        "last_run": "Sat Dec 19, 8:44 PM ET",
+        "next_run": "Sat Dec 19, 9:14 PM ET"
       },
       {
         "name": "Posting watchdog",
@@ -1285,8 +1285,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sat Dec 19, 1:41 PM ET",
-        "next_run": "Sat Dec 19, 2:41 PM ET"
+        "last_run": "Sat Dec 19, 8:42 PM ET",
+        "next_run": "Sat Dec 19, 9:42 PM ET"
       },
       {
         "name": "Content engine",
@@ -1294,8 +1294,8 @@
         "cadence": "Daily 11:00 AM, 6:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sat Dec 19, 11:00 AM ET",
-        "next_run": "Sat Dec 19, 6:00 PM ET"
+        "last_run": "Sat Dec 19, 6:00 PM ET",
+        "next_run": "Sun Dec 20, 11:00 AM ET"
       },
       {
         "name": "Public snapshot refresh",
@@ -1303,8 +1303,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sat Dec 19, 9:00 AM ET",
-        "next_run": "Sat Dec 19, 9:00 PM ET"
+        "last_run": "Sat Dec 19, 2:00 PM ET",
+        "next_run": "Sun Dec 20, 9:00 AM ET"
       },
       {
         "name": "Partner-form routine",
