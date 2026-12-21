@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-12-20T21:00:06-05:00",
+  "generated_at": "2026-12-21T09:00:06-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -170,7 +170,7 @@
     "clips_ticked": 0,
     "clips_rendered": 27,
     "approved": 0,
-    "posted": 4,
+    "posted": 24,
     "ready": 2,
     "queue": 20,
     "emails_built": 14,
@@ -804,171 +804,171 @@
     {
       "platform": "instagram",
       "kind": "stream",
-      "title": "Chat like that's what I'm saying. Here's why",
-      "scheduled_at": "2026-11-23T17:00:00.000Z",
-      "scheduled_label": "Mon Nov 23, 12:00 PM ET",
+      "title": "You 5dB, CHAT 7.6, BARS You got to…",
+      "scheduled_at": "2026-12-21T17:00:00.000Z",
+      "scheduled_label": "Mon Dec 21, 12:00 PM ET",
       "status": "scheduled"
     },
     {
       "platform": "tiktok",
       "kind": "stream",
-      "title": "What the fuck wrong with you, bitch? What the fuck's up?",
-      "scheduled_at": "2026-11-23T17:30:00.000Z",
-      "scheduled_label": "Mon Nov 23, 12:30 PM ET",
+      "title": "Why won't it rotate? Wipe this off",
+      "scheduled_at": "2026-12-21T17:30:00.000Z",
+      "scheduled_label": "Mon Dec 21, 12:30 PM ET",
       "status": "scheduled"
     },
     {
       "platform": "instagram",
-      "kind": "stream",
-      "title": "You're not ready for this. Let's go",
-      "scheduled_at": "2026-11-24T00:30:00.000Z",
-      "scheduled_label": "Mon Nov 23, 7:30 PM ET",
-      "status": "scheduled"
-    },
-    {
-      "platform": "tiktok",
-      "kind": "stream",
-      "title": "Stop pretending you're equal. It turned into some shit",
-      "scheduled_at": "2026-11-24T01:00:00.000Z",
-      "scheduled_label": "Mon Nov 23, 8:00 PM ET",
-      "status": "scheduled"
-    },
-    {
-      "platform": "instagram",
-      "kind": "stream",
-      "title": "Is it worth something? Deuces. See you tomorrow.",
-      "scheduled_at": "2026-11-24T17:00:00.000Z",
-      "scheduled_label": "Tue Nov 24, 12:00 PM ET",
-      "status": "scheduled"
-    },
-    {
-      "platform": "tiktok",
-      "kind": "stream",
-      "title": "Chat, I got to go fuck with my brothers!",
-      "scheduled_at": "2026-11-24T17:30:00.000Z",
-      "scheduled_label": "Tue Nov 24, 12:30 PM ET",
-      "status": "scheduled"
-    },
-    {
-      "platform": "instagram",
-      "kind": "music",
-      "title": "Why I'm Worse Than Your Last N***a",
-      "scheduled_at": "2026-11-25T00:30:00.000Z",
-      "scheduled_label": "Tue Nov 24, 7:30 PM ET",
-      "status": "scheduled"
-    },
-    {
-      "platform": "tiktok",
       "kind": "music",
       "title": "Hancock",
-      "scheduled_at": "2026-11-25T01:00:00.000Z",
-      "scheduled_label": "Tue Nov 24, 8:00 PM ET",
+      "scheduled_at": "2026-12-22T00:30:00.000Z",
+      "scheduled_label": "Mon Dec 21, 7:30 PM ET",
       "status": "scheduled"
     },
     {
-      "platform": "instagram",
+      "platform": "tiktok",
       "kind": "music",
-      "title": "I'm way worse than him. Here's why",
-      "scheduled_at": "2026-11-25T17:00:00.000Z",
-      "scheduled_label": "Wed Nov 25, 12:00 PM ET",
-      "status": "scheduled"
-    },
-    {
-      "platform": "tiktok",
-      "kind": "stream",
-      "title": "Bro, do you pre-order food? Here's why",
-      "scheduled_at": "2026-11-25T17:30:00.000Z",
-      "scheduled_label": "Wed Nov 25, 12:30 PM ET",
+      "title": "I'm in his whip doin' the dash",
+      "scheduled_at": "2026-12-22T01:00:00.000Z",
+      "scheduled_label": "Mon Dec 21, 8:00 PM ET",
       "status": "scheduled"
     },
     {
       "platform": "instagram",
       "kind": "stream",
-      "title": "He didn't lit the bunt, chat. Here's why it's still lit",
-      "scheduled_at": "2026-11-26T00:30:00.000Z",
-      "scheduled_label": "Wed Nov 25, 7:30 PM ET",
+      "title": "Why won't it rotate? Wipe this off",
+      "scheduled_at": "2026-12-22T17:00:00.000Z",
+      "scheduled_label": "Tue Dec 22, 12:00 PM ET",
       "status": "scheduled"
     },
     {
       "platform": "tiktok",
       "kind": "stream",
-      "title": "Backed off the Mildew. Like I've been saying.",
-      "scheduled_at": "2026-11-26T01:00:00.000Z",
-      "scheduled_label": "Wed Nov 25, 8:00 PM ET",
+      "title": "No, you wouldn't, bro. He was having it",
+      "scheduled_at": "2026-12-22T17:30:00.000Z",
+      "scheduled_label": "Tue Dec 22, 12:30 PM ET",
       "status": "scheduled"
     },
     {
       "platform": "instagram",
       "kind": "stream",
-      "title": "He's searching for that rare card",
-      "scheduled_at": "2026-11-26T17:00:00.000Z",
-      "scheduled_label": "Thu Nov 26, 12:00 PM ET",
+      "title": "No, you wouldn't, bro. He was having it",
+      "scheduled_at": "2026-12-23T00:30:00.000Z",
+      "scheduled_label": "Tue Dec 22, 7:30 PM ET",
       "status": "scheduled"
     },
     {
       "platform": "tiktok",
       "kind": "stream",
-      "title": "Dude that was fucking insane. Here's why",
-      "scheduled_at": "2026-11-26T17:30:00.000Z",
-      "scheduled_label": "Thu Nov 26, 12:30 PM ET",
+      "title": "Bluetooth steals your ideas. Here's why",
+      "scheduled_at": "2026-12-23T01:00:00.000Z",
+      "scheduled_label": "Tue Dec 22, 8:00 PM ET",
       "status": "scheduled"
     },
     {
       "platform": "instagram",
-      "kind": "music",
-      "title": "I'm Really That, I Don't Give a Fuck",
-      "scheduled_at": "2026-11-27T00:30:00.000Z",
-      "scheduled_label": "Thu Nov 26, 7:30 PM ET",
+      "kind": "stream",
+      "title": "Bluetooth steals your ideas. Here's why",
+      "scheduled_at": "2026-12-23T17:00:00.000Z",
+      "scheduled_label": "Wed Dec 23, 12:00 PM ET",
       "status": "scheduled"
     },
     {
       "platform": "tiktok",
+      "kind": "stream",
+      "title": "What the fuck is this? Here we go.",
+      "scheduled_at": "2026-12-23T17:30:00.000Z",
+      "scheduled_label": "Wed Dec 23, 12:30 PM ET",
+      "status": "scheduled"
+    },
+    {
+      "platform": "instagram",
       "kind": "music",
       "title": "I'm way worse than your last n***a",
-      "scheduled_at": "2026-11-27T01:00:00.000Z",
-      "scheduled_label": "Thu Nov 26, 8:00 PM ET",
-      "status": "scheduled"
-    },
-    {
-      "platform": "instagram",
-      "kind": "stream",
-      "title": "Stop pretending you're equal. It turned into some shit",
-      "scheduled_at": "2026-11-27T17:00:00.000Z",
-      "scheduled_label": "Fri Nov 27, 12:00 PM ET",
+      "scheduled_at": "2026-12-24T00:30:00.000Z",
+      "scheduled_label": "Wed Dec 23, 7:30 PM ET",
       "status": "scheduled"
     },
     {
       "platform": "tiktok",
       "kind": "stream",
-      "title": "Chat like that's what I'm saying. Here's why",
-      "scheduled_at": "2026-11-27T17:30:00.000Z",
-      "scheduled_label": "Fri Nov 27, 12:30 PM ET",
+      "title": "Did you grab it?",
+      "scheduled_at": "2026-12-24T01:00:00.000Z",
+      "scheduled_label": "Wed Dec 23, 8:00 PM ET",
       "status": "scheduled"
     },
     {
       "platform": "instagram",
       "kind": "stream",
-      "title": "Dude that was fucking insane. Here's why",
-      "scheduled_at": "2026-11-28T00:30:00.000Z",
-      "scheduled_label": "Fri Nov 27, 7:30 PM ET",
+      "title": "What the fuck is this? Here we go.",
+      "scheduled_at": "2026-12-24T17:00:00.000Z",
+      "scheduled_label": "Thu Dec 24, 12:00 PM ET",
       "status": "scheduled"
     },
     {
       "platform": "tiktok",
       "kind": "stream",
-      "title": "You 5dB, CHAT 7.6, BARS You got to…",
-      "scheduled_at": "2026-11-28T01:00:00.000Z",
-      "scheduled_label": "Fri Nov 27, 8:00 PM ET",
+      "title": "You're not ready for this. Let's go",
+      "scheduled_at": "2026-12-24T17:30:00.000Z",
+      "scheduled_label": "Thu Dec 24, 12:30 PM ET",
       "status": "scheduled"
+    },
+    {
+      "platform": "instagram",
+      "kind": "stream",
+      "title": "Did you grab it?",
+      "scheduled_at": "2026-12-25T00:30:00.000Z",
+      "scheduled_label": "Thu Dec 24, 7:30 PM ET",
+      "status": "scheduled"
+    },
+    {
+      "platform": "tiktok",
+      "kind": "stream",
+      "title": "Is it worth something? Deuces. See you tomorrow.",
+      "scheduled_at": "2026-12-25T01:00:00.000Z",
+      "scheduled_label": "Thu Dec 24, 8:00 PM ET",
+      "status": "scheduled"
+    },
+    {
+      "platform": "instagram",
+      "kind": "stream",
+      "title": "You want to get your shit in? Here's why!",
+      "scheduled_at": "2026-12-25T12:00:00-05:00",
+      "scheduled_label": "Fri Dec 25, 12:00 PM ET",
+      "status": "planned"
+    },
+    {
+      "platform": "tiktok",
+      "kind": "stream",
+      "title": "He didn't lit the bunt, chat. Here's why it's still lit",
+      "scheduled_at": "2026-12-25T12:30:00-05:00",
+      "scheduled_label": "Fri Dec 25, 12:30 PM ET",
+      "status": "planned"
+    },
+    {
+      "platform": "instagram",
+      "kind": "music",
+      "title": "I'm in his whip doin' the dash",
+      "scheduled_at": "2026-12-25T19:30:00-05:00",
+      "scheduled_label": "Fri Dec 25, 7:30 PM ET",
+      "status": "planned"
+    },
+    {
+      "platform": "tiktok",
+      "kind": "stream",
+      "title": "He's searching for that rare card",
+      "scheduled_at": "2026-12-25T20:00:00-05:00",
+      "scheduled_label": "Fri Dec 25, 8:00 PM ET",
+      "status": "planned"
     }
   ],
   "activity": [
     {
-      "at": "2026-12-20T21:00:05-05:00",
-      "at_label": "Sun 9:00 PM ET",
+      "at": "2026-12-21T09:00:06-05:00",
+      "at_label": "Mon 9:00 AM ET",
       "label": "Clips scheduled",
-      "detail": "20 fan-page posts queued ahead",
-      "count": 20
+      "detail": "16 fan-page posts queued ahead",
+      "count": 16
     },
     {
       "at": "2026-12-03T12:00:00-05:00",
@@ -985,49 +985,82 @@
       "count": 2
     },
     {
-      "at": "2026-11-24T12:00:00-05:00",
-      "at_label": "Tue Nov 24 ET",
-      "label": "Outreach sent",
-      "detail": "3 emails (count only)",
-      "count": 3
-    },
-    {
-      "at": "2026-11-23T00:27:18-05:00",
-      "at_label": "Mon 12:27 AM ET",
-      "label": "Clips rendered",
-      "detail": "27 vertical clips on disk",
-      "count": 27
-    },
-    {
-      "at": "2026-11-22T19:32:11-05:00",
-      "at_label": "Sun 7:32 PM ET",
+      "at": "2026-11-27T20:02:57-05:00",
+      "at_label": "Fri 8:02 PM ET",
       "label": "Clip posted",
-      "detail": "Instagram: Backed off the Mildew. Like I've been saying."
+      "detail": "TikTok: You 5dB, CHAT 7.6, BARS You got to…"
     },
     {
-      "at": "2026-11-22T12:02:33-05:00",
-      "at_label": "Sun 12:02 PM ET",
+      "at": "2026-11-27T19:31:39-05:00",
+      "at_label": "Fri 7:31 PM ET",
       "label": "Clip posted",
-      "detail": "Instagram: Bro, do you pre-order food? Here's why"
+      "detail": "Instagram: Dude that was fucking insane. Here's why"
     },
     {
-      "at": "2026-11-21T19:31:42-05:00",
-      "at_label": "Sat 7:31 PM ET",
+      "at": "2026-11-27T12:33:02-05:00",
+      "at_label": "Fri 12:33 PM ET",
       "label": "Clip posted",
-      "detail": "Instagram: Chat, I got to go fuck with my brothers!"
+      "detail": "TikTok: Chat like that's what I'm saying. Here's why"
     },
     {
-      "at": "2026-11-21T12:02:50-05:00",
-      "at_label": "Sat 12:02 PM ET",
+      "at": "2026-11-27T12:11:25-05:00",
+      "at_label": "Fri 12:11 PM ET",
       "label": "Clip posted",
-      "detail": "Instagram: What the fuck wrong with you, bitch? What the fuck's up?"
+      "detail": "Instagram: Stop pretending you're equal. It turned into some shit"
     },
     {
-      "at": "2026-11-18T12:00:00-05:00",
-      "at_label": "Wed Nov 18 ET",
-      "label": "Outreach sent",
-      "detail": "3 emails (count only)",
-      "count": 3
+      "at": "2026-11-26T20:03:09-05:00",
+      "at_label": "Thu 8:03 PM ET",
+      "label": "Clip posted",
+      "detail": "TikTok: I'm way worse than your last n***a"
+    },
+    {
+      "at": "2026-11-26T19:32:54-05:00",
+      "at_label": "Thu 7:32 PM ET",
+      "label": "Clip posted",
+      "detail": "Instagram: I'm Really That, I Don't Give a Fuck"
+    },
+    {
+      "at": "2026-11-26T12:33:01-05:00",
+      "at_label": "Thu 12:33 PM ET",
+      "label": "Clip posted",
+      "detail": "TikTok: Dude that was fucking insane. Here's why"
+    },
+    {
+      "at": "2026-11-26T12:11:16-05:00",
+      "at_label": "Thu 12:11 PM ET",
+      "label": "Clip posted",
+      "detail": "Instagram: He's searching for that rare card"
+    },
+    {
+      "at": "2026-11-25T20:03:45-05:00",
+      "at_label": "Wed 8:03 PM ET",
+      "label": "Clip posted",
+      "detail": "TikTok: Backed off the Mildew. Like I've been saying."
+    },
+    {
+      "at": "2026-11-25T19:32:03-05:00",
+      "at_label": "Wed 7:32 PM ET",
+      "label": "Clip posted",
+      "detail": "Instagram: He didn't lit the bunt, chat. Here's why it's still lit"
+    },
+    {
+      "at": "2026-11-25T12:33:57-05:00",
+      "at_label": "Wed 12:33 PM ET",
+      "label": "Clip posted",
+      "detail": "TikTok: Bro, do you pre-order food? Here's why"
+    },
+    {
+      "at": "2026-11-25T12:11:08-05:00",
+      "at_label": "Wed 12:11 PM ET",
+      "label": "Clip posted",
+      "detail": "Instagram: I'm way worse than him. Here's why"
+    },
+    {
+      "at": "2026-11-24T20:02:50-05:00",
+      "at_label": "Tue 8:02 PM ET",
+      "label": "Clip posted",
+      "detail": "TikTok: Hancock"
     }
   ],
   "sponsors": {
@@ -1077,8 +1110,8 @@
     "warmup": "2 posts per day per live channel, 30-minute stagger",
     "channels_live": 2,
     "channels_total": 4,
-    "posts_published_total": 4,
-    "posts_scheduled_total": 20,
+    "posts_published_total": 24,
+    "posts_scheduled_total": 16,
     "accounts": [
       {
         "platform": "Instagram",
@@ -1086,8 +1119,8 @@
         "url": "https://www.instagram.com/ralfyclips.daily/",
         "status": "Live",
         "kind": "fan",
-        "posts_published": 4,
-        "posts_scheduled": 10,
+        "posts_published": 14,
+        "posts_scheduled": 8,
         "posts_published_today": 0,
         "per_day": 2,
         "slot_times_et": [
@@ -1101,8 +1134,8 @@
         "url": "https://www.tiktok.com/@ralfyclips.daily",
         "status": "Live",
         "kind": "fan",
-        "posts_published": 0,
-        "posts_scheduled": 10,
+        "posts_published": 10,
+        "posts_scheduled": 8,
         "posts_published_today": 0,
         "per_day": 2,
         "slot_times_et": [
@@ -1195,7 +1228,7 @@
   },
   "ops": {
     "today": {
-      "date": "Sun Dec 20",
+      "date": "Mon Dec 21",
       "channels": [
         {
           "channel": "Instagram",
@@ -1204,13 +1237,30 @@
           "planned": 2,
           "published": 0,
           "due": 0,
-          "upcoming": 0,
+          "upcoming": 2,
           "slots": [
             "12:00",
             "19:30"
           ],
           "profile_url": "https://www.instagram.com/ralfyclips.daily/",
-          "items": []
+          "items": [
+            {
+              "time": "12:00 PM ET",
+              "at": "2026-12-21T12:00:00-05:00",
+              "title": "You 5dB, CHAT 7.6, BARS You got to…",
+              "state": "upcoming",
+              "url": "",
+              "kind": "stream"
+            },
+            {
+              "time": "7:30 PM ET",
+              "at": "2026-12-21T19:30:00-05:00",
+              "title": "Hancock",
+              "state": "upcoming",
+              "url": "",
+              "kind": "music"
+            }
+          ]
         },
         {
           "channel": "TikTok",
@@ -1219,13 +1269,30 @@
           "planned": 2,
           "published": 0,
           "due": 0,
-          "upcoming": 0,
+          "upcoming": 2,
           "slots": [
             "12:30",
             "20:00"
           ],
           "profile_url": "https://www.tiktok.com/@ralfyclips.daily",
-          "items": []
+          "items": [
+            {
+              "time": "12:30 PM ET",
+              "at": "2026-12-21T12:30:00-05:00",
+              "title": "Why won't it rotate? Wipe this off",
+              "state": "upcoming",
+              "url": "",
+              "kind": "stream"
+            },
+            {
+              "time": "8:00 PM ET",
+              "at": "2026-12-21T20:00:00-05:00",
+              "title": "I'm in his whip doin' the dash",
+              "state": "upcoming",
+              "url": "",
+              "kind": "music"
+            }
+          ]
         },
         {
           "channel": "X",
@@ -1275,9 +1342,9 @@
         "what": "Hands finished clips to the scheduler for Instagram and TikTok at the warm-up pace (2 a day per channel) and records each post’s live link.",
         "cadence": "Every 30 minutes",
         "health": "Healthy",
-        "note": "Scheduled posts publish on time. Live-link check resumes Sun Dec 20, 9:15 PM ET.",
-        "last_run": "Sun Dec 20, 8:45 PM ET",
-        "next_run": "Sun Dec 20, 9:15 PM ET"
+        "note": "",
+        "last_run": "Mon Dec 21, 8:48 AM ET",
+        "next_run": "Mon Dec 21, 9:18 AM ET"
       },
       {
         "name": "Posting watchdog",
@@ -1285,8 +1352,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sun Dec 20, 8:44 PM ET",
-        "next_run": "Sun Dec 20, 9:44 PM ET"
+        "last_run": "Mon Dec 21, 8:44 AM ET",
+        "next_run": "Mon Dec 21, 9:44 AM ET"
       },
       {
         "name": "Content engine",
@@ -1303,8 +1370,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sun Dec 20, 2:00 PM ET",
-        "next_run": "Mon Dec 21, 9:00 AM ET"
+        "last_run": "Sun Dec 20, 9:00 PM ET",
+        "next_run": "Mon Dec 21, 2:00 PM ET"
       },
       {
         "name": "Partner-form routine",
@@ -1337,36 +1404,100 @@
   },
   "published": [
     {
+      "platform": "tiktok",
+      "title": "You 5dB, CHAT 7.6, BARS You got to…",
+      "url": "https://www.tiktok.com/@ralfyclips.daily/video/7713021334720089358?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "at": "2026-11-27T20:02:57.569000-05:00",
+      "at_label": "Fri Nov 27, 8:02 PM ET",
+      "kind": "stream"
+    },
+    {
       "platform": "instagram",
+      "title": "Dude that was fucking insane. Here's why",
+      "url": "https://www.instagram.com/reel/DgQ-Od0JTUP/",
+      "at": "2026-11-27T19:31:39.554000-05:00",
+      "at_label": "Fri Nov 27, 7:31 PM ET",
+      "kind": "stream"
+    },
+    {
+      "platform": "tiktok",
+      "title": "Chat like that's what I'm saying. Here's why",
+      "url": "https://www.tiktok.com/@ralfyclips.daily/video/7712905349841325326?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "at": "2026-11-27T12:33:02.072000-05:00",
+      "at_label": "Fri Nov 27, 12:33 PM ET",
+      "kind": "stream"
+    },
+    {
+      "platform": "instagram",
+      "title": "Stop pretending you're equal. It turned into some shit",
+      "url": "https://www.instagram.com/reel/DgQLb0EhTRJ/",
+      "at": "2026-11-27T12:11:25.225000-05:00",
+      "at_label": "Fri Nov 27, 12:11 PM ET",
+      "kind": "stream"
+    },
+    {
+      "platform": "tiktok",
+      "title": "I'm way worse than your last n***a",
+      "url": "https://www.tiktok.com/@ralfyclips.daily/video/7712650225185279245?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "at": "2026-11-26T20:03:09.192000-05:00",
+      "at_label": "Thu Nov 26, 8:03 PM ET",
+      "kind": "music"
+    },
+    {
+      "platform": "instagram",
+      "title": "I'm Really That, I Don't Give a Fuck",
+      "url": "https://www.instagram.com/reel/DgOZmK1BzN8/",
+      "at": "2026-11-26T19:32:54.323000-05:00",
+      "at_label": "Thu Nov 26, 7:32 PM ET",
+      "kind": "music"
+    },
+    {
+      "platform": "tiktok",
+      "title": "Dude that was fucking insane. Here's why",
+      "url": "https://www.tiktok.com/@ralfyclips.daily/video/7712534254369934605?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "at": "2026-11-26T12:33:01.073000-05:00",
+      "at_label": "Thu Nov 26, 12:33 PM ET",
+      "kind": "stream"
+    },
+    {
+      "platform": "instagram",
+      "title": "He's searching for that rare card",
+      "url": "https://www.instagram.com/reel/DgNm3RUS8nW/",
+      "at": "2026-11-26T12:11:16.592000-05:00",
+      "at_label": "Thu Nov 26, 12:11 PM ET",
+      "kind": "stream"
+    },
+    {
+      "platform": "tiktok",
       "title": "Backed off the Mildew. Like I've been saying.",
-      "url": "https://www.instagram.com/reel/DgEGUkuip0m/",
-      "at": "2026-11-22T19:32:11.363000-05:00",
-      "at_label": "Sun Nov 22, 7:32 PM ET",
+      "url": "https://www.tiktok.com/@ralfyclips.daily/video/7712279108377382157?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "at": "2026-11-25T20:03:45.126000-05:00",
+      "at_label": "Wed Nov 25, 8:03 PM ET",
       "kind": "stream"
     },
     {
       "platform": "instagram",
+      "title": "He didn't lit the bunt, chat. Here's why it's still lit",
+      "url": "https://www.instagram.com/reel/DgL0r1NKZKj/",
+      "at": "2026-11-25T19:32:03.619000-05:00",
+      "at_label": "Wed Nov 25, 7:32 PM ET",
+      "kind": "stream"
+    },
+    {
+      "platform": "tiktok",
       "title": "Bro, do you pre-order food? Here's why",
-      "url": "https://www.instagram.com/reel/DgDS3RDGXpR/",
-      "at": "2026-11-22T12:02:33.175000-05:00",
-      "at_label": "Sun Nov 22, 12:02 PM ET",
+      "url": "https://www.tiktok.com/@ralfyclips.daily/video/7712163390382279950?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+      "at": "2026-11-25T12:33:57.480000-05:00",
+      "at_label": "Wed Nov 25, 12:33 PM ET",
       "kind": "stream"
     },
     {
       "platform": "instagram",
-      "title": "Chat, I got to go fuck with my brothers!",
-      "url": "https://www.instagram.com/reel/DgBhZqKFE-q/",
-      "at": "2026-11-21T19:31:42.907000-05:00",
-      "at_label": "Sat Nov 21, 7:31 PM ET",
-      "kind": "stream"
-    },
-    {
-      "platform": "instagram",
-      "title": "What the fuck wrong with you, bitch? What the fuck's up?",
-      "url": "https://www.instagram.com/reel/DgAuFXrAnJc/",
-      "at": "2026-11-21T12:02:50.696000-05:00",
-      "at_label": "Sat Nov 21, 12:02 PM ET",
-      "kind": "stream"
+      "title": "I'm way worse than him. Here's why",
+      "url": "https://www.instagram.com/reel/DgLCE_vPfVR/",
+      "at": "2026-11-25T12:11:08.025000-05:00",
+      "at_label": "Wed Nov 25, 12:11 PM ET",
+      "kind": "music"
     }
   ],
   "commerce": {
