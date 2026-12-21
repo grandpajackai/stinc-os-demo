@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-12-20T14:00:06-05:00",
+  "generated_at": "2026-12-20T21:00:06-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -241,7 +241,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 92d old · 122m VOD"
+        "traction_label": "3,540 views · 93d old · 122m VOD"
       },
       "thumb": "assets/clip-thumbs/yt-0hvehnsQp_U_C3.jpg"
     },
@@ -316,7 +316,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 92d old · 122m VOD"
+        "traction_label": "3,540 views · 93d old · 122m VOD"
       }
     },
     {
@@ -336,7 +336,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 92d old · 122m VOD"
+        "traction_label": "3,540 views · 93d old · 122m VOD"
       }
     },
     {
@@ -380,26 +380,6 @@
       }
     },
     {
-      "id": "yt-gEQumoX0cZ8_C2",
-      "title": "Chat like that's what I'm saying / Here's why",
-      "hook": "Chat like that's what I'm saying / Here's why",
-      "viral": 8.1,
-      "score": 9.0,
-      "duration_s": 21.6,
-      "kind": "stream",
-      "status": "Rendered",
-      "watch_url": "https://www.youtube.com/watch?v=gEQumoX0cZ8",
-      "source_label": "YouTube · public VOD",
-      "breakdown": {
-        "story": 9.0,
-        "hook": 7.0,
-        "audio": 10.0,
-        "chat_hype": 7.6,
-        "traction": null,
-        "traction_label": "2,500 views · 48d old · 137m VOD"
-      }
-    },
-    {
       "id": "yt-gEQumoX0cZ8_C5",
       "title": "I found something crazy / That's a bunch of gas",
       "hook": "I found something crazy / That's a bunch of gas",
@@ -416,7 +396,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "2,500 views · 48d old · 137m VOD"
+        "traction_label": "2,500 views · 49d old · 137m VOD"
       }
     },
     {
@@ -440,6 +420,26 @@
       }
     },
     {
+      "id": "yt-gEQumoX0cZ8_C2",
+      "title": "Chat like that's what I'm saying / Here's why",
+      "hook": "Chat like that's what I'm saying / Here's why",
+      "viral": 8.0,
+      "score": 9.0,
+      "duration_s": 21.6,
+      "kind": "stream",
+      "status": "Rendered",
+      "watch_url": "https://www.youtube.com/watch?v=gEQumoX0cZ8",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 9.0,
+        "hook": 7.0,
+        "audio": 10.0,
+        "chat_hype": 7.6,
+        "traction": null,
+        "traction_label": "2,500 views · 49d old · 137m VOD"
+      }
+    },
+    {
       "id": "yt-gEQumoX0cZ8_C3",
       "title": "Dude that was fucking insane / Here's why",
       "hook": "Dude that was fucking insane / Here's why",
@@ -456,7 +456,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "2,500 views · 48d old · 137m VOD"
+        "traction_label": "2,500 views · 49d old · 137m VOD"
       }
     },
     {
@@ -516,7 +516,7 @@
         "audio": 10.0,
         "chat_hype": 5.2,
         "traction": null,
-        "traction_label": "2,500 views · 48d old · 137m VOD"
+        "traction_label": "2,500 views · 49d old · 137m VOD"
       }
     },
     {
@@ -596,7 +596,7 @@
         "audio": 7.6,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "3,540 views · 92d old · 122m VOD"
+        "traction_label": "3,540 views · 93d old · 122m VOD"
       }
     },
     {
@@ -616,7 +616,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 92d old · 122m VOD"
+        "traction_label": "3,540 views · 93d old · 122m VOD"
       }
     },
     {
@@ -676,7 +676,7 @@
         "audio": 10.0,
         "chat_hype": null,
         "traction": null,
-        "traction_label": "2,500 views · 48d old · 137m VOD"
+        "traction_label": "2,500 views · 49d old · 137m VOD"
       }
     },
     {
@@ -964,8 +964,8 @@
   ],
   "activity": [
     {
-      "at": "2026-12-20T14:00:06-05:00",
-      "at_label": "Sun 2:00 PM ET",
+      "at": "2026-12-20T21:00:05-05:00",
+      "at_label": "Sun 9:00 PM ET",
       "label": "Clips scheduled",
       "detail": "20 fan-page posts queued ahead",
       "count": 20
@@ -1275,9 +1275,9 @@
         "what": "Hands finished clips to the scheduler for Instagram and TikTok at the warm-up pace (2 a day per channel) and records each post’s live link.",
         "cadence": "Every 30 minutes",
         "health": "Healthy",
-        "note": "Scheduled posts publish on time. Live-link check resumes Sun Dec 20, 2:15 PM ET.",
-        "last_run": "Sun Dec 20, 1:45 PM ET",
-        "next_run": "Sun Dec 20, 2:15 PM ET"
+        "note": "Scheduled posts publish on time. Live-link check resumes Sun Dec 20, 9:15 PM ET.",
+        "last_run": "Sun Dec 20, 8:45 PM ET",
+        "next_run": "Sun Dec 20, 9:15 PM ET"
       },
       {
         "name": "Posting watchdog",
@@ -1285,8 +1285,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sun Dec 20, 1:43 PM ET",
-        "next_run": "Sun Dec 20, 2:43 PM ET"
+        "last_run": "Sun Dec 20, 8:44 PM ET",
+        "next_run": "Sun Dec 20, 9:44 PM ET"
       },
       {
         "name": "Content engine",
@@ -1294,8 +1294,8 @@
         "cadence": "Daily 11:00 AM, 6:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sun Dec 20, 11:00 AM ET",
-        "next_run": "Sun Dec 20, 6:00 PM ET"
+        "last_run": "Sun Dec 20, 6:00 PM ET",
+        "next_run": "Mon Dec 21, 11:00 AM ET"
       },
       {
         "name": "Public snapshot refresh",
@@ -1303,8 +1303,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sun Dec 20, 9:00 AM ET",
-        "next_run": "Sun Dec 20, 9:00 PM ET"
+        "last_run": "Sun Dec 20, 2:00 PM ET",
+        "next_run": "Mon Dec 21, 9:00 AM ET"
       },
       {
         "name": "Partner-form routine",
