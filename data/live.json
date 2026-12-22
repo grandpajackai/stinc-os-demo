@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-12-21T21:00:07-05:00",
+  "generated_at": "2026-12-22T09:00:04-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -964,8 +964,8 @@
   ],
   "activity": [
     {
-      "at": "2026-12-21T21:00:07-05:00",
-      "at_label": "Mon 9:00 PM ET",
+      "at": "2026-12-22T09:00:04-05:00",
+      "at_label": "Tue 9:00 AM ET",
       "label": "Clips scheduled",
       "detail": "16 fan-page posts queued ahead",
       "count": 16
@@ -1228,7 +1228,7 @@
   },
   "ops": {
     "today": {
-      "date": "Mon Dec 21",
+      "date": "Tue Dec 22",
       "channels": [
         {
           "channel": "Instagram",
@@ -1236,8 +1236,8 @@
           "live": true,
           "planned": 2,
           "published": 0,
-          "due": 2,
-          "upcoming": 0,
+          "due": 0,
+          "upcoming": 2,
           "slots": [
             "12:00",
             "19:30"
@@ -1246,19 +1246,19 @@
           "items": [
             {
               "time": "12:00 PM ET",
-              "at": "2026-12-21T12:00:00-05:00",
-              "title": "You 5dB, CHAT 7.6, BARS You got to…",
-              "state": "due",
+              "at": "2026-12-22T12:00:00-05:00",
+              "title": "Why won't it rotate? Wipe this off",
+              "state": "upcoming",
               "url": "",
               "kind": "stream"
             },
             {
               "time": "7:30 PM ET",
-              "at": "2026-12-21T19:30:00-05:00",
-              "title": "Hancock",
-              "state": "due",
+              "at": "2026-12-22T19:30:00-05:00",
+              "title": "No, you wouldn't, bro. He was having it",
+              "state": "upcoming",
               "url": "",
-              "kind": "music"
+              "kind": "stream"
             }
           ]
         },
@@ -1268,8 +1268,8 @@
           "live": true,
           "planned": 2,
           "published": 0,
-          "due": 2,
-          "upcoming": 0,
+          "due": 0,
+          "upcoming": 2,
           "slots": [
             "12:30",
             "20:00"
@@ -1278,19 +1278,19 @@
           "items": [
             {
               "time": "12:30 PM ET",
-              "at": "2026-12-21T12:30:00-05:00",
-              "title": "Why won't it rotate? Wipe this off",
-              "state": "due",
+              "at": "2026-12-22T12:30:00-05:00",
+              "title": "No, you wouldn't, bro. He was having it",
+              "state": "upcoming",
               "url": "",
               "kind": "stream"
             },
             {
               "time": "8:00 PM ET",
-              "at": "2026-12-21T20:00:00-05:00",
-              "title": "I'm in his whip doin' the dash",
-              "state": "due",
+              "at": "2026-12-22T20:00:00-05:00",
+              "title": "Bluetooth steals your ideas. Here's why",
+              "state": "upcoming",
               "url": "",
-              "kind": "music"
+              "kind": "stream"
             }
           ]
         },
@@ -1343,8 +1343,8 @@
         "cadence": "Every 30 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Mon Dec 21, 8:52 PM ET",
-        "next_run": "Mon Dec 21, 9:22 PM ET"
+        "last_run": "Tue Dec 22, 8:54 AM ET",
+        "next_run": "Tue Dec 22, 9:24 AM ET"
       },
       {
         "name": "Posting watchdog",
@@ -1352,8 +1352,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Mon Dec 21, 8:45 PM ET",
-        "next_run": "Mon Dec 21, 9:45 PM ET"
+        "last_run": "Tue Dec 22, 8:46 AM ET",
+        "next_run": "Tue Dec 22, 9:46 AM ET"
       },
       {
         "name": "Content engine",
@@ -1370,8 +1370,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Mon Dec 21, 2:00 PM ET",
-        "next_run": "Tue Dec 22, 9:00 AM ET"
+        "last_run": "Mon Dec 21, 9:00 PM ET",
+        "next_run": "Tue Dec 22, 2:00 PM ET"
       },
       {
         "name": "Partner-form routine",
