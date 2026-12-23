@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-12-22T21:00:07-05:00",
+  "generated_at": "2026-12-23T09:00:07-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -964,8 +964,8 @@
   ],
   "activity": [
     {
-      "at": "2026-12-22T21:00:06-05:00",
-      "at_label": "Tue 9:00 PM ET",
+      "at": "2026-12-23T09:00:07-05:00",
+      "at_label": "Wed 9:00 AM ET",
       "label": "Clips scheduled",
       "detail": "16 fan-page posts queued ahead",
       "count": 16
@@ -1228,7 +1228,7 @@
   },
   "ops": {
     "today": {
-      "date": "Tue Dec 22",
+      "date": "Wed Dec 23",
       "channels": [
         {
           "channel": "Instagram",
@@ -1236,8 +1236,8 @@
           "live": true,
           "planned": 2,
           "published": 0,
-          "due": 2,
-          "upcoming": 0,
+          "due": 0,
+          "upcoming": 2,
           "slots": [
             "12:00",
             "19:30"
@@ -1246,19 +1246,19 @@
           "items": [
             {
               "time": "12:00 PM ET",
-              "at": "2026-12-22T12:00:00-05:00",
-              "title": "Why won't it rotate? Wipe this off",
-              "state": "due",
+              "at": "2026-12-23T12:00:00-05:00",
+              "title": "Bluetooth steals your ideas. Here's why",
+              "state": "upcoming",
               "url": "",
               "kind": "stream"
             },
             {
               "time": "7:30 PM ET",
-              "at": "2026-12-22T19:30:00-05:00",
-              "title": "No, you wouldn't, bro. He was having it",
-              "state": "due",
+              "at": "2026-12-23T19:30:00-05:00",
+              "title": "I'm way worse than your last n***a",
+              "state": "upcoming",
               "url": "",
-              "kind": "stream"
+              "kind": "music"
             }
           ]
         },
@@ -1268,8 +1268,8 @@
           "live": true,
           "planned": 2,
           "published": 0,
-          "due": 2,
-          "upcoming": 0,
+          "due": 0,
+          "upcoming": 2,
           "slots": [
             "12:30",
             "20:00"
@@ -1278,17 +1278,17 @@
           "items": [
             {
               "time": "12:30 PM ET",
-              "at": "2026-12-22T12:30:00-05:00",
-              "title": "No, you wouldn't, bro. He was having it",
-              "state": "due",
+              "at": "2026-12-23T12:30:00-05:00",
+              "title": "What the fuck is this? Here we go.",
+              "state": "upcoming",
               "url": "",
               "kind": "stream"
             },
             {
               "time": "8:00 PM ET",
-              "at": "2026-12-22T20:00:00-05:00",
-              "title": "Bluetooth steals your ideas. Here's why",
-              "state": "due",
+              "at": "2026-12-23T20:00:00-05:00",
+              "title": "Did you grab it?",
+              "state": "upcoming",
               "url": "",
               "kind": "stream"
             }
@@ -1343,8 +1343,8 @@
         "cadence": "Every 30 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Tue Dec 22, 8:55 PM ET",
-        "next_run": "Tue Dec 22, 9:25 PM ET"
+        "last_run": "Wed Dec 23, 8:56 AM ET",
+        "next_run": "Wed Dec 23, 9:26 AM ET"
       },
       {
         "name": "Posting watchdog",
@@ -1352,8 +1352,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Tue Dec 22, 8:46 PM ET",
-        "next_run": "Tue Dec 22, 9:46 PM ET"
+        "last_run": "Wed Dec 23, 8:49 AM ET",
+        "next_run": "Wed Dec 23, 9:49 AM ET"
       },
       {
         "name": "Content engine",
@@ -1370,8 +1370,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Tue Dec 22, 2:00 PM ET",
-        "next_run": "Wed Dec 23, 9:00 AM ET"
+        "last_run": "Tue Dec 22, 9:00 PM ET",
+        "next_run": "Wed Dec 23, 2:00 PM ET"
       },
       {
         "name": "Partner-form routine",
