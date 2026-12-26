@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-12-25T14:00:07-05:00",
+  "generated_at": "2026-12-25T21:00:27-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -241,7 +241,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 97d old · 122m VOD"
+        "traction_label": "3,540 views · 98d old · 122m VOD"
       },
       "thumb": "assets/clip-thumbs/yt-0hvehnsQp_U_C3.jpg"
     },
@@ -316,7 +316,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 97d old · 122m VOD"
+        "traction_label": "3,540 views · 98d old · 122m VOD"
       }
     },
     {
@@ -336,7 +336,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 97d old · 122m VOD"
+        "traction_label": "3,540 views · 98d old · 122m VOD"
       }
     },
     {
@@ -396,7 +396,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "2,500 views · 53d old · 137m VOD"
+        "traction_label": "2,500 views · 54d old · 137m VOD"
       }
     },
     {
@@ -436,7 +436,7 @@
         "audio": 10.0,
         "chat_hype": 7.6,
         "traction": null,
-        "traction_label": "2,500 views · 53d old · 137m VOD"
+        "traction_label": "2,500 views · 54d old · 137m VOD"
       }
     },
     {
@@ -456,7 +456,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "2,500 views · 53d old · 137m VOD"
+        "traction_label": "2,500 views · 54d old · 137m VOD"
       }
     },
     {
@@ -516,7 +516,7 @@
         "audio": 10.0,
         "chat_hype": 5.2,
         "traction": null,
-        "traction_label": "2,500 views · 53d old · 137m VOD"
+        "traction_label": "2,500 views · 54d old · 137m VOD"
       }
     },
     {
@@ -596,7 +596,7 @@
         "audio": 7.6,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "3,540 views · 97d old · 122m VOD"
+        "traction_label": "3,540 views · 98d old · 122m VOD"
       }
     },
     {
@@ -616,7 +616,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 97d old · 122m VOD"
+        "traction_label": "3,540 views · 98d old · 122m VOD"
       }
     },
     {
@@ -676,7 +676,7 @@
         "audio": 10.0,
         "chat_hype": null,
         "traction": null,
-        "traction_label": "2,500 views · 53d old · 137m VOD"
+        "traction_label": "2,500 views · 54d old · 137m VOD"
       }
     },
     {
@@ -933,22 +933,6 @@
       "platform": "instagram",
       "kind": "stream",
       "title": "You want to get your shit in? Here's why!",
-      "scheduled_at": "2026-12-25T19:30:00-05:00",
-      "scheduled_label": "Fri Dec 25, 7:30 PM ET",
-      "status": "planned"
-    },
-    {
-      "platform": "tiktok",
-      "kind": "stream",
-      "title": "He didn't lit the bunt, chat. Here's why it's still lit",
-      "scheduled_at": "2026-12-25T20:00:00-05:00",
-      "scheduled_label": "Fri Dec 25, 8:00 PM ET",
-      "status": "planned"
-    },
-    {
-      "platform": "instagram",
-      "kind": "music",
-      "title": "I'm in his whip doin' the dash",
       "scheduled_at": "2026-12-26T12:00:00-05:00",
       "scheduled_label": "Sat Dec 26, 12:00 PM ET",
       "status": "planned"
@@ -956,16 +940,32 @@
     {
       "platform": "tiktok",
       "kind": "stream",
-      "title": "He's searching for that rare card",
+      "title": "He didn't lit the bunt, chat. Here's why it's still lit",
       "scheduled_at": "2026-12-26T12:30:00-05:00",
       "scheduled_label": "Sat Dec 26, 12:30 PM ET",
+      "status": "planned"
+    },
+    {
+      "platform": "instagram",
+      "kind": "music",
+      "title": "I'm in his whip doin' the dash",
+      "scheduled_at": "2026-12-26T19:30:00-05:00",
+      "scheduled_label": "Sat Dec 26, 7:30 PM ET",
+      "status": "planned"
+    },
+    {
+      "platform": "tiktok",
+      "kind": "stream",
+      "title": "He's searching for that rare card",
+      "scheduled_at": "2026-12-26T20:00:00-05:00",
+      "scheduled_label": "Sat Dec 26, 8:00 PM ET",
       "status": "planned"
     }
   ],
   "activity": [
     {
-      "at": "2026-12-25T14:00:06-05:00",
-      "at_label": "Fri 2:00 PM ET",
+      "at": "2026-12-25T21:00:15-05:00",
+      "at_label": "Fri 9:00 PM ET",
       "label": "Clips scheduled",
       "detail": "16 fan-page posts queued ahead",
       "count": 16
@@ -1309,8 +1309,8 @@
         "cadence": "Every 30 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Fri Dec 25, 1:59 PM ET",
-        "next_run": "Fri Dec 25, 2:29 PM ET"
+        "last_run": "Fri Dec 25, 9:00 PM ET",
+        "next_run": "Fri Dec 25, 9:30 PM ET"
       },
       {
         "name": "Posting watchdog",
@@ -1318,8 +1318,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Fri Dec 25, 1:54 PM ET",
-        "next_run": "Fri Dec 25, 2:54 PM ET"
+        "last_run": "Fri Dec 25, 8:56 PM ET",
+        "next_run": "Fri Dec 25, 9:56 PM ET"
       },
       {
         "name": "Content engine",
@@ -1327,8 +1327,8 @@
         "cadence": "Daily 11:00 AM, 6:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Fri Dec 25, 11:00 AM ET",
-        "next_run": "Fri Dec 25, 6:00 PM ET"
+        "last_run": "Fri Dec 25, 6:00 PM ET",
+        "next_run": "Sat Dec 26, 11:00 AM ET"
       },
       {
         "name": "Public snapshot refresh",
@@ -1336,8 +1336,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Fri Dec 25, 9:00 AM ET",
-        "next_run": "Fri Dec 25, 9:00 PM ET"
+        "last_run": "Fri Dec 25, 2:00 PM ET",
+        "next_run": "Sat Dec 26, 9:00 AM ET"
       },
       {
         "name": "Partner-form routine",
@@ -1346,7 +1346,7 @@
         "health": "Scheduled",
         "note": "",
         "last_run": "",
-        "next_run": "Fri Dec 25, 2:15 PM ET"
+        "next_run": "Mon Dec 28, 10:15 AM ET"
       },
       {
         "name": "Outreach check-in",
@@ -1355,7 +1355,7 @@
         "health": "Scheduled",
         "note": "",
         "last_run": "",
-        "next_run": "Fri Dec 25, 3:30 PM ET"
+        "next_run": "Mon Dec 28, 3:30 PM ET"
       },
       {
         "name": "Warm-up ramp review",
