@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-12-27T09:00:06-05:00",
+  "generated_at": "2026-12-27T14:00:36-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -220,7 +220,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,016 views · 54d old · 150m VOD"
+        "traction_label": "3,016 views · 55d old · 150m VOD"
       },
       "thumb": "assets/clip-thumbs/yt-3z6nfKs4-Tw_C4.jpg"
     },
@@ -259,26 +259,6 @@
       "thumb": "assets/clip-thumbs/yt-aINQ_DN8GJU_C3.jpg"
     },
     {
-      "id": "yt-3z6nfKs4-Tw_C5",
-      "title": "Ralfy the Plug The Best of the Best",
-      "hook": "Ralfy the Plug The Best of the Best",
-      "viral": 8.3,
-      "score": 7.0,
-      "duration_s": 87.4,
-      "kind": "stream",
-      "status": "Needs review",
-      "watch_url": "https://www.youtube.com/watch?v=3z6nfKs4-Tw",
-      "source_label": "YouTube · public VOD",
-      "breakdown": {
-        "story": 7.0,
-        "hook": 10.0,
-        "audio": 10.0,
-        "chat_hype": 10.0,
-        "traction": null,
-        "traction_label": "3,016 views · 54d old · 150m VOD"
-      }
-    },
-    {
       "id": "yt-BDP2C6ihc00_C3",
       "title": "Chat, I got to go fuck with my brothers!",
       "hook": "Chat, I got to go fuck with my brothers!",
@@ -295,7 +275,7 @@
         "audio": 7.3,
         "chat_hype": 9.4,
         "traction": null,
-        "traction_label": "2,619 views · 51d old · 160m VOD"
+        "traction_label": "2,619 views · 52d old · 160m VOD"
       },
       "thumb": "assets/clip-thumbs/yt-BDP2C6ihc00_C3.jpg"
     },
@@ -320,23 +300,23 @@
       }
     },
     {
-      "id": "yt-0hvehnsQp_U_C1",
-      "title": "You 5dB, CHAT 7.6, BARS You got to…",
-      "hook": "You 5dB, CHAT 7.6, BARS You got to…",
-      "viral": 8.1,
-      "score": 9.0,
-      "duration_s": 27.8,
+      "id": "yt-3z6nfKs4-Tw_C5",
+      "title": "Ralfy the Plug The Best of the Best",
+      "hook": "Ralfy the Plug The Best of the Best",
+      "viral": 8.2,
+      "score": 7.0,
+      "duration_s": 87.4,
       "kind": "stream",
-      "status": "Rendered",
-      "watch_url": "https://www.youtube.com/watch?v=0hvehnsQp_U",
+      "status": "Needs review",
+      "watch_url": "https://www.youtube.com/watch?v=3z6nfKs4-Tw",
       "source_label": "YouTube · public VOD",
       "breakdown": {
-        "story": 9.0,
-        "hook": 8.3,
+        "story": 7.0,
+        "hook": 10.0,
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 99d old · 122m VOD"
+        "traction_label": "3,016 views · 55d old · 150m VOD"
       }
     },
     {
@@ -356,7 +336,7 @@
         "audio": 10.0,
         "chat_hype": 7.6,
         "traction": null,
-        "traction_label": "3,016 views · 54d old · 150m VOD"
+        "traction_label": "3,016 views · 55d old · 150m VOD"
       }
     },
     {
@@ -376,7 +356,7 @@
         "audio": 10.0,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "2,619 views · 51d old · 160m VOD"
+        "traction_label": "2,619 views · 52d old · 160m VOD"
       }
     },
     {
@@ -400,6 +380,26 @@
       }
     },
     {
+      "id": "yt-0hvehnsQp_U_C1",
+      "title": "You 5dB, CHAT 7.6, BARS You got to…",
+      "hook": "You 5dB, CHAT 7.6, BARS You got to…",
+      "viral": 8.0,
+      "score": 9.0,
+      "duration_s": 27.8,
+      "kind": "stream",
+      "status": "Rendered",
+      "watch_url": "https://www.youtube.com/watch?v=0hvehnsQp_U",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 9.0,
+        "hook": 8.3,
+        "audio": 10.0,
+        "chat_hype": 10.0,
+        "traction": null,
+        "traction_label": "3,540 views · 99d old · 122m VOD"
+      }
+    },
+    {
       "id": "yt-aINQ_DN8GJU_C2",
       "title": "I'm Way Worse Than Your Last Nigga",
       "hook": "I'm way worse than your last nigga",
@@ -416,7 +416,7 @@
         "audio": null,
         "chat_hype": null,
         "traction": 7.7,
-        "traction_label": "113,879 views · 307d old · 2m VOD"
+        "traction_label": "113,879 views · 308d old · 2m VOD"
       }
     },
     {
@@ -460,26 +460,6 @@
       }
     },
     {
-      "id": "yt-OOUfkTwGgEw_C2",
-      "title": "Why won't it rotate? / Wipe this off",
-      "hook": "Why won't it rotate? / Wipe this off",
-      "viral": 7.9,
-      "score": 9.0,
-      "duration_s": 45.8,
-      "kind": "stream",
-      "status": "Rendered",
-      "watch_url": "https://www.youtube.com/watch?v=OOUfkTwGgEw",
-      "source_label": "YouTube · public VOD",
-      "breakdown": {
-        "story": 9.0,
-        "hook": 6.8,
-        "audio": 10.0,
-        "chat_hype": 9.9,
-        "traction": null,
-        "traction_label": "457 views · 48d old · 4m VOD"
-      }
-    },
-    {
       "id": "yt-OOUfkTwGgEw_C3",
       "title": "What's the deal with chat? / Here's how to fix it",
       "hook": "What's the deal with chat? / Here's how to fix it",
@@ -496,7 +476,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "457 views · 48d old · 4m VOD"
+        "traction_label": "457 views · 49d old · 4m VOD"
       }
     },
     {
@@ -536,7 +516,7 @@
         "audio": 10.0,
         "chat_hype": 8.8,
         "traction": null,
-        "traction_label": "2,619 views · 51d old · 160m VOD"
+        "traction_label": "2,619 views · 52d old · 160m VOD"
       }
     },
     {
@@ -556,7 +536,7 @@
         "audio": 10.0,
         "chat_hype": 8.8,
         "traction": null,
-        "traction_label": "2,619 views · 51d old · 160m VOD"
+        "traction_label": "2,619 views · 52d old · 160m VOD"
       }
     },
     {
@@ -576,7 +556,27 @@
         "audio": 10.0,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "457 views · 48d old · 4m VOD"
+        "traction_label": "457 views · 49d old · 4m VOD"
+      }
+    },
+    {
+      "id": "yt-OOUfkTwGgEw_C2",
+      "title": "Why won't it rotate? / Wipe this off",
+      "hook": "Why won't it rotate? / Wipe this off",
+      "viral": 7.8,
+      "score": 9.0,
+      "duration_s": 45.8,
+      "kind": "stream",
+      "status": "Rendered",
+      "watch_url": "https://www.youtube.com/watch?v=OOUfkTwGgEw",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 9.0,
+        "hook": 6.8,
+        "audio": 10.0,
+        "chat_hype": 9.9,
+        "traction": null,
+        "traction_label": "457 views · 49d old · 4m VOD"
       }
     },
     {
@@ -600,26 +600,6 @@
       }
     },
     {
-      "id": "yt-0hvehnsQp_U_C4",
-      "title": "Bluetooth steals your ideas / Here's why",
-      "hook": "Bluetooth steals your ideas / Here's why",
-      "viral": 7.6,
-      "score": 9.0,
-      "duration_s": 44.0,
-      "kind": "stream",
-      "status": "Rendered",
-      "watch_url": "https://www.youtube.com/watch?v=0hvehnsQp_U",
-      "source_label": "YouTube · public VOD",
-      "breakdown": {
-        "story": 9.0,
-        "hook": 5.7,
-        "audio": 10.0,
-        "chat_hype": 10.0,
-        "traction": null,
-        "traction_label": "3,540 views · 99d old · 122m VOD"
-      }
-    },
-    {
       "id": "yt-3z6nfKs4-Tw_C1",
       "title": "I can't say what I want to say",
       "hook": "Where's my serve, dude?",
@@ -636,7 +616,27 @@
         "audio": 10.0,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "3,016 views · 54d old · 150m VOD"
+        "traction_label": "3,016 views · 55d old · 150m VOD"
+      }
+    },
+    {
+      "id": "yt-0hvehnsQp_U_C4",
+      "title": "Bluetooth steals your ideas / Here's why",
+      "hook": "Bluetooth steals your ideas / Here's why",
+      "viral": 7.5,
+      "score": 9.0,
+      "duration_s": 44.0,
+      "kind": "stream",
+      "status": "Rendered",
+      "watch_url": "https://www.youtube.com/watch?v=0hvehnsQp_U",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 9.0,
+        "hook": 5.7,
+        "audio": 10.0,
+        "chat_hype": 10.0,
+        "traction": null,
+        "traction_label": "3,540 views · 99d old · 122m VOD"
       }
     },
     {
@@ -656,7 +656,7 @@
         "audio": null,
         "chat_hype": null,
         "traction": 10.0,
-        "traction_label": "113,879 views · 307d old · 2m VOD"
+        "traction_label": "113,879 views · 308d old · 2m VOD"
       }
     },
     {
@@ -696,7 +696,7 @@
         "audio": null,
         "chat_hype": null,
         "traction": 5.0,
-        "traction_label": "113,879 views · 307d old · 2m VOD"
+        "traction_label": "113,879 views · 308d old · 2m VOD"
       }
     },
     {
@@ -716,7 +716,7 @@
         "audio": 10.0,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "3,016 views · 54d old · 150m VOD"
+        "traction_label": "3,016 views · 55d old · 150m VOD"
       }
     },
     {
@@ -736,7 +736,7 @@
         "audio": 0.2,
         "chat_hype": 6.0,
         "traction": null,
-        "traction_label": "2,797 views · 93d old · 110m VOD"
+        "traction_label": "2,797 views · 94d old · 110m VOD"
       }
     },
     {
@@ -756,7 +756,7 @@
         "audio": 6.1,
         "chat_hype": 6.6,
         "traction": null,
-        "traction_label": "2,619 views · 51d old · 160m VOD"
+        "traction_label": "2,619 views · 52d old · 160m VOD"
       }
     },
     {
@@ -776,7 +776,7 @@
         "audio": 2.3,
         "chat_hype": 6.0,
         "traction": null,
-        "traction_label": "2,797 views · 93d old · 110m VOD"
+        "traction_label": "2,797 views · 94d old · 110m VOD"
       }
     },
     {
@@ -796,7 +796,7 @@
         "audio": 0.0,
         "chat_hype": null,
         "traction": null,
-        "traction_label": "2,797 views · 93d old · 110m VOD"
+        "traction_label": "2,797 views · 94d old · 110m VOD"
       }
     }
   ],
@@ -933,22 +933,6 @@
       "platform": "instagram",
       "kind": "stream",
       "title": "You want to get your shit in? Here's why!",
-      "scheduled_at": "2026-12-27T12:00:00-05:00",
-      "scheduled_label": "Sun Dec 27, 12:00 PM ET",
-      "status": "planned"
-    },
-    {
-      "platform": "tiktok",
-      "kind": "stream",
-      "title": "He didn't lit the bunt, chat. Here's why it's still lit",
-      "scheduled_at": "2026-12-27T12:30:00-05:00",
-      "scheduled_label": "Sun Dec 27, 12:30 PM ET",
-      "status": "planned"
-    },
-    {
-      "platform": "instagram",
-      "kind": "music",
-      "title": "I'm in his whip doin' the dash",
       "scheduled_at": "2026-12-27T19:30:00-05:00",
       "scheduled_label": "Sun Dec 27, 7:30 PM ET",
       "status": "planned"
@@ -956,16 +940,32 @@
     {
       "platform": "tiktok",
       "kind": "stream",
-      "title": "He's searching for that rare card",
+      "title": "He didn't lit the bunt, chat. Here's why it's still lit",
       "scheduled_at": "2026-12-27T20:00:00-05:00",
       "scheduled_label": "Sun Dec 27, 8:00 PM ET",
+      "status": "planned"
+    },
+    {
+      "platform": "instagram",
+      "kind": "music",
+      "title": "I'm in his whip doin' the dash",
+      "scheduled_at": "2026-12-28T12:00:00-05:00",
+      "scheduled_label": "Mon Dec 28, 12:00 PM ET",
+      "status": "planned"
+    },
+    {
+      "platform": "tiktok",
+      "kind": "stream",
+      "title": "He's searching for that rare card",
+      "scheduled_at": "2026-12-28T12:30:00-05:00",
+      "scheduled_label": "Mon Dec 28, 12:30 PM ET",
       "status": "planned"
     }
   ],
   "activity": [
     {
-      "at": "2026-12-27T09:00:05-05:00",
-      "at_label": "Sun 9:00 AM ET",
+      "at": "2026-12-27T14:00:13-05:00",
+      "at_label": "Sun 2:00 PM ET",
       "label": "Clips scheduled",
       "detail": "16 fan-page posts queued ahead",
       "count": 16
@@ -1309,8 +1309,8 @@
         "cadence": "Every 30 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sun Dec 27, 8:36 AM ET",
-        "next_run": "Sun Dec 27, 9:06 AM ET"
+        "last_run": "Sun Dec 27, 1:38 PM ET",
+        "next_run": "Sun Dec 27, 2:08 PM ET"
       },
       {
         "name": "Posting watchdog",
@@ -1318,8 +1318,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sun Dec 27, 8:02 AM ET",
-        "next_run": "Sun Dec 27, 9:02 AM ET"
+        "last_run": "Sun Dec 27, 1:04 PM ET",
+        "next_run": "Sun Dec 27, 2:04 PM ET"
       },
       {
         "name": "Content engine",
@@ -1327,8 +1327,8 @@
         "cadence": "Daily 11:00 AM, 6:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sat Dec 26, 6:02 PM ET",
-        "next_run": "Sun Dec 27, 11:00 AM ET"
+        "last_run": "Sun Dec 27, 11:00 AM ET",
+        "next_run": "Sun Dec 27, 6:00 PM ET"
       },
       {
         "name": "Public snapshot refresh",
@@ -1336,8 +1336,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sat Dec 26, 9:02 PM ET",
-        "next_run": "Sun Dec 27, 2:00 PM ET"
+        "last_run": "Sun Dec 27, 9:00 AM ET",
+        "next_run": "Sun Dec 27, 9:00 PM ET"
       },
       {
         "name": "Partner-form routine",
