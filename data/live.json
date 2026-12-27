@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-12-26T21:00:37-05:00",
+  "generated_at": "2026-12-27T09:00:06-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -964,8 +964,8 @@
   ],
   "activity": [
     {
-      "at": "2026-12-26T21:00:13-05:00",
-      "at_label": "Sat 9:00 PM ET",
+      "at": "2026-12-27T09:00:05-05:00",
+      "at_label": "Sun 9:00 AM ET",
       "label": "Clips scheduled",
       "detail": "16 fan-page posts queued ahead",
       "count": 16
@@ -1228,7 +1228,7 @@
   },
   "ops": {
     "today": {
-      "date": "Sat Dec 26",
+      "date": "Sun Dec 27",
       "channels": [
         {
           "channel": "Instagram",
@@ -1309,8 +1309,8 @@
         "cadence": "Every 30 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sat Dec 26, 8:33 PM ET",
-        "next_run": "Sat Dec 26, 9:03 PM ET"
+        "last_run": "Sun Dec 27, 8:36 AM ET",
+        "next_run": "Sun Dec 27, 9:06 AM ET"
       },
       {
         "name": "Posting watchdog",
@@ -1318,8 +1318,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sat Dec 26, 7:59 PM ET",
-        "next_run": "Sat Dec 26, 9:59 PM ET"
+        "last_run": "Sun Dec 27, 8:02 AM ET",
+        "next_run": "Sun Dec 27, 9:02 AM ET"
       },
       {
         "name": "Content engine",
@@ -1336,8 +1336,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sat Dec 26, 2:00 PM ET",
-        "next_run": "Sun Dec 27, 9:00 AM ET"
+        "last_run": "Sat Dec 26, 9:02 PM ET",
+        "next_run": "Sun Dec 27, 2:00 PM ET"
       },
       {
         "name": "Partner-form routine",
