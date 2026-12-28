@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-12-27T14:00:36-05:00",
+  "generated_at": "2026-12-27T21:00:31-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -241,7 +241,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 99d old · 122m VOD"
+        "traction_label": "3,540 views · 100d old · 122m VOD"
       },
       "thumb": "assets/clip-thumbs/yt-0hvehnsQp_U_C3.jpg"
     },
@@ -296,7 +296,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 99d old · 122m VOD"
+        "traction_label": "3,540 views · 100d old · 122m VOD"
       }
     },
     {
@@ -376,7 +376,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "2,500 views · 55d old · 137m VOD"
+        "traction_label": "2,500 views · 56d old · 137m VOD"
       }
     },
     {
@@ -396,7 +396,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 99d old · 122m VOD"
+        "traction_label": "3,540 views · 100d old · 122m VOD"
       }
     },
     {
@@ -436,7 +436,7 @@
         "audio": 10.0,
         "chat_hype": 7.6,
         "traction": null,
-        "traction_label": "2,500 views · 55d old · 137m VOD"
+        "traction_label": "2,500 views · 56d old · 137m VOD"
       }
     },
     {
@@ -456,7 +456,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "2,500 views · 55d old · 137m VOD"
+        "traction_label": "2,500 views · 56d old · 137m VOD"
       }
     },
     {
@@ -496,7 +496,7 @@
         "audio": 10.0,
         "chat_hype": 5.2,
         "traction": null,
-        "traction_label": "2,500 views · 55d old · 137m VOD"
+        "traction_label": "2,500 views · 56d old · 137m VOD"
       }
     },
     {
@@ -596,7 +596,7 @@
         "audio": 7.6,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "3,540 views · 99d old · 122m VOD"
+        "traction_label": "3,540 views · 100d old · 122m VOD"
       }
     },
     {
@@ -636,7 +636,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 99d old · 122m VOD"
+        "traction_label": "3,540 views · 100d old · 122m VOD"
       }
     },
     {
@@ -676,7 +676,7 @@
         "audio": 10.0,
         "chat_hype": null,
         "traction": null,
-        "traction_label": "2,500 views · 55d old · 137m VOD"
+        "traction_label": "2,500 views · 56d old · 137m VOD"
       }
     },
     {
@@ -933,22 +933,6 @@
       "platform": "instagram",
       "kind": "stream",
       "title": "You want to get your shit in? Here's why!",
-      "scheduled_at": "2026-12-27T19:30:00-05:00",
-      "scheduled_label": "Sun Dec 27, 7:30 PM ET",
-      "status": "planned"
-    },
-    {
-      "platform": "tiktok",
-      "kind": "stream",
-      "title": "He didn't lit the bunt, chat. Here's why it's still lit",
-      "scheduled_at": "2026-12-27T20:00:00-05:00",
-      "scheduled_label": "Sun Dec 27, 8:00 PM ET",
-      "status": "planned"
-    },
-    {
-      "platform": "instagram",
-      "kind": "music",
-      "title": "I'm in his whip doin' the dash",
       "scheduled_at": "2026-12-28T12:00:00-05:00",
       "scheduled_label": "Mon Dec 28, 12:00 PM ET",
       "status": "planned"
@@ -956,16 +940,32 @@
     {
       "platform": "tiktok",
       "kind": "stream",
-      "title": "He's searching for that rare card",
+      "title": "He didn't lit the bunt, chat. Here's why it's still lit",
       "scheduled_at": "2026-12-28T12:30:00-05:00",
       "scheduled_label": "Mon Dec 28, 12:30 PM ET",
+      "status": "planned"
+    },
+    {
+      "platform": "instagram",
+      "kind": "music",
+      "title": "I'm in his whip doin' the dash",
+      "scheduled_at": "2026-12-28T19:30:00-05:00",
+      "scheduled_label": "Mon Dec 28, 7:30 PM ET",
+      "status": "planned"
+    },
+    {
+      "platform": "tiktok",
+      "kind": "stream",
+      "title": "He's searching for that rare card",
+      "scheduled_at": "2026-12-28T20:00:00-05:00",
+      "scheduled_label": "Mon Dec 28, 8:00 PM ET",
       "status": "planned"
     }
   ],
   "activity": [
     {
-      "at": "2026-12-27T14:00:13-05:00",
-      "at_label": "Sun 2:00 PM ET",
+      "at": "2026-12-27T21:00:14-05:00",
+      "at_label": "Sun 9:00 PM ET",
       "label": "Clips scheduled",
       "detail": "16 fan-page posts queued ahead",
       "count": 16
@@ -1309,8 +1309,8 @@
         "cadence": "Every 30 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sun Dec 27, 1:38 PM ET",
-        "next_run": "Sun Dec 27, 2:08 PM ET"
+        "last_run": "Sun Dec 27, 8:41 PM ET",
+        "next_run": "Sun Dec 27, 9:11 PM ET"
       },
       {
         "name": "Posting watchdog",
@@ -1318,8 +1318,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sun Dec 27, 1:04 PM ET",
-        "next_run": "Sun Dec 27, 2:04 PM ET"
+        "last_run": "Sun Dec 27, 8:07 PM ET",
+        "next_run": "Sun Dec 27, 9:07 PM ET"
       },
       {
         "name": "Content engine",
@@ -1327,8 +1327,8 @@
         "cadence": "Daily 11:00 AM, 6:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sun Dec 27, 11:00 AM ET",
-        "next_run": "Sun Dec 27, 6:00 PM ET"
+        "last_run": "Sun Dec 27, 6:02 PM ET",
+        "next_run": "Mon Dec 28, 11:00 AM ET"
       },
       {
         "name": "Public snapshot refresh",
@@ -1336,8 +1336,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Sun Dec 27, 9:00 AM ET",
-        "next_run": "Sun Dec 27, 9:00 PM ET"
+        "last_run": "Sun Dec 27, 2:02 PM ET",
+        "next_run": "Mon Dec 28, 9:00 AM ET"
       },
       {
         "name": "Partner-form routine",
