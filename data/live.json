@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-12-28T14:00:06-05:00",
+  "generated_at": "2026-12-28T21:00:46-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -39,14 +39,14 @@
   "pipeline_highlights": [
     {
       "label": "Clip options",
-      "value": "40",
+      "value": "50",
       "as_of": "Scored for the fan-page mix",
       "icon": "play",
       "sample": false
     },
     {
       "label": "Clips rendered",
-      "value": "32",
+      "value": "39",
       "as_of": "Local files only",
       "icon": "play",
       "sample": false
@@ -162,21 +162,59 @@
     }
   ],
   "pipeline": {
-    "source_videos": 2,
-    "streams_scanned": 2,
-    "music_videos_scanned": 2,
-    "candidate_files": 12,
-    "clip_options": 40,
+    "source_videos": 4,
+    "streams_scanned": 4,
+    "music_videos_scanned": 3,
+    "candidate_files": 15,
+    "clip_options": 50,
     "clips_ticked": 0,
-    "clips_rendered": 32,
+    "clips_rendered": 39,
     "approved": 0,
-    "posted": 40,
+    "posted": 42,
     "ready": 2,
-    "queue": 19,
+    "queue": 20,
     "emails_built": 14,
     "mix": "1 music teaser per 3 stream clips"
   },
   "clips": [
+    {
+      "id": "yt-QwMXbkX3HVE_C1",
+      "title": "Said & Done",
+      "hook": "Said & Done",
+      "viral": 9.5,
+      "score": null,
+      "duration_s": 16.0,
+      "kind": "music",
+      "status": "Rendered",
+      "watch_url": "https://www.youtube.com/watch?v=QwMXbkX3HVE",
+      "source_label": "YouTube · public VOD"
+    },
+    {
+      "id": "yt-QwMXbkX3HVE_C2",
+      "title": "Said & Done",
+      "hook": "Said & Done",
+      "viral": 9.5,
+      "score": null,
+      "duration_s": 16.0,
+      "kind": "music",
+      "status": "Rendered",
+      "watch_url": "https://www.youtube.com/watch?v=QwMXbkX3HVE",
+      "source_label": "YouTube · public VOD",
+      "thumb": "assets/clip-thumbs/yt-QwMXbkX3HVE_C2.jpg"
+    },
+    {
+      "id": "yt-QwMXbkX3HVE_C3",
+      "title": "Said & Done",
+      "hook": "Said & Done",
+      "viral": 9.5,
+      "score": null,
+      "duration_s": 16.0,
+      "kind": "music",
+      "status": "Rendered",
+      "watch_url": "https://www.youtube.com/watch?v=QwMXbkX3HVE",
+      "source_label": "YouTube · public VOD",
+      "thumb": "assets/clip-thumbs/yt-QwMXbkX3HVE_C3.jpg"
+    },
     {
       "id": "yt-UEagckGa49Q_C1",
       "title": "Grimey Christmas",
@@ -259,6 +297,26 @@
       "thumb": "assets/clip-thumbs/yt-0hvehnsQp_U_C3.jpg"
     },
     {
+      "id": "yt-TH-oEG3pSIc_C1",
+      "title": "Show the chat. / On the side.",
+      "hook": "Show the chat. / On the side.",
+      "viral": 8.6,
+      "score": 9.0,
+      "duration_s": 36.5,
+      "kind": "stream",
+      "status": "Rendered",
+      "watch_url": "https://www.youtube.com/watch?v=TH-oEG3pSIc",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 9.0,
+        "hook": 9.8,
+        "audio": 10.0,
+        "chat_hype": 8.2,
+        "traction": null,
+        "traction_label": "3,448 views · 44d old · 402m VOD"
+      }
+    },
+    {
       "id": "yt-aINQ_DN8GJU_C3",
       "title": "I'm in his whip doin' the dash",
       "hook": "I'm in his whip doin' the dash",
@@ -288,7 +346,7 @@
         "audio": 9.7,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "2,713 views · 43d old · 273m VOD"
+        "traction_label": "2,713 views · 44d old · 273m VOD"
       }
     },
     {
@@ -393,6 +451,26 @@
       }
     },
     {
+      "id": "yt-TH-oEG3pSIc_C5",
+      "title": "I got this one / Nope. oh oh oh oh",
+      "hook": "I got this one / Nope. oh oh oh oh",
+      "viral": 8.1,
+      "score": 7.0,
+      "duration_s": 86.7,
+      "kind": "stream",
+      "status": "Needs review",
+      "watch_url": "https://www.youtube.com/watch?v=TH-oEG3pSIc",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 7.0,
+        "hook": 9.8,
+        "audio": 10.0,
+        "chat_hype": 8.2,
+        "traction": null,
+        "traction_label": "3,448 views · 44d old · 402m VOD"
+      }
+    },
+    {
       "id": "yt-gEQumoX0cZ8_C5",
       "title": "I found something crazy / That's a bunch of gas",
       "hook": "I found something crazy / That's a bunch of gas",
@@ -409,7 +487,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "2,500 views · 56d old · 137m VOD"
+        "traction_label": "2,500 views · 57d old · 137m VOD"
       }
     },
     {
@@ -469,7 +547,7 @@
         "audio": 10.0,
         "chat_hype": 7.6,
         "traction": null,
-        "traction_label": "2,500 views · 56d old · 137m VOD"
+        "traction_label": "2,500 views · 57d old · 137m VOD"
       }
     },
     {
@@ -489,7 +567,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "2,500 views · 56d old · 137m VOD"
+        "traction_label": "2,500 views · 57d old · 137m VOD"
       }
     },
     {
@@ -529,7 +607,7 @@
         "audio": 10.0,
         "chat_hype": 5.8,
         "traction": null,
-        "traction_label": "2,713 views · 43d old · 273m VOD"
+        "traction_label": "2,713 views · 44d old · 273m VOD"
       }
     },
     {
@@ -549,7 +627,7 @@
         "audio": 10.0,
         "chat_hype": 5.2,
         "traction": null,
-        "traction_label": "2,500 views · 56d old · 137m VOD"
+        "traction_label": "2,500 views · 57d old · 137m VOD"
       }
     },
     {
@@ -633,6 +711,26 @@
       }
     },
     {
+      "id": "yt-TH-oEG3pSIc_C3",
+      "title": "I got a Charizard y'all / It's not the one",
+      "hook": "I got a Charizard y'all / It's not the one",
+      "viral": 7.8,
+      "score": 9.0,
+      "duration_s": 13.0,
+      "kind": "stream",
+      "status": "Rendered",
+      "watch_url": "https://www.youtube.com/watch?v=TH-oEG3pSIc",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 9.0,
+        "hook": 9.0,
+        "audio": 10.0,
+        "chat_hype": null,
+        "traction": null,
+        "traction_label": "3,448 views · 44d old · 402m VOD"
+      }
+    },
+    {
       "id": "yt-0hvehnsQp_U_C2",
       "title": "No, you wouldn't, bro / He was having it",
       "hook": "No, you wouldn't, bro / He was having it",
@@ -709,7 +807,7 @@
         "audio": 7.7,
         "chat_hype": 5.8,
         "traction": null,
-        "traction_label": "2,713 views · 43d old · 273m VOD"
+        "traction_label": "2,713 views · 44d old · 273m VOD"
       }
     },
     {
@@ -729,7 +827,27 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "2,713 views · 43d old · 273m VOD"
+        "traction_label": "2,713 views · 44d old · 273m VOD"
+      }
+    },
+    {
+      "id": "yt-TH-oEG3pSIc_C4",
+      "title": "I did it. I got the best car / Nope. oh oh oh oh",
+      "hook": "I did it. I got the best car / Nope. oh oh oh oh",
+      "viral": 7.5,
+      "score": 9.0,
+      "duration_s": 29.0,
+      "kind": "stream",
+      "status": "Rendered",
+      "watch_url": "https://www.youtube.com/watch?v=TH-oEG3pSIc",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 9.0,
+        "hook": 6.7,
+        "audio": 10.0,
+        "chat_hype": 6.0,
+        "traction": null,
+        "traction_label": "3,448 views · 44d old · 402m VOD"
       }
     },
     {
@@ -769,7 +887,7 @@
         "audio": 10.0,
         "chat_hype": null,
         "traction": null,
-        "traction_label": "2,500 views · 56d old · 137m VOD"
+        "traction_label": "2,500 views · 57d old · 137m VOD"
       }
     },
     {
@@ -789,7 +907,26 @@
         "audio": 9.5,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "2,713 views · 43d old · 273m VOD"
+        "traction_label": "2,713 views · 44d old · 273m VOD"
+      }
+    },
+    {
+      "id": "yt-QwMXbkX3HVE_C1",
+      "title": "Only a hater broke",
+      "hook": "Only a hater broke",
+      "viral": 7.3,
+      "score": 8.0,
+      "duration_s": 32.0,
+      "kind": "stream",
+      "status": "Needs review",
+      "watch_url": "https://www.youtube.com/watch?v=QwMXbkX3HVE",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 8.0,
+        "hook": 3.7,
+        "audio": 8.6,
+        "chat_hype": null,
+        "traction": null
       }
     },
     {
@@ -830,6 +967,26 @@
         "chat_hype": 5.4,
         "traction": null,
         "traction_label": "3,016 views · 56d old · 150m VOD"
+      }
+    },
+    {
+      "id": "yt-TH-oEG3pSIc_C2",
+      "title": "What are the odds? / It's like new.",
+      "hook": "What are the odds? / It's like new.",
+      "viral": 6.8,
+      "score": 9.0,
+      "duration_s": 52.1,
+      "kind": "stream",
+      "status": "Rendered",
+      "watch_url": "https://www.youtube.com/watch?v=TH-oEG3pSIc",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 9.0,
+        "hook": 4.4,
+        "audio": 10.0,
+        "chat_hype": 5.4,
+        "traction": null,
+        "traction_label": "3,448 views · 44d old · 402m VOD"
       }
     },
     {
@@ -893,6 +1050,25 @@
       }
     },
     {
+      "id": "yt-QwMXbkX3HVE_C2",
+      "title": "What's the plug really mean? / It's not just a flex",
+      "hook": "What's the plug really mean? / It's not just a flex",
+      "viral": 6.4,
+      "score": 7.0,
+      "duration_s": 100.4,
+      "kind": "stream",
+      "status": "Needs review",
+      "watch_url": "https://www.youtube.com/watch?v=QwMXbkX3HVE",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 7.0,
+        "hook": 2.2,
+        "audio": 8.2,
+        "chat_hype": null,
+        "traction": null
+      }
+    },
+    {
       "id": "yt-UEagckGa49Q_C2",
       "title": "Ralfy's Christmas Thug Rap & Flex Moments",
       "hook": "Ralfy's Christmas Thug Rap & Flex Moments",
@@ -952,22 +1128,6 @@
     }
   ],
   "queue": [
-    {
-      "platform": "instagram",
-      "kind": "stream",
-      "title": "You want to get your shit in? Here's why!",
-      "scheduled_at": "2026-12-29T00:30:00.000Z",
-      "scheduled_label": "Mon Dec 28, 7:30 PM ET",
-      "status": "scheduled"
-    },
-    {
-      "platform": "tiktok",
-      "kind": "stream",
-      "title": "He didn't lit the bunt, chat. Here's why it's still lit",
-      "scheduled_at": "2026-12-29T01:00:00.000Z",
-      "scheduled_label": "Mon Dec 28, 8:00 PM ET",
-      "status": "scheduled"
-    },
     {
       "platform": "instagram",
       "kind": "music",
@@ -1097,28 +1257,64 @@
       "status": "planned"
     },
     {
+      "platform": "instagram",
+      "kind": "stream",
+      "title": "Show the chat. On the side.",
+      "scheduled_at": "2027-01-02T12:00:00-05:00",
+      "scheduled_label": "Sat Jan 2, 12:00 PM ET",
+      "status": "planned"
+    },
+    {
       "platform": "tiktok",
       "kind": "stream",
-      "title": "What's fucked up, chat? Here's why",
+      "title": "Show the chat. On the side.",
       "scheduled_at": "2027-01-02T12:30:00-05:00",
       "scheduled_label": "Sat Jan 2, 12:30 PM ET",
+      "status": "planned"
+    },
+    {
+      "platform": "instagram",
+      "kind": "stream",
+      "title": "I got a Charizard y'all. It's not the one",
+      "scheduled_at": "2027-01-02T19:30:00-05:00",
+      "scheduled_label": "Sat Jan 2, 7:30 PM ET",
+      "status": "planned"
+    },
+    {
+      "platform": "tiktok",
+      "kind": "stream",
+      "title": "I got a Charizard y'all. It's not the one",
+      "scheduled_at": "2027-01-02T20:00:00-05:00",
+      "scheduled_label": "Sat Jan 2, 8:00 PM ET",
       "status": "planned"
     }
   ],
   "activity": [
     {
-      "at": "2026-12-28T14:00:06-05:00",
-      "at_label": "Mon 2:00 PM ET",
+      "at": "2026-12-28T21:00:15-05:00",
+      "at_label": "Mon 9:00 PM ET",
       "label": "Clips scheduled",
-      "detail": "16 fan-page posts queued ahead",
-      "count": 16
+      "detail": "14 fan-page posts queued ahead",
+      "count": 14
     },
     {
-      "at": "2026-12-28T13:47:21-05:00",
-      "at_label": "Mon 1:47 PM ET",
+      "at": "2026-12-28T20:01:23-05:00",
+      "at_label": "Mon 8:01 PM ET",
+      "label": "Clip posted",
+      "detail": "TikTok: He didn't lit the bunt, chat. Here's why it's still lit"
+    },
+    {
+      "at": "2026-12-28T19:32:22-05:00",
+      "at_label": "Mon 7:32 PM ET",
+      "label": "Clip posted",
+      "detail": "Instagram: You want to get your shit in? Here's why!"
+    },
+    {
+      "at": "2026-12-28T18:54:33-05:00",
+      "at_label": "Mon 6:54 PM ET",
       "label": "Clips rendered",
-      "detail": "32 vertical clips on disk",
-      "count": 32
+      "detail": "39 vertical clips on disk",
+      "count": 39
     },
     {
       "at": "2026-12-24T20:03:52-05:00",
@@ -1191,18 +1387,6 @@
       "at_label": "Tue 12:11 PM ET",
       "label": "Clip posted",
       "detail": "Instagram: Why won't it rotate? Wipe this off"
-    },
-    {
-      "at": "2026-12-21T20:03:05-05:00",
-      "at_label": "Mon 8:03 PM ET",
-      "label": "Clip posted",
-      "detail": "TikTok: I'm in his whip doin' the dash"
-    },
-    {
-      "at": "2026-12-21T19:32:22-05:00",
-      "at_label": "Mon 7:32 PM ET",
-      "label": "Clip posted",
-      "detail": "Instagram: Hancock"
     }
   ],
   "sponsors": {
@@ -1252,8 +1436,8 @@
     "warmup": "2 posts per day per live channel, 30-minute stagger",
     "channels_live": 2,
     "channels_total": 4,
-    "posts_published_total": 40,
-    "posts_scheduled_total": 16,
+    "posts_published_total": 42,
+    "posts_scheduled_total": 14,
     "accounts": [
       {
         "platform": "Instagram",
@@ -1261,9 +1445,9 @@
         "url": "https://www.instagram.com/ralfyclips.daily/",
         "status": "Live",
         "kind": "fan",
-        "posts_published": 22,
-        "posts_scheduled": 8,
-        "posts_published_today": 0,
+        "posts_published": 23,
+        "posts_scheduled": 7,
+        "posts_published_today": 1,
         "per_day": 2,
         "slot_times_et": [
           "12:00",
@@ -1276,9 +1460,9 @@
         "url": "https://www.tiktok.com/@ralfyclips.daily",
         "status": "Live",
         "kind": "fan",
-        "posts_published": 18,
-        "posts_scheduled": 8,
-        "posts_published_today": 0,
+        "posts_published": 19,
+        "posts_scheduled": 7,
+        "posts_published_today": 1,
         "per_day": 2,
         "slot_times_et": [
           "12:30",
@@ -1377,9 +1561,9 @@
           "key": "instagram",
           "live": true,
           "planned": 2,
-          "published": 0,
+          "published": 1,
           "due": 0,
-          "upcoming": 1,
+          "upcoming": 0,
           "slots": [
             "12:00",
             "19:30"
@@ -1390,8 +1574,8 @@
               "time": "7:30 PM ET",
               "at": "2026-12-28T19:30:00-05:00",
               "title": "You want to get your shit in? Here's why!",
-              "state": "upcoming",
-              "url": "",
+              "state": "published",
+              "url": "https://www.instagram.com/reel/Dhgyy4NqAg6/",
               "kind": "stream"
             }
           ]
@@ -1401,9 +1585,9 @@
           "key": "tiktok",
           "live": true,
           "planned": 2,
-          "published": 0,
+          "published": 1,
           "due": 0,
-          "upcoming": 1,
+          "upcoming": 0,
           "slots": [
             "12:30",
             "20:00"
@@ -1414,8 +1598,8 @@
               "time": "8:00 PM ET",
               "at": "2026-12-28T20:00:00-05:00",
               "title": "He didn't lit the bunt, chat. Here's why it's still lit",
-              "state": "upcoming",
-              "url": "",
+              "state": "published",
+              "url": "https://tiktok.com/@ralfyclips.daily/video/7724524559092813070",
               "kind": "stream"
             }
           ]
@@ -1469,8 +1653,8 @@
         "cadence": "Every 30 minutes",
         "health": "Attention",
         "note": "Last run reported a problem",
-        "last_run": "Mon Dec 28, 1:44 PM ET",
-        "next_run": "Mon Dec 28, 2:14 PM ET"
+        "last_run": "Mon Dec 28, 8:47 PM ET",
+        "next_run": "Mon Dec 28, 9:17 PM ET"
       },
       {
         "name": "Posting watchdog",
@@ -1478,8 +1662,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Mon Dec 28, 1:10 PM ET",
-        "next_run": "Mon Dec 28, 2:10 PM ET"
+        "last_run": "Mon Dec 28, 8:11 PM ET",
+        "next_run": "Mon Dec 28, 9:11 PM ET"
       },
       {
         "name": "Content engine",
@@ -1487,8 +1671,8 @@
         "cadence": "Daily 11:00 AM, 6:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Mon Dec 28, 1:33 PM ET",
-        "next_run": "Mon Dec 28, 6:00 PM ET"
+        "last_run": "Mon Dec 28, 6:38 PM ET",
+        "next_run": "Tue Dec 29, 11:00 AM ET"
       },
       {
         "name": "Public snapshot refresh",
@@ -1496,8 +1680,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Mon Dec 28, 9:00 AM ET",
-        "next_run": "Mon Dec 28, 9:00 PM ET"
+        "last_run": "Mon Dec 28, 2:00 PM ET",
+        "next_run": "Tue Dec 29, 9:00 AM ET"
       },
       {
         "name": "Partner-form routine",
@@ -1506,7 +1690,7 @@
         "health": "Scheduled",
         "note": "",
         "last_run": "",
-        "next_run": "Mon Dec 28, 2:15 PM ET"
+        "next_run": "Tue Dec 29, 10:15 AM ET"
       },
       {
         "name": "Outreach check-in",
@@ -1515,7 +1699,7 @@
         "health": "Scheduled",
         "note": "",
         "last_run": "",
-        "next_run": "Mon Dec 28, 3:30 PM ET"
+        "next_run": "Tue Dec 29, 3:30 PM ET"
       },
       {
         "name": "Warm-up ramp review",
@@ -1529,6 +1713,22 @@
     ]
   },
   "published": [
+    {
+      "platform": "tiktok",
+      "title": "He didn't lit the bunt, chat. Here's why it's still lit",
+      "url": "https://tiktok.com/@ralfyclips.daily/video/7724524559092813070",
+      "at": "2026-12-28T20:01:23.227000-05:00",
+      "at_label": "Mon Dec 28, 8:01 PM ET",
+      "kind": "stream"
+    },
+    {
+      "platform": "instagram",
+      "title": "You want to get your shit in? Here's why!",
+      "url": "https://www.instagram.com/reel/Dhgyy4NqAg6/",
+      "at": "2026-12-28T19:32:22.189000-05:00",
+      "at_label": "Mon Dec 28, 7:32 PM ET",
+      "kind": "stream"
+    },
     {
       "platform": "tiktok",
       "title": "Is it worth something? Deuces. See you tomorrow.",
@@ -1607,22 +1807,6 @@
       "url": "https://www.instagram.com/reel/DhRWKOvI0oW/",
       "at": "2026-12-22T19:32:11.235000-05:00",
       "at_label": "Tue Dec 22, 7:32 PM ET",
-      "kind": "stream"
-    },
-    {
-      "platform": "tiktok",
-      "title": "No, you wouldn't, bro. He was having it",
-      "url": "https://www.tiktok.com/@ralfyclips.daily/video/7722182399311858957?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "at": "2026-12-22T12:33:02.352000-05:00",
-      "at_label": "Tue Dec 22, 12:33 PM ET",
-      "kind": "stream"
-    },
-    {
-      "platform": "instagram",
-      "title": "Why won't it rotate? Wipe this off",
-      "url": "https://www.instagram.com/reel/DhQjY0DTq8S/",
-      "at": "2026-12-22T12:11:33.257000-05:00",
-      "at_label": "Tue Dec 22, 12:11 PM ET",
       "kind": "stream"
     }
   ],
