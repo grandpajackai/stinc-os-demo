@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-12-28T21:00:46-05:00",
+  "generated_at": "2026-12-29T09:00:06-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -187,7 +187,8 @@
       "kind": "music",
       "status": "Rendered",
       "watch_url": "https://www.youtube.com/watch?v=QwMXbkX3HVE",
-      "source_label": "YouTube · public VOD"
+      "source_label": "YouTube · public VOD",
+      "thumb": "assets/clip-thumbs/yt-QwMXbkX3HVE_C1.jpg"
     },
     {
       "id": "yt-QwMXbkX3HVE_C2",
@@ -1244,58 +1245,58 @@
       "platform": "instagram",
       "kind": "music",
       "title": "Grimey Christmas",
-      "scheduled_at": "2027-01-01T19:30:00-05:00",
+      "scheduled_at": "2027-01-02T00:30:00.000Z",
       "scheduled_label": "Fri Jan 1, 7:30 PM ET",
-      "status": "planned"
+      "status": "scheduled"
     },
     {
       "platform": "tiktok",
       "kind": "music",
       "title": "Grimey Christmas",
-      "scheduled_at": "2027-01-01T20:00:00-05:00",
+      "scheduled_at": "2027-01-02T01:00:00.000Z",
       "scheduled_label": "Fri Jan 1, 8:00 PM ET",
-      "status": "planned"
+      "status": "scheduled"
     },
     {
       "platform": "instagram",
       "kind": "stream",
       "title": "Show the chat. On the side.",
-      "scheduled_at": "2027-01-02T12:00:00-05:00",
+      "scheduled_at": "2027-01-02T17:00:00.000Z",
       "scheduled_label": "Sat Jan 2, 12:00 PM ET",
-      "status": "planned"
+      "status": "scheduled"
     },
     {
       "platform": "tiktok",
       "kind": "stream",
       "title": "Show the chat. On the side.",
-      "scheduled_at": "2027-01-02T12:30:00-05:00",
+      "scheduled_at": "2027-01-02T17:30:00.000Z",
       "scheduled_label": "Sat Jan 2, 12:30 PM ET",
-      "status": "planned"
+      "status": "scheduled"
     },
     {
       "platform": "instagram",
       "kind": "stream",
       "title": "I got a Charizard y'all. It's not the one",
-      "scheduled_at": "2027-01-02T19:30:00-05:00",
+      "scheduled_at": "2027-01-03T00:30:00.000Z",
       "scheduled_label": "Sat Jan 2, 7:30 PM ET",
-      "status": "planned"
+      "status": "scheduled"
     },
     {
       "platform": "tiktok",
       "kind": "stream",
       "title": "I got a Charizard y'all. It's not the one",
-      "scheduled_at": "2027-01-02T20:00:00-05:00",
+      "scheduled_at": "2027-01-03T01:00:00.000Z",
       "scheduled_label": "Sat Jan 2, 8:00 PM ET",
-      "status": "planned"
+      "status": "scheduled"
     }
   ],
   "activity": [
     {
-      "at": "2026-12-28T21:00:15-05:00",
-      "at_label": "Mon 9:00 PM ET",
+      "at": "2026-12-29T09:00:06-05:00",
+      "at_label": "Tue 9:00 AM ET",
       "label": "Clips scheduled",
-      "detail": "14 fan-page posts queued ahead",
-      "count": 14
+      "detail": "20 fan-page posts queued ahead",
+      "count": 20
     },
     {
       "at": "2026-12-28T20:01:23-05:00",
@@ -1437,7 +1438,7 @@
     "channels_live": 2,
     "channels_total": 4,
     "posts_published_total": 42,
-    "posts_scheduled_total": 14,
+    "posts_scheduled_total": 20,
     "accounts": [
       {
         "platform": "Instagram",
@@ -1446,8 +1447,8 @@
         "status": "Live",
         "kind": "fan",
         "posts_published": 23,
-        "posts_scheduled": 7,
-        "posts_published_today": 1,
+        "posts_scheduled": 10,
+        "posts_published_today": 0,
         "per_day": 2,
         "slot_times_et": [
           "12:00",
@@ -1461,8 +1462,8 @@
         "status": "Live",
         "kind": "fan",
         "posts_published": 19,
-        "posts_scheduled": 7,
-        "posts_published_today": 1,
+        "posts_scheduled": 10,
+        "posts_published_today": 0,
         "per_day": 2,
         "slot_times_et": [
           "12:30",
@@ -1554,16 +1555,16 @@
   },
   "ops": {
     "today": {
-      "date": "Mon Dec 28",
+      "date": "Tue Dec 29",
       "channels": [
         {
           "channel": "Instagram",
           "key": "instagram",
           "live": true,
           "planned": 2,
-          "published": 1,
+          "published": 0,
           "due": 0,
-          "upcoming": 0,
+          "upcoming": 2,
           "slots": [
             "12:00",
             "19:30"
@@ -1571,11 +1572,19 @@
           "profile_url": "https://www.instagram.com/ralfyclips.daily/",
           "items": [
             {
+              "time": "12:00 PM ET",
+              "at": "2026-12-29T12:00:00-05:00",
+              "title": "I'm in his whip doin' the dash",
+              "state": "upcoming",
+              "url": "",
+              "kind": "music"
+            },
+            {
               "time": "7:30 PM ET",
-              "at": "2026-12-28T19:30:00-05:00",
-              "title": "You want to get your shit in? Here's why!",
-              "state": "published",
-              "url": "https://www.instagram.com/reel/Dhgyy4NqAg6/",
+              "at": "2026-12-29T19:30:00-05:00",
+              "title": "Why did you get here so fast? Watch this",
+              "state": "upcoming",
+              "url": "",
               "kind": "stream"
             }
           ]
@@ -1585,9 +1594,9 @@
           "key": "tiktok",
           "live": true,
           "planned": 2,
-          "published": 1,
+          "published": 0,
           "due": 0,
-          "upcoming": 0,
+          "upcoming": 2,
           "slots": [
             "12:30",
             "20:00"
@@ -1595,11 +1604,19 @@
           "profile_url": "https://www.tiktok.com/@ralfyclips.daily",
           "items": [
             {
+              "time": "12:30 PM ET",
+              "at": "2026-12-29T12:30:00-05:00",
+              "title": "He's searching for that rare card",
+              "state": "upcoming",
+              "url": "",
+              "kind": "stream"
+            },
+            {
               "time": "8:00 PM ET",
-              "at": "2026-12-28T20:00:00-05:00",
-              "title": "He didn't lit the bunt, chat. Here's why it's still lit",
-              "state": "published",
-              "url": "https://tiktok.com/@ralfyclips.daily/video/7724524559092813070",
+              "at": "2026-12-29T20:00:00-05:00",
+              "title": "You want to get your shit in? Here's why!",
+              "state": "upcoming",
+              "url": "",
               "kind": "stream"
             }
           ]
@@ -1651,10 +1668,10 @@
         "name": "Fan-page poster",
         "what": "Hands finished clips to the scheduler for Instagram and TikTok at the warm-up pace (2 a day per channel) and records each post’s live link.",
         "cadence": "Every 30 minutes",
-        "health": "Attention",
-        "note": "Last run reported a problem",
-        "last_run": "Mon Dec 28, 8:47 PM ET",
-        "next_run": "Mon Dec 28, 9:17 PM ET"
+        "health": "Healthy",
+        "note": "",
+        "last_run": "Tue Dec 29, 8:51 AM ET",
+        "next_run": "Tue Dec 29, 9:21 AM ET"
       },
       {
         "name": "Posting watchdog",
@@ -1662,8 +1679,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Mon Dec 28, 8:11 PM ET",
-        "next_run": "Mon Dec 28, 9:11 PM ET"
+        "last_run": "Tue Dec 29, 8:14 AM ET",
+        "next_run": "Tue Dec 29, 9:14 AM ET"
       },
       {
         "name": "Content engine",
@@ -1680,8 +1697,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Mon Dec 28, 2:00 PM ET",
-        "next_run": "Tue Dec 29, 9:00 AM ET"
+        "last_run": "Mon Dec 28, 9:03 PM ET",
+        "next_run": "Tue Dec 29, 2:00 PM ET"
       },
       {
         "name": "Partner-form routine",
