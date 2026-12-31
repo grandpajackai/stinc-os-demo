@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2026-12-30T14:00:04-05:00",
+  "generated_at": "2026-12-30T21:00:06-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -39,14 +39,14 @@
   "pipeline_highlights": [
     {
       "label": "Clip options",
-      "value": "80",
+      "value": "93",
       "as_of": "Scored for the fan-page mix",
       "icon": "play",
       "sample": false
     },
     {
       "label": "Clips rendered",
-      "value": "54",
+      "value": "61",
       "as_of": "Local files only",
       "icon": "play",
       "sample": false
@@ -162,15 +162,15 @@
     }
   ],
   "pipeline": {
-    "source_videos": 10,
-    "streams_scanned": 10,
-    "music_videos_scanned": 6,
-    "candidate_files": 24,
-    "clip_options": 80,
+    "source_videos": 12,
+    "streams_scanned": 12,
+    "music_videos_scanned": 7,
+    "candidate_files": 27,
+    "clip_options": 93,
     "clips_ticked": 0,
-    "clips_rendered": 54,
+    "clips_rendered": 61,
     "approved": 0,
-    "posted": 48,
+    "posted": 50,
     "ready": 2,
     "queue": 20,
     "emails_built": 14,
@@ -202,6 +202,44 @@
       "watch_url": "https://www.youtube.com/watch?v=8FDpalMyTSo",
       "source_label": "YouTube · public VOD",
       "thumb": "assets/clip-thumbs/yt-8FDpalMyTSo_C1.jpg"
+    },
+    {
+      "id": "yt-Bk3ljocnWh0_C1",
+      "title": "How I'm Livin",
+      "hook": "How I'm Livin",
+      "viral": 9.5,
+      "score": null,
+      "duration_s": 16.0,
+      "kind": "music",
+      "status": "Rendered",
+      "watch_url": "https://www.youtube.com/watch?v=Bk3ljocnWh0",
+      "source_label": "YouTube · public VOD",
+      "thumb": "assets/clip-thumbs/yt-Bk3ljocnWh0_C1.jpg"
+    },
+    {
+      "id": "yt-Bk3ljocnWh0_C2",
+      "title": "How I'm Livin",
+      "hook": "How I'm Livin",
+      "viral": 9.5,
+      "score": null,
+      "duration_s": 16.0,
+      "kind": "music",
+      "status": "Rendered",
+      "watch_url": "https://www.youtube.com/watch?v=Bk3ljocnWh0",
+      "source_label": "YouTube · public VOD"
+    },
+    {
+      "id": "yt-Bk3ljocnWh0_C3",
+      "title": "How I'm Livin",
+      "hook": "How I'm Livin",
+      "viral": 9.5,
+      "score": null,
+      "duration_s": 16.0,
+      "kind": "music",
+      "status": "Rendered",
+      "watch_url": "https://www.youtube.com/watch?v=Bk3ljocnWh0",
+      "source_label": "YouTube · public VOD",
+      "thumb": "assets/clip-thumbs/yt-Bk3ljocnWh0_C3.jpg"
     },
     {
       "id": "yt-Gqz38_IMjgA_C1",
@@ -356,7 +394,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 102d old · 122m VOD"
+        "traction_label": "3,540 views · 103d old · 122m VOD"
       },
       "thumb": "assets/clip-thumbs/yt-0hvehnsQp_U_C3.jpg"
     },
@@ -451,7 +489,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 102d old · 122m VOD"
+        "traction_label": "3,540 views · 103d old · 122m VOD"
       }
     },
     {
@@ -491,7 +529,7 @@
         "audio": 10.0,
         "chat_hype": 9.9,
         "traction": null,
-        "traction_label": "2,420 views · 48d old · 183m VOD"
+        "traction_label": "2,420 views · 49d old · 183m VOD"
       }
     },
     {
@@ -551,7 +589,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 102d old · 122m VOD"
+        "traction_label": "3,540 views · 103d old · 122m VOD"
       }
     },
     {
@@ -611,7 +649,7 @@
         "audio": 10.0,
         "chat_hype": 7.6,
         "traction": null,
-        "traction_label": "2,500 views · 58d old · 137m VOD"
+        "traction_label": "2,500 views · 59d old · 137m VOD"
       }
     },
     {
@@ -631,7 +669,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "2,500 views · 58d old · 137m VOD"
+        "traction_label": "2,500 views · 59d old · 137m VOD"
       }
     },
     {
@@ -651,7 +689,46 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "2,500 views · 58d old · 137m VOD"
+        "traction_label": "2,500 views · 59d old · 137m VOD"
+      }
+    },
+    {
+      "id": "yt-p5f7tjpvzVQ_C1",
+      "title": "How do you center a card? / Trust me, chat.",
+      "hook": "How do you center a card? / Trust me, chat.",
+      "viral": 8.0,
+      "score": 9.0,
+      "duration_s": 19.2,
+      "kind": "stream",
+      "status": "Rendered",
+      "watch_url": "https://www.youtube.com/watch?v=p5f7tjpvzVQ",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 9.0,
+        "hook": 7.8,
+        "audio": 10.0,
+        "chat_hype": 5.4,
+        "traction": null,
+        "traction_label": "2,788 views · 53d old · 288m VOD"
+      }
+    },
+    {
+      "id": "yt-Bk3ljocnWh0_C2",
+      "title": "Spaceship Go 220",
+      "hook": "Stuntin' ain't about the money / Here's how he's livin'",
+      "viral": 7.9,
+      "score": 9.0,
+      "duration_s": 15.6,
+      "kind": "stream",
+      "status": "Needs review",
+      "watch_url": "https://www.youtube.com/watch?v=Bk3ljocnWh0",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 9.0,
+        "hook": 9.0,
+        "audio": 4.9,
+        "chat_hype": null,
+        "traction": null
       }
     },
     {
@@ -711,7 +788,7 @@
         "audio": 10.0,
         "chat_hype": 5.2,
         "traction": null,
-        "traction_label": "2,500 views · 58d old · 137m VOD"
+        "traction_label": "2,500 views · 59d old · 137m VOD"
       }
     },
     {
@@ -795,26 +872,6 @@
       }
     },
     {
-      "id": "yt-TH-oEG3pSIc_C3",
-      "title": "I got a Charizard y'all / It's not the one",
-      "hook": "I got a Charizard y'all / It's not the one",
-      "viral": 7.8,
-      "score": 9.0,
-      "duration_s": 13.0,
-      "kind": "stream",
-      "status": "Rendered",
-      "watch_url": "https://www.youtube.com/watch?v=TH-oEG3pSIc",
-      "source_label": "YouTube · public VOD",
-      "breakdown": {
-        "story": 9.0,
-        "hook": 9.0,
-        "audio": 10.0,
-        "chat_hype": null,
-        "traction": null,
-        "traction_label": "3,448 views · 46d old · 402m VOD"
-      }
-    },
-    {
       "id": "yt-0hvehnsQp_U_C2",
       "title": "No, you wouldn't, bro / He was having it",
       "hook": "No, you wouldn't, bro / He was having it",
@@ -831,7 +888,7 @@
         "audio": 7.6,
         "chat_hype": 5.4,
         "traction": null,
-        "traction_label": "3,540 views · 102d old · 122m VOD"
+        "traction_label": "3,540 views · 103d old · 122m VOD"
       }
     },
     {
@@ -852,6 +909,26 @@
         "chat_hype": 8.8,
         "traction": null,
         "traction_label": "2,619 views · 55d old · 160m VOD"
+      }
+    },
+    {
+      "id": "yt-TH-oEG3pSIc_C3",
+      "title": "I got a Charizard y'all / It's not the one",
+      "hook": "I got a Charizard y'all / It's not the one",
+      "viral": 7.7,
+      "score": 9.0,
+      "duration_s": 13.0,
+      "kind": "stream",
+      "status": "Rendered",
+      "watch_url": "https://www.youtube.com/watch?v=TH-oEG3pSIc",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 9.0,
+        "hook": 9.0,
+        "audio": 10.0,
+        "chat_hype": null,
+        "traction": null,
+        "traction_label": "3,448 views · 46d old · 402m VOD"
       }
     },
     {
@@ -895,6 +972,25 @@
       }
     },
     {
+      "id": "yt-Bk3ljocnWh0_C4",
+      "title": "Nigga Actin' Like Papa Dot",
+      "hook": "Why do niggas act like Papa Dot? / Here's how he's livin'",
+      "viral": 7.6,
+      "score": 8.0,
+      "duration_s": 15.8,
+      "kind": "stream",
+      "status": "Needs review",
+      "watch_url": "https://www.youtube.com/watch?v=Bk3ljocnWh0",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 8.0,
+        "hook": 6.4,
+        "audio": 6.8,
+        "chat_hype": null,
+        "traction": null
+      }
+    },
+    {
       "id": "yt-0hvehnsQp_U_C4",
       "title": "Bluetooth steals your ideas / Here's why",
       "hook": "Bluetooth steals your ideas / Here's why",
@@ -911,7 +1007,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "3,540 views · 102d old · 122m VOD"
+        "traction_label": "3,540 views · 103d old · 122m VOD"
       }
     },
     {
@@ -931,7 +1027,7 @@
         "audio": 9.4,
         "chat_hype": 7.6,
         "traction": null,
-        "traction_label": "5,054 views · 49d old · 505m VOD"
+        "traction_label": "5,054 views · 50d old · 505m VOD"
       }
     },
     {
@@ -1049,7 +1145,7 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "5,054 views · 49d old · 505m VOD"
+        "traction_label": "5,054 views · 50d old · 505m VOD"
       }
     },
     {
@@ -1069,7 +1165,7 @@
         "audio": 8.2,
         "chat_hype": 7.6,
         "traction": null,
-        "traction_label": "5,054 views · 49d old · 505m VOD"
+        "traction_label": "5,054 views · 50d old · 505m VOD"
       }
     },
     {
@@ -1109,7 +1205,7 @@
         "audio": 10.0,
         "chat_hype": null,
         "traction": null,
-        "traction_label": "2,500 views · 58d old · 137m VOD"
+        "traction_label": "2,500 views · 59d old · 137m VOD"
       }
     },
     {
@@ -1129,7 +1225,7 @@
         "audio": 10.0,
         "chat_hype": 6.0,
         "traction": null,
-        "traction_label": "2,420 views · 48d old · 183m VOD"
+        "traction_label": "2,420 views · 49d old · 183m VOD"
       }
     },
     {
@@ -1188,6 +1284,26 @@
         "audio": 8.6,
         "chat_hype": null,
         "traction": null
+      }
+    },
+    {
+      "id": "yt-p5f7tjpvzVQ_C3",
+      "title": "Real tournament, real cards",
+      "hook": "Real tournament, real cards",
+      "viral": 7.3,
+      "score": 9.0,
+      "duration_s": 23.6,
+      "kind": "stream",
+      "status": "Rendered",
+      "watch_url": "https://www.youtube.com/watch?v=p5f7tjpvzVQ",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 9.0,
+        "hook": 6.5,
+        "audio": 6.0,
+        "chat_hype": 9.9,
+        "traction": null,
+        "traction_label": "2,788 views · 53d old · 288m VOD"
       }
     },
     {
@@ -1285,7 +1401,7 @@
         "audio": 10.0,
         "chat_hype": 6.0,
         "traction": null,
-        "traction_label": "2,420 views · 48d old · 183m VOD"
+        "traction_label": "2,420 views · 49d old · 183m VOD"
       }
     },
     {
@@ -1325,7 +1441,7 @@
         "audio": 10.0,
         "chat_hype": 9.9,
         "traction": null,
-        "traction_label": "2,420 views · 48d old · 183m VOD"
+        "traction_label": "2,420 views · 49d old · 183m VOD"
       }
     },
     {
@@ -1345,7 +1461,7 @@
         "audio": 9.0,
         "chat_hype": null,
         "traction": null,
-        "traction_label": "5,054 views · 49d old · 505m VOD"
+        "traction_label": "5,054 views · 50d old · 505m VOD"
       }
     },
     {
@@ -1365,7 +1481,27 @@
         "audio": 10.0,
         "chat_hype": 10.0,
         "traction": null,
-        "traction_label": "5,054 views · 49d old · 505m VOD"
+        "traction_label": "5,054 views · 50d old · 505m VOD"
+      }
+    },
+    {
+      "id": "yt-p5f7tjpvzVQ_C4",
+      "title": "Why not? Not that hard.",
+      "hook": "Why not? Not that hard.",
+      "viral": 7.0,
+      "score": 8.0,
+      "duration_s": 26.6,
+      "kind": "stream",
+      "status": "Rendered",
+      "watch_url": "https://www.youtube.com/watch?v=p5f7tjpvzVQ",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 8.0,
+        "hook": 7.0,
+        "audio": 9.9,
+        "chat_hype": null,
+        "traction": null,
+        "traction_label": "2,788 views · 53d old · 288m VOD"
       }
     },
     {
@@ -1404,6 +1540,45 @@
         "audio": null,
         "chat_hype": null,
         "traction": null
+      }
+    },
+    {
+      "id": "yt-Bk3ljocnWh0_C5",
+      "title": "Spaceship go 220, nigga / That's just how I'm livin'",
+      "hook": "Spaceship go 220, nigga / That's just how I'm livin'",
+      "viral": 6.9,
+      "score": 7.0,
+      "duration_s": 55.0,
+      "kind": "stream",
+      "status": "Needs review",
+      "watch_url": "https://www.youtube.com/watch?v=Bk3ljocnWh0",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 7.0,
+        "hook": 5.3,
+        "audio": 7.1,
+        "chat_hype": null,
+        "traction": null
+      }
+    },
+    {
+      "id": "yt-p5f7tjpvzVQ_C2",
+      "title": "You watching people rip all day? / That's the number one.",
+      "hook": "You watching people rip all day? / That's the number one.",
+      "viral": 6.9,
+      "score": 8.0,
+      "duration_s": 37.8,
+      "kind": "stream",
+      "status": "Rendered",
+      "watch_url": "https://www.youtube.com/watch?v=p5f7tjpvzVQ",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 8.0,
+        "hook": 5.5,
+        "audio": 5.4,
+        "chat_hype": 9.4,
+        "traction": null,
+        "traction_label": "2,788 views · 53d old · 288m VOD"
       }
     },
     {
@@ -1467,6 +1642,25 @@
       }
     },
     {
+      "id": "yt-Bk3ljocnWh0_C3",
+      "title": "I'm Just Tryna See a Trillion",
+      "hook": "Livin' high bill livin' / Plug, different hoes",
+      "viral": 6.7,
+      "score": 9.0,
+      "duration_s": 13.1,
+      "kind": "stream",
+      "status": "Needs review",
+      "watch_url": "https://www.youtube.com/watch?v=Bk3ljocnWh0",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 9.0,
+        "hook": 5.3,
+        "audio": 4.4,
+        "chat_hype": null,
+        "traction": null
+      }
+    },
+    {
       "id": "yt-yzuJ64DFuZU_C4",
       "title": "This is how I pay the rent.",
       "hook": "This is how I pay the rent.",
@@ -1483,7 +1677,7 @@
         "audio": 10.0,
         "chat_hype": 6.0,
         "traction": null,
-        "traction_label": "2,420 views · 48d old · 183m VOD"
+        "traction_label": "2,420 views · 49d old · 183m VOD"
       }
     },
     {
@@ -1504,6 +1698,25 @@
         "chat_hype": 6.0,
         "traction": null,
         "traction_label": "2,797 views · 97d old · 110m VOD"
+      }
+    },
+    {
+      "id": "yt-Bk3ljocnWh0_C1",
+      "title": "Why do spaceships go 220? / Here's how he's livin'",
+      "hook": "Why do spaceships go 220? / Here's how he's livin'",
+      "viral": 6.6,
+      "score": 5.0,
+      "duration_s": 36.5,
+      "kind": "stream",
+      "status": "Needs review",
+      "watch_url": "https://www.youtube.com/watch?v=Bk3ljocnWh0",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 5.0,
+        "hook": 7.5,
+        "audio": 7.0,
+        "chat_hype": null,
+        "traction": null
       }
     },
     {
@@ -1543,6 +1756,26 @@
         "chat_hype": null,
         "traction": null,
         "traction_label": "4,170 views · 52d old · 180m VOD"
+      }
+    },
+    {
+      "id": "yt-p5f7tjpvzVQ_C5",
+      "title": "Trolling a rapper in 2026? / Open rare fucking pools.",
+      "hook": "Trolling a rapper in 2026? / Open rare fucking pools.",
+      "viral": 6.3,
+      "score": 7.0,
+      "duration_s": 72.4,
+      "kind": "stream",
+      "status": "Needs review",
+      "watch_url": "https://www.youtube.com/watch?v=p5f7tjpvzVQ",
+      "source_label": "YouTube · public VOD",
+      "breakdown": {
+        "story": 7.0,
+        "hook": 4.6,
+        "audio": 10.0,
+        "chat_hype": 5.4,
+        "traction": null,
+        "traction_label": "2,788 views · 53d old · 288m VOD"
       }
     },
     {
@@ -1682,22 +1915,6 @@
     }
   ],
   "queue": [
-    {
-      "platform": "instagram",
-      "kind": "stream",
-      "title": "I just got some money to play. Watch the world out there",
-      "scheduled_at": "2026-12-31T00:30:00.000Z",
-      "scheduled_label": "Wed Dec 30, 7:30 PM ET",
-      "status": "scheduled"
-    },
-    {
-      "platform": "tiktok",
-      "kind": "stream",
-      "title": "Wait, what the fuck?",
-      "scheduled_at": "2026-12-31T01:00:00.000Z",
-      "scheduled_label": "Wed Dec 30, 8:00 PM ET",
-      "status": "scheduled"
-    },
     {
       "platform": "instagram",
       "kind": "stream",
@@ -1841,15 +2058,50 @@
       "scheduled_at": "2027-01-04T17:30:00.000Z",
       "scheduled_label": "Mon Jan 4, 12:30 PM ET",
       "status": "scheduled"
+    },
+    {
+      "platform": "instagram",
+      "kind": "stream",
+      "title": "How do you center a card? Trust me, chat.",
+      "scheduled_at": "2027-01-05T00:30:00.000Z",
+      "scheduled_label": "Mon Jan 4, 7:30 PM ET",
+      "status": "scheduled"
+    },
+    {
+      "platform": "tiktok",
+      "kind": "stream",
+      "title": "How do you center a card? Trust me, chat.",
+      "scheduled_at": "2027-01-05T01:00:00.000Z",
+      "scheduled_label": "Mon Jan 4, 8:00 PM ET",
+      "status": "scheduled"
     }
   ],
   "activity": [
     {
-      "at": "2026-12-30T14:00:03-05:00",
-      "at_label": "Wed 2:00 PM ET",
+      "at": "2026-12-30T21:00:06-05:00",
+      "at_label": "Wed 9:00 PM ET",
       "label": "Clips scheduled",
       "detail": "20 fan-page posts queued ahead",
       "count": 20
+    },
+    {
+      "at": "2026-12-30T20:03:58-05:00",
+      "at_label": "Wed 8:03 PM ET",
+      "label": "Clip posted",
+      "detail": "TikTok: Wait, what the fuck?"
+    },
+    {
+      "at": "2026-12-30T19:33:56-05:00",
+      "at_label": "Wed 7:33 PM ET",
+      "label": "Clip posted",
+      "detail": "Instagram: I just got some money to play. Watch the world out there"
+    },
+    {
+      "at": "2026-12-30T18:47:28-05:00",
+      "at_label": "Wed 6:47 PM ET",
+      "label": "Clips rendered",
+      "detail": "61 vertical clips on disk",
+      "count": 61
     },
     {
       "at": "2026-12-30T12:34:16-05:00",
@@ -1862,13 +2114,6 @@
       "at_label": "Wed 12:18 PM ET",
       "label": "Clip posted",
       "detail": "Instagram: Wait, what the fuck?"
-    },
-    {
-      "at": "2026-12-30T11:45:42-05:00",
-      "at_label": "Wed 11:45 AM ET",
-      "label": "Clips rendered",
-      "detail": "54 vertical clips on disk",
-      "count": 54
     },
     {
       "at": "2026-12-29T20:03:15-05:00",
@@ -1929,18 +2174,6 @@
       "at_label": "Thu 12:16 PM ET",
       "label": "Clip posted",
       "detail": "Instagram: What the fuck is this? Here we go."
-    },
-    {
-      "at": "2026-12-23T20:04:01-05:00",
-      "at_label": "Wed 8:04 PM ET",
-      "label": "Clip posted",
-      "detail": "TikTok: Did you grab it?"
-    },
-    {
-      "at": "2026-12-23T19:32:53-05:00",
-      "at_label": "Wed 7:32 PM ET",
-      "label": "Clip posted",
-      "detail": "Instagram: I'm way worse than your last n***a"
     }
   ],
   "sponsors": {
@@ -1990,7 +2223,7 @@
     "warmup": "2 posts per day per live channel, 30-minute stagger",
     "channels_live": 2,
     "channels_total": 4,
-    "posts_published_total": 48,
+    "posts_published_total": 50,
     "posts_scheduled_total": 20,
     "accounts": [
       {
@@ -1999,9 +2232,9 @@
         "url": "https://www.instagram.com/ralfyclips.daily/",
         "status": "Live",
         "kind": "fan",
-        "posts_published": 26,
+        "posts_published": 27,
         "posts_scheduled": 10,
-        "posts_published_today": 1,
+        "posts_published_today": 2,
         "per_day": 2,
         "slot_times_et": [
           "12:00",
@@ -2014,9 +2247,9 @@
         "url": "https://www.tiktok.com/@ralfyclips.daily",
         "status": "Live",
         "kind": "fan",
-        "posts_published": 22,
+        "posts_published": 23,
         "posts_scheduled": 10,
-        "posts_published_today": 1,
+        "posts_published_today": 2,
         "per_day": 2,
         "slot_times_et": [
           "12:30",
@@ -2115,9 +2348,9 @@
           "key": "instagram",
           "live": true,
           "planned": 2,
-          "published": 1,
+          "published": 2,
           "due": 0,
-          "upcoming": 1,
+          "upcoming": 0,
           "slots": [
             "12:00",
             "19:30"
@@ -2136,8 +2369,8 @@
               "time": "7:30 PM ET",
               "at": "2026-12-30T19:30:00-05:00",
               "title": "I just got some money to play. Watch the world out there",
-              "state": "upcoming",
-              "url": "",
+              "state": "published",
+              "url": "https://www.instagram.com/reel/Dhl8mfQhY-V/",
               "kind": "stream"
             }
           ]
@@ -2147,9 +2380,9 @@
           "key": "tiktok",
           "live": true,
           "planned": 2,
-          "published": 1,
+          "published": 2,
           "due": 0,
-          "upcoming": 1,
+          "upcoming": 0,
           "slots": [
             "12:30",
             "20:00"
@@ -2168,8 +2401,8 @@
               "time": "8:00 PM ET",
               "at": "2026-12-30T20:00:00-05:00",
               "title": "Wait, what the fuck?",
-              "state": "upcoming",
-              "url": "",
+              "state": "published",
+              "url": "https://tiktok.com/@ralfyclips.daily/video/7725267339725245709",
               "kind": "stream"
             }
           ]
@@ -2223,8 +2456,8 @@
         "cadence": "Every 30 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Wed Dec 30, 1:46 PM ET",
-        "next_run": "Wed Dec 30, 2:16 PM ET"
+        "last_run": "Wed Dec 30, 8:48 PM ET",
+        "next_run": "Wed Dec 30, 9:18 PM ET"
       },
       {
         "name": "Posting watchdog",
@@ -2232,8 +2465,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Wed Dec 30, 1:14 PM ET",
-        "next_run": "Wed Dec 30, 2:14 PM ET"
+        "last_run": "Wed Dec 30, 8:15 PM ET",
+        "next_run": "Wed Dec 30, 9:15 PM ET"
       },
       {
         "name": "Content engine",
@@ -2241,8 +2474,8 @@
         "cadence": "Daily 11:00 AM, 6:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Wed Dec 30, 11:26 AM ET",
-        "next_run": "Wed Dec 30, 6:00 PM ET"
+        "last_run": "Wed Dec 30, 6:28 PM ET",
+        "next_run": "Thu Dec 31, 11:00 AM ET"
       },
       {
         "name": "Public snapshot refresh",
@@ -2250,8 +2483,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Wed Dec 30, 9:00 AM ET",
-        "next_run": "Wed Dec 30, 9:00 PM ET"
+        "last_run": "Wed Dec 30, 2:00 PM ET",
+        "next_run": "Thu Dec 31, 9:00 AM ET"
       },
       {
         "name": "Partner-form routine",
@@ -2260,7 +2493,7 @@
         "health": "Scheduled",
         "note": "",
         "last_run": "",
-        "next_run": "Wed Dec 30, 2:15 PM ET"
+        "next_run": "Thu Dec 31, 10:15 AM ET"
       },
       {
         "name": "Outreach check-in",
@@ -2269,7 +2502,7 @@
         "health": "Scheduled",
         "note": "",
         "last_run": "",
-        "next_run": "Wed Dec 30, 3:30 PM ET"
+        "next_run": "Thu Dec 31, 3:30 PM ET"
       },
       {
         "name": "Warm-up ramp review",
@@ -2283,6 +2516,22 @@
     ]
   },
   "published": [
+    {
+      "platform": "tiktok",
+      "title": "Wait, what the fuck?",
+      "url": "https://tiktok.com/@ralfyclips.daily/video/7725267339725245709",
+      "at": "2026-12-30T20:03:58.404000-05:00",
+      "at_label": "Wed Dec 30, 8:03 PM ET",
+      "kind": "stream"
+    },
+    {
+      "platform": "instagram",
+      "title": "I just got some money to play. Watch the world out there",
+      "url": "https://www.instagram.com/reel/Dhl8mfQhY-V/",
+      "at": "2026-12-30T19:33:56.930000-05:00",
+      "at_label": "Wed Dec 30, 7:33 PM ET",
+      "kind": "stream"
+    },
     {
       "platform": "tiktok",
       "title": "Why did you get here so fast? Watch this",
@@ -2361,22 +2610,6 @@
       "url": "https://www.instagram.com/reel/DhWf10LhuOi/",
       "at": "2026-12-24T19:32:57.925000-05:00",
       "at_label": "Thu Dec 24, 7:32 PM ET",
-      "kind": "stream"
-    },
-    {
-      "platform": "tiktok",
-      "title": "You're not ready for this. Let's go",
-      "url": "https://www.tiktok.com/@ralfyclips.daily/video/7722924855795961101?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-      "at": "2026-12-24T12:33:36.816000-05:00",
-      "at_label": "Thu Dec 24, 12:33 PM ET",
-      "kind": "stream"
-    },
-    {
-      "platform": "instagram",
-      "title": "What the fuck is this? Here we go.",
-      "url": "https://www.instagram.com/reel/DhVtVcqRBcW/",
-      "at": "2026-12-24T12:16:16.856000-05:00",
-      "at_label": "Thu Dec 24, 12:16 PM ET",
       "kind": "stream"
     }
   ],
