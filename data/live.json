@@ -1,6 +1,6 @@
 {
   "schema": "stinc-os.live.v1",
-  "generated_at": "2027-01-01T21:00:37-05:00",
+  "generated_at": "2027-01-02T09:00:06-05:00",
   "sources": {
     "platform": true,
     "tracker": "tracker.csv",
@@ -162,8 +162,8 @@
     }
   ],
   "pipeline": {
-    "source_videos": 16,
-    "streams_scanned": 16,
+    "source_videos": 12,
+    "streams_scanned": 12,
     "music_videos_scanned": 11,
     "candidate_files": 39,
     "clip_options": 138,
@@ -2877,8 +2877,8 @@
   ],
   "activity": [
     {
-      "at": "2027-01-01T21:00:14-05:00",
-      "at_label": "Fri 9:00 PM ET",
+      "at": "2027-01-02T09:00:05-05:00",
+      "at_label": "Sat 9:00 AM ET",
       "label": "Clips scheduled",
       "detail": "20 fan-page posts queued ahead",
       "count": 20
@@ -3033,7 +3033,7 @@
         "kind": "fan",
         "posts_published": 31,
         "posts_scheduled": 10,
-        "posts_published_today": 2,
+        "posts_published_today": 0,
         "per_day": 2,
         "slot_times_et": [
           "12:00",
@@ -3048,7 +3048,7 @@
         "kind": "fan",
         "posts_published": 27,
         "posts_scheduled": 10,
-        "posts_published_today": 2,
+        "posts_published_today": 0,
         "per_day": 2,
         "slot_times_et": [
           "12:30",
@@ -3140,16 +3140,16 @@
   },
   "ops": {
     "today": {
-      "date": "Fri Jan 1",
+      "date": "Sat Jan 2",
       "channels": [
         {
           "channel": "Instagram",
           "key": "instagram",
           "live": true,
           "planned": 2,
-          "published": 2,
+          "published": 0,
           "due": 0,
-          "upcoming": 0,
+          "upcoming": 2,
           "slots": [
             "12:00",
             "19:30"
@@ -3158,19 +3158,19 @@
           "items": [
             {
               "time": "12:00 PM ET",
-              "at": "2027-01-01T12:00:00-05:00",
-              "title": "What's fucked up, chat? Here's why",
-              "state": "published",
-              "url": "https://www.instagram.com/reel/DhqUCLQCmkz/",
+              "at": "2027-01-02T12:00:00-05:00",
+              "title": "Show the chat. On the side.",
+              "state": "upcoming",
+              "url": "",
               "kind": "stream"
             },
             {
               "time": "7:30 PM ET",
-              "at": "2027-01-01T19:30:00-05:00",
-              "title": "Grimey Christmas",
-              "state": "published",
-              "url": "https://www.instagram.com/reel/DhrGHZPhcgl/",
-              "kind": "music"
+              "at": "2027-01-02T19:30:00-05:00",
+              "title": "I got a Charizard y'all. It's not the one",
+              "state": "upcoming",
+              "url": "",
+              "kind": "stream"
             }
           ]
         },
@@ -3179,9 +3179,9 @@
           "key": "tiktok",
           "live": true,
           "planned": 2,
-          "published": 2,
+          "published": 0,
           "due": 0,
-          "upcoming": 0,
+          "upcoming": 2,
           "slots": [
             "12:30",
             "20:00"
@@ -3190,19 +3190,19 @@
           "items": [
             {
               "time": "12:30 PM ET",
-              "at": "2027-01-01T12:30:00-05:00",
-              "title": "I'm Way Worse Than Him Here's Why",
-              "state": "published",
-              "url": "https://tiktok.com/@ralfyclips.daily/video/7725893622490565902",
+              "at": "2027-01-02T12:30:00-05:00",
+              "title": "Show the chat. On the side.",
+              "state": "upcoming",
+              "url": "",
               "kind": "stream"
             },
             {
               "time": "8:00 PM ET",
-              "at": "2027-01-01T20:00:00-05:00",
-              "title": "Grimey Christmas",
-              "state": "published",
-              "url": "https://tiktok.com/@ralfyclips.daily/video/7726009683550473486",
-              "kind": "music"
+              "at": "2027-01-02T20:00:00-05:00",
+              "title": "I got a Charizard y'all. It's not the one",
+              "state": "upcoming",
+              "url": "",
+              "kind": "stream"
             }
           ]
         },
@@ -3255,8 +3255,8 @@
         "cadence": "Every 30 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Fri Jan 1, 8:39 PM ET",
-        "next_run": "Fri Jan 1, 9:09 PM ET"
+        "last_run": "Sat Jan 2, 8:44 AM ET",
+        "next_run": "Sat Jan 2, 9:14 AM ET"
       },
       {
         "name": "Posting watchdog",
@@ -3264,8 +3264,8 @@
         "cadence": "Every 60 minutes",
         "health": "Healthy",
         "note": "",
-        "last_run": "Fri Jan 1, 8:27 PM ET",
-        "next_run": "Fri Jan 1, 9:27 PM ET"
+        "last_run": "Sat Jan 2, 8:30 AM ET",
+        "next_run": "Sat Jan 2, 9:30 AM ET"
       },
       {
         "name": "Content engine",
@@ -3282,8 +3282,8 @@
         "cadence": "Daily 9:00 AM, 2:00 PM, 9:00 PM ET",
         "health": "Healthy",
         "note": "",
-        "last_run": "Fri Jan 1, 2:00 PM ET",
-        "next_run": "Sat Jan 2, 9:00 AM ET"
+        "last_run": "Fri Jan 1, 9:02 PM ET",
+        "next_run": "Sat Jan 2, 2:00 PM ET"
       },
       {
         "name": "Partner-form routine",
